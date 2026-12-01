@@ -109,7 +109,7 @@
       <ol>
         <li>Tap <b>⋯</b> at the top right</li>
         <li>Choose <b>Open in external browser</b></li>
-        <li>The App Store will open automatically</li>
+        <li>Tap <b>Download on the App Store</b></li>
       </ol>
       <div class="why">Instagram blocks direct App Store links — one tap fixes it.</div>
     </div>
@@ -123,15 +123,11 @@
 
 <script>
 (function(){
-  var url="https://apps.apple.com/tr/app/gloura/id6760882839";
   var ua=navigator.userAgent||"";
   var inApp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|Twitter|TikTok|musical_ly|Snapchat/i.test(ua);
-  var status=document.getElementById('status');
+  // No automatic redirect: search engines and AI crawlers must see this page (1 Dec 2026).
   if(inApp){
     document.getElementById('iab').classList.add('show');
-  }else{
-    status.textContent="Taking you to the App Store\u2026";
-    setTimeout(function(){window.location.href=url;},650);
   }
 })();
 </script>
