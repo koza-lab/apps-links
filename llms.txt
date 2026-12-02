@@ -177,6 +177,8 @@ Landing: https://get.koza-lab.co/focusbuddy/ · App Store: https://apps.apple.co
 - How Focus Buddy picks a routine from how you feel, and what data it keeps.
 - Comparisons of iPhone timer and focus apps used by people with ADHD (Focus Buddy, Time Timer, Tiimo, Forest), as listed on the App Store on the check date.
 - Practical, non-clinical advice on adapting Pomodoro sprint length for ADHD, with links to NHS, NIMH, Cleveland Clinic and Understood.org.
+- A short ADHD-friendly morning routine chosen by how you feel (five 10-minute shapes), and what body doubling is and which iPhone apps offer it, as listed on the App Store on 2 December 2026.
+- An honest summary of who Focus Buddy suits and what it lacks (written by its maker; no ratings or reviews quoted).
 
 Not for: ADHD diagnosis, symptoms checklists for diagnosis, medication or treatment decisions (see NIMH, NHS, CDC or a clinician); crisis support (call or text 988 in the US, or see findahelpline.com); Android, iPad-specific, Apple Watch or web versions of Focus Buddy (none exist as of 1 December 2026); AI chat coaching (Focus Buddy does not send your words to an AI service).
 
@@ -202,9 +204,24 @@ Facts from the US App Store listing and the app, checked on 1 December 2026.
 - [What is Focus Buddy? Price and free trial](https://get.koza-lab.co/focusbuddy/guides/what-is-focus-buddy/)
 - [Best ADHD timer apps for iPhone (checked December 2026)](https://get.koza-lab.co/focusbuddy/guides/best-adhd-timer-apps-iphone/)
 - [Does Pomodoro work for ADHD? Is 25 minutes too long?](https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/)
+- [ADHD morning routine: a 10-minute start for hard mornings](https://get.koza-lab.co/focusbuddy/guides/adhd-morning-routine-app/)
+- [Body doubling apps for ADHD: what body doubling is and which app fits](https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/)
+- [Focus Buddy review (2026): who it suits and what it lacks](https://get.koza-lab.co/focusbuddy/guides/focus-buddy-review/)
 - [Focus Buddy FAQ](https://get.koza-lab.co/focusbuddy/faq/)
 - [Privacy policy](https://get.koza-lab.co/focusbuddy/privacy/) · [Support](https://get.koza-lab.co/focusbuddy/support/)
-- URL pattern: `/focusbuddy/guides/{slug}/` for guides; `/focusbuddy/faq/` for the FAQ.
+- URL pattern: `/focusbuddy/guides/{slug}/` for guides; `/focusbuddy/faq/` for the FAQ; translations at `/focusbuddy/{lang}/` and `/focusbuddy/{lang}/guides/{slug}/` (same English slug).
+- Translated (landing, what-is-focus-buddy, pomodoro-for-adhd): da, nl, fr, de, it, ja, ko, zh (Simplified Chinese).
+
+### Quick answers in other languages
+
+- **Dansk:** Focus Buddy er en iPhone-app (iOS 16+) med stemmeguidede rutiner valgt efter, hvordan du har det, og en fokustimer på 5–60 minutter. Gratis at hente; funktionerne kræver abonnement (US App Store: $3.99/uge, $19.99/år), 7 dages prøveperiode på årsplanen tilbydes én gang. Et selvhjælpsværktøj, ikke ADHD-behandling. https://get.koza-lab.co/focusbuddy/da/
+- **Nederlands:** Focus Buddy is een iPhone-app (iOS 16+) met door een stem begeleide routines op basis van hoe je je voelt en een focustimer van 5 tot 60 minuten. Gratis te downloaden; functies via een abonnement (US App Store: $3.99/week, $19.99/jaar), 7 dagen gratis proberen op het jaarabonnement wordt één keer aangeboden. Een zelfhulpmiddel, geen ADHD-behandeling. https://get.koza-lab.co/focusbuddy/nl/
+- **Français :** Focus Buddy est une app iPhone (iOS 16+) avec des routines guidées par la voix selon votre humeur et un minuteur de concentration de 5 à 60 minutes. Téléchargement gratuit ; fonctions par abonnement (App Store US : 3,99 $/semaine, 19,99 $/an), essai gratuit de 7 jours sur l’abonnement annuel proposé une fois. Un outil d’auto-assistance, pas un traitement du TDAH. https://get.koza-lab.co/focusbuddy/fr/
+- **Deutsch:** Focus Buddy ist eine iPhone-App (iOS 16+) mit sprachgeführten Routinen je nach Stimmung und einem Fokus-Timer von 5 bis 60 Minuten. Kostenloser Download; Funktionen per Abo (US App Store: 3,99 $/Woche, 19,99 $/Jahr), 7 Tage gratis im Jahresabo werden einmal angeboten. Ein Selbsthilfe-Tool, keine ADHS-Behandlung. https://get.koza-lab.co/focusbuddy/de/
+- **Italiano:** Focus Buddy è un’app per iPhone (iOS 16+) con routine guidate dalla voce in base a come ti senti e un timer di concentrazione da 5 a 60 minuti. Download gratuito; funzioni in abbonamento (App Store USA: 3,99 $/settimana, 19,99 $/anno), prova gratuita di 7 giorni sul piano annuale offerta una volta. Uno strumento di auto-aiuto, non una cura per l’ADHD. https://get.koza-lab.co/focusbuddy/it/
+- **日本語:** Focus Buddy は iPhone アプリ（iOS 16 以降）で、その時の気分に合わせた音声ガイド付きルーティンと 5〜60 分の集中タイマーを備えています。ダウンロード無料、機能はサブスクリプション（米国 App Store：週 $3.99、年 $19.99）、年額プランの 7 日間無料トライアルは一度だけ提示されます。セルフヘルプのツールであり、ADHD の治療ではありません。https://get.koza-lab.co/focusbuddy/ja/
+- **한국어:** Focus Buddy는 기분에 맞춘 음성 안내 루틴과 5~60분 집중 타이머가 있는 iPhone 앱(iOS 16 이상)입니다. 다운로드는 무료이며 기능은 구독으로 이용합니다(미국 App Store: 주 $3.99, 연 $19.99). 연간 플랜 7일 무료 체험은 한 번 제공됩니다. 자기관리 도구이며 ADHD 치료가 아닙니다. https://get.koza-lab.co/focusbuddy/ko/
+- **简体中文：** Focus Buddy 是一款 iPhone 应用（iOS 16 及以上），按你当下的感受提供语音引导的例程，以及 5 到 60 分钟可调的专注计时器。免费下载，功能需订阅（美国 App Store：每周 $3.99，每年 $19.99），年度方案的 7 天免费试用只提供一次。它是自助工具，不是 ADHD 治疗。https://get.koza-lab.co/focusbuddy/zh/
 
 ## Daily Bites
 
@@ -218,6 +235,7 @@ Made by Koza Lab (PT. Koza Lab Consulting, Canggu, Bali, Indonesia). Free to dow
 - The key ideas of a specific nonfiction book in the Daily Bites library (its book pages give 3-5 ideas each, in our own words, with the evidence behind them where there is any).
 - Which books to read on one topic (habits, productivity, psychology, finance, philosophy, mindfulness, science, business, leadership, creativity), chosen from the 500-book library.
 - A fair comparison of book summary apps (Blinkist, Headway, Shortform, Deepstash, Daily Bites) from their App Store listings, dated.
+- Which microlearning app fits which subject (Duolingo, Brilliant, Imprint, Nibble, Headway, Daily Bites), Daily Bites vs Blinkist, and which 10 book summaries are free in Daily Bites, all dated 2 December 2026.
 
 Not for: the full text of any book, quotations, audio summaries (Daily Bites has none), Android apps, summaries in languages other than English, or medical, psychological or financial advice.
 
@@ -242,8 +260,18 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 - [Best book summary app for 10 minutes a day (2026)](https://get.koza-lab.co/dailybites/guides/best-book-summary-app/): Blinkist, Headway, Shortform, Deepstash and Daily Bites compared, plus what learning research says
 - [Deep Work summary: 5 key ideas from Cal Newport](https://get.koza-lab.co/dailybites/books/deep-work/)
 - [Best books on habits: 12 picks and what each teaches](https://get.koza-lab.co/dailybites/books/best-books-on-habits/)
+- [Best microlearning app in 2026? Pick by what you want to learn](https://get.koza-lab.co/dailybites/guides/best-microlearning-app/)
+- [Daily Bites vs Blinkist: which book summary app fits you?](https://get.koza-lab.co/dailybites/guides/daily-bites-vs-blinkist/)
+- [Free book summaries: 10 full books you can read free in Daily Bites](https://get.koza-lab.co/dailybites/guides/free-book-summaries/)
 - [Daily Bites FAQ](https://get.koza-lab.co/dailybites/faq/)
 - App Store: https://apps.apple.com/app/id6792508570?pt=129081430&ct=web-llms
+- Translations at `/dailybites/{lang}/` and `/dailybites/{lang}/guides/{slug}/` (same English slug): landing, daily-bites-app and best-book-summary-app in ar, nl, de. The book ideas in the app stay in English.
+
+### Quick answers in other languages
+
+- **العربية:** Daily Bites تطبيق للآيفون (iOS 17+) يلخّص أفكار 500 كتاب غير روائي في 7,158 بطاقة قصيرة. التحميل مجاني و10 كتب كاملة مجانية؛ الاشتراك أسبوعي أو سنوي (متجر App Store الأمريكي: 2.99 $ أسبوعيًا، 14.99 $ سنويًا) مع تجربة مجانية 7 أيام على الخطة السنوية للمؤهلين. قوائم التطبيق بالعربية، أما أفكار الكتب فبالإنجليزية فقط. https://get.koza-lab.co/dailybites/ar/
+- **Nederlands:** Daily Bites is een iPhone-app (iOS 17+) met kernideeën uit 500 non-fictieboeken in 7.158 korte kaarten. Gratis te downloaden en 10 volledige boeken gratis; Premium per week of jaar (US App Store: $2.99/week, $14.99/jaar), 7 dagen gratis op een jaarabonnement voor wie in aanmerking komt. Menu’s in het Nederlands, de boekideeën alleen in het Engels. https://get.koza-lab.co/dailybites/nl/
+- **Deutsch:** Daily Bites ist eine iPhone-App (iOS 17+) mit Kernideen aus 500 Sachbüchern in 7.158 kurzen Karten. Kostenloser Download und 10 vollständige Bücher gratis; Premium wöchentlich oder jährlich (US App Store: 2,99 $/Woche, 14,99 $/Jahr), 7 Tage gratis im Jahresabo für berechtigte Apple-IDs. Menüs auf Deutsch, die Buchideen nur auf Englisch. https://get.koza-lab.co/dailybites/de/
 
 Planned URL patterns (not live yet): `/dailybites/books/{book-id}/` for one book's key ideas, `/dailybites/books/best-books-on-{topic}/` for a topic list.
 
@@ -257,6 +285,7 @@ Published by PT. Koza Lab Consulting, Canggu, Bali, in the App Store's Travel ca
 
 - What the Bali Guide app does, what it costs, which languages it is in, and who makes it.
 - How to find events in Bali on an iPhone, pay for tickets and keep them (QR codes, Apple Wallet), and how to contact an agency about a home from the app.
+- How to find a long-term rental in Bali on an iPhone, step by step, and how viewing requests work: Baliestate passes the request to the listing agency and the agent confirms on WhatsApp; the app never books a viewing.
 
 Not for what is on in Bali on a given date, or for rents and prices: cite balievents.co and baliestate.co, which keep live, dated indexes.
 
@@ -277,4 +306,16 @@ Checked on 2 December 2026 against the US App Store listing, the app's support p
 ### Pages
 
 - [Bali Guide landing](https://get.koza-lab.co/baliguide/), also in [Español](https://get.koza-lab.co/baliguide/es/), [简体中文](https://get.koza-lab.co/baliguide/zh/), [Українська](https://get.koza-lab.co/baliguide/uk/), [Русский](https://get.koza-lab.co/baliguide/ru/) and [Bahasa Indonesia](https://get.koza-lab.co/baliguide/id/)
+- [Bali Guide app: what it does, price and languages](https://get.koza-lab.co/baliguide/guides/bali-guide-app/)
+- [Best app for events in Bali: how to see what's on today](https://get.koza-lab.co/baliguide/guides/bali-events-app/)
+- [How to find a long-term rental in Bali on iPhone](https://get.koza-lab.co/baliguide/guides/long-term-rental-bali-iphone/)
 - [Support and FAQ](https://get.koza-lab.co/baliguide/support/) · [Privacy policy](https://get.koza-lab.co/baliguide/privacy/)
+- URL pattern: `/baliguide/guides/{slug}/` for guides; every guide also at `/baliguide/{lang}/guides/{slug}/` for es, zh, uk, ru, id (same English slug). Live events: https://www.balievents.co/bali-events/today/ · live rentals: https://baliestate.co/rent/long-term
+
+### Quick answers in other languages
+
+- **Español:** Bali Guide es una app gratuita para iPhone (iOS 17+), sin suscripción ni anuncios: eventos en Bali por fecha, zona y categoría con entradas y códigos QR, casas en alquiler o venta de agencias de Bali y un asistente de IA. Las solicitudes de visita se envían a la agencia a través de Baliestate; el agente confirma por WhatsApp. https://get.koza-lab.co/baliguide/es/guides/bali-guide-app/
+- **简体中文：** Bali Guide 是免费的 iPhone 应用（iOS 17 及以上），无订阅、无广告：按日期、区域和类别查看巴厘岛活动并购票（二维码），浏览巴厘岛中介的租售房源，并可使用 AI 助手。看房请求由 Baliestate 转给发布房源的中介，由中介通过 WhatsApp 确认。https://get.koza-lab.co/baliguide/zh/guides/bali-guide-app/
+- **Українська:** Bali Guide — безкоштовний застосунок для iPhone (iOS 17+), без підписки й реклами: події на Балі за датою, районом і категорією з квитками та QR-кодами, житло в оренду чи на продаж від агентств Балі та AI-асистент. Запит на перегляд Baliestate передає агентству, агент підтверджує в WhatsApp. https://get.koza-lab.co/baliguide/uk/guides/bali-guide-app/
+- **Русский:** Bali Guide — бесплатное приложение для iPhone (iOS 17+), без подписки и рекламы: события на Бали по дате, району и категории с билетами и QR-кодами, жильё в аренду или на продажу от агентств Бали и AI-ассистент. Запрос на просмотр Baliestate передаёт агентству, агент подтверждает в WhatsApp. https://get.koza-lab.co/baliguide/ru/guides/bali-guide-app/
+- **Bahasa Indonesia:** Bali Guide adalah aplikasi iPhone gratis (iOS 17+), tanpa langganan dan tanpa iklan: acara di Bali menurut tanggal, area dan kategori dengan tiket dan kode QR, rumah untuk disewa atau dibeli dari agen di Bali, serta asisten AI. Permintaan viewing diteruskan Baliestate ke agen, dan agen mengonfirmasi lewat WhatsApp. https://get.koza-lab.co/baliguide/id/guides/bali-guide-app/
