@@ -21,8 +21,14 @@ const APPS = {
   gloura: { id: 6760882839, landings: ['gloura/index.html'] },
   maxme: { id: 6762292372, landings: ['maxme/index.html'] },
   taller: { id: 6762211945, landings: ['taller/index.html'] },
-  dailybites: { id: 6792508570, landings: ['dailybites/index.html'] },
-  focusbuddy: { id: 6792304013, landings: ['focusbuddy/index.html'] },
+  dailybites: {
+    id: 6792508570,
+    landings: ['dailybites/index.html', ...['ar', 'nl', 'de'].map((l) => `dailybites/${l}/index.html`)],
+  },
+  focusbuddy: {
+    id: 6792304013,
+    landings: ['focusbuddy/index.html', ...['da', 'nl', 'fr', 'de', 'it', 'ja', 'ko', 'zh'].map((l) => `focusbuddy/${l}/index.html`)],
+  },
   baliguide: {
     id: 6818793293,
     landings: ['baliguide/index.html', ...['es', 'zh', 'uk', 'ru', 'id'].map((l) => `baliguide/${l}/index.html`)],
