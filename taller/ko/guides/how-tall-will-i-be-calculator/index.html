@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>내 키는 몇 cm까지 클까? 부모 키로 예상 키 계산하기</title>
+<meta name="description" content="부모의 키를 더하고 남자는 13 cm를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 대부분의 성인은 이 목표 키에서 약 8.5 cm 이내에 들어갑니다.">
+<link rel="canonical" href="https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="en" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="de" href="https://get.koza-lab.co/taller/de/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="id" href="https://get.koza-lab.co/taller/id/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="ja" href="https://get.koza-lab.co/taller/ja/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="ko" href="https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="es" href="https://get.koza-lab.co/taller/es/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="zh-Hant" href="https://get.koza-lab.co/taller/zh/guides/how-tall-will-i-be-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="내 키는 몇 cm까지 클까? 부모 키로 예상 키 계산하기">
+<meta property="og:description" content="부모의 키를 더하고 남자는 13 cm를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 대부분의 성인은 이 목표 키에서 약 8.5 cm 이내에 들어갑니다.">
+<meta property="og:url" content="https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/">
+<meta name="apple-itunes-app" content="app-id=6762211945, app-argument=https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{--ink:#0A0A0D;--paper:#F2EFEA;--dim:#6b6870;--line:rgba(10,10,13,.12);--accent:#C4553B}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:17px/1.65 "Bricolage Grotesque","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+@media (prefers-color-scheme:dark){:root{--ink:#F2EFEA;--paper:#0A0A0D;--dim:#9a97a0;--line:rgba(242,239,234,.14)}}
+main{max-width:720px;margin:0 auto;padding:28px 18px 64px}
+nav.crumbs{font:12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+nav.crumbs a{color:inherit}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:.4em 0 .3em}
+h2{font-size:24px;line-height:1.25;margin:1.8em 0 .5em}
+h3{font-size:19px;margin:1.4em 0 .4em}
+a{color:var(--accent)}
+p.lede{color:var(--dim);margin-top:0}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--accent);color:var(--dim)}
+.cta{margin:2.4em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
+.cta a.btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}
+footer{margin-top:48px;font-size:14px;color:var(--dim)}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://koza-lab.co/#organization",
+   "name": "Koza Lab",
+   "legalName": "PT. Koza Lab Consulting",
+   "url": "https://koza-lab.co/",
+   "sameAs": [
+    "https://www.linkedin.com/company/koza-lab/"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://get.koza-lab.co/taller/#app",
+   "name": "TallerBoost",
+   "operatingSystem": "iOS",
+   "url": "https://get.koza-lab.co/taller/",
+   "installUrl": "https://apps.apple.com/app/id6762211945"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koza Lab 앱",
+     "item": "https://get.koza-lab.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "TallerBoost",
+     "item": "https://get.koza-lab.co/taller/ko/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "가이드",
+     "item": "https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "내 키는 몇 cm까지 클까? 부모 키로 예상 키 계산하기",
+   "description": "부모의 키를 더하고 남자는 13 cm를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 대부분의 성인은 이 목표 키에서 약 8.5 cm 이내에 들어갑니다.",
+   "mainEntityOfPage": "https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/",
+   "inLanguage": "ko",
+   "dateModified": "2026-12-02",
+   "author": {
+    "@id": "https://koza-lab.co/#organization"
+   },
+   "publisher": {
+    "@id": "https://koza-lab.co/#organization"
+   },
+   "about": {
+    "@id": "https://get.koza-lab.co/taller/#app"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "ko",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "부모 키로 내 키를 어떻게 계산하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아버지와 어머니의 키를 더하세요. 남자는 13 cm(5 in)를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 대부분의 사람은 결과에서 약 8.5 cm 이내에 들어갑니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "부모 키 중간값 공식은 정확한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "유용한 가족 범위를 알려 주지만, 개인 예측은 몇 센티미터씩 빗나갈 수 있습니다. 키 차이는 대부분 유전으로 설명되고, 나머지는 영양, 건강, 사춘기 시기가 차지합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "몇 살에 키 성장이 멈추나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "대부분의 여자는 13~15세, 대부분의 남자는 15~17세 무렵 사춘기가 끝날 때쯤 성장판이 닫히면서 성장이 끝납니다. 10대 후반에 조금 더 자라는 사람도 있습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "운동이나 스트레칭으로 예상 키를 늘릴 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 꾸준한 활동, 식사, 수면은 자라는 아이가 유전적 범위에 도달하도록 돕지만 그 이상으로 키를 키우지는 않습니다. 성장판이 닫힌 뒤에는 스트레칭과 자세 운동이 본래 키대로 서도록 도와줄 뿐입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "입양된 아이에게도 이 공식이 맞나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "키의 유전적 부분을 추정하는 공식이므로 친부모의 키가 필요합니다. 친부모의 키를 모르면 의사가 대신 아이 자신의 성장 도표를 시간에 따라 볼 수 있습니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab 앱</a> / <a href="https://get.koza-lab.co/taller/ko/">TallerBoost</a> / <a href="https://get.koza-lab.co/taller/ko/guides/how-tall-will-i-be-calculator/">가이드</a></nav>
+<h1>내 키는 몇 cm까지 클까? 부모 키 중간값 공식</h1>
+<p>가장 빠른 답은 부모의 키를 이용하는 것입니다. 두 사람의 키를 더하고, 남자는 13 cm(5 in)를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 의사들은 이 결과를 부모 키 중간값 또는 "목표" 키라고 부르며, 대부분의 사람은 그보다 약 8.5 cm(약 3.3 in) 위아래 범위 안에 들어갑니다(<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>). 이는 범위일 뿐 약속이 아니며, 나중에 "되찾을" 수 있는 센티미터에 대해서는 아무것도 말해 주지 않습니다.</p>
+<p><em>이 페이지는 일반 정보이며 의학적 조언이 아닙니다. 본인이나 자녀의 성장이 걱정된다면 의사와 상담하세요.</em></p>
+<h2>부모 키 중간값 공식이란?</h2>
+<p>이 공식은 1970년 Tanner와 Goldstein의 연구에서 나왔으며, 지금도 아이의 성장이 가족에 맞는지 판단하기 위해 진료 현장에서 일상적으로 쓰입니다(<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12797921/">BMC Pediatrics, 2025</a>). 13 cm 차이는 성인 남녀의 평균 키 차이를 반영합니다(<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>).</p>
+<p><strong>남자:</strong> (아버지 키 + 어머니 키 + 13 cm) ÷ 2</p>
+<p><strong>여자:</strong> (아버지 키 + 어머니 키 − 13 cm) ÷ 2</p>
+<p>인치로 계산할 때는 13 cm 대신 5 in를 쓰세요(13 cm는 약 5.1 in).</p>
+<p>결과 주변의 일반적인 범위는 ±8.5 cm이며, MSD Manual은 이를 약 2 표준편차라고 설명합니다. 범위의 폭에 대해 모든 출처가 같은 것은 아닙니다. 미국소아과학회(American Academy of Pediatrics)의 임상 성장 가이드는 약 ±10 cm의 더 넓은 범위를 사용합니다(<a href="https://eqipp.aap.org/courses/growth2/mn/clinical-guide/popups/mid-parental-height">AAP EQIPP clinical guide</a>). 어느 쪽이든 솔직한 해석은 밀리미터 단위의 한 숫자가 아니라 "이 범위 어딘가"입니다.</p>
+<h3>단계별 계산</h3>
+<ol>
+<li>부모 두 분의 키를 맨발로 똑바로 선 상태에서, 가능하면 아침에 재세요(사람은 밤에 자고 난 뒤 조금 더 큽니다).</li>
+<li>두 사람의 키를 더하세요.</li>
+<li>아들이면 13 cm를 더하고, 딸이면 13 cm를 빼세요.</li>
+<li>2로 나누세요. 그것이 목표 키입니다.</li>
+<li>8.5 cm를 빼고 더해 예상 범위를 구하세요.</li>
+</ol>
+<h2>흔한 부모 키로 계산하면 얼마일까?</h2>
+<p>위 공식을 적용한 계산 예시이며 소수점 첫째 자리로 반올림했습니다. 실제 관찰된 결과가 아니라 계산값입니다.</p>
+<table>
+<thead>
+<tr>
+<th>아버지</th>
+<th>어머니</th>
+<th>남자: 목표 (범위)</th>
+<th>여자: 목표 (범위)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>170 cm</td>
+<td>155 cm</td>
+<td>169.0 cm (160.5–177.5)</td>
+<td>156.0 cm (147.5–164.5)</td>
+</tr>
+<tr>
+<td>175 cm</td>
+<td>160 cm</td>
+<td>174.0 cm (165.5–182.5)</td>
+<td>161.0 cm (152.5–169.5)</td>
+</tr>
+<tr>
+<td>178 cm</td>
+<td>165 cm</td>
+<td>178.0 cm (169.5–186.5)</td>
+<td>165.0 cm (156.5–173.5)</td>
+</tr>
+<tr>
+<td>180 cm</td>
+<td>168 cm</td>
+<td>180.5 cm (172.0–189.0)</td>
+<td>167.5 cm (159.0–176.0)</td>
+</tr>
+<tr>
+<td>185 cm</td>
+<td>170 cm</td>
+<td>184.0 cm (175.5–192.5)</td>
+<td>171.0 cm (162.5–179.5)</td>
+</tr>
+</tbody>
+</table>
+<p>참고로, CDC 연령별 신장 성장 도표에서 20세의 중앙값(50번째 백분위수) 키는 남자 약 176.8 cm, 여자 약 163.3 cm입니다(<a href="https://www.cdc.gov/growthcharts/data/zscore/statage.csv">CDC 성장 도표 데이터</a>; <a href="https://www.cdc.gov/growthcharts/">CDC 성장 도표</a>).</p>
+<h2>부모 키로 하는 키 예측은 얼마나 정확할까?</h2>
+<p>가족 평균으로는 꽤 괜찮지만, 한 사람에게는 느슨한 추정입니다. 사람들 사이의 키 차이는 대부분 유전으로 설명됩니다. 과학자들은 그중 약 80%가 수백 가지 유전자 변이에 걸친 유전적 DNA 차이에서 온다고 추정합니다(<a href="https://medlineplus.gov/genetics/understanding/traits/height/">MedlinePlus Genetics, NIH</a>). 나머지는 어린 시절의 영양, 질병, 의료 같은 요인에서 옵니다. Mayo Clinic은 아이의 성인 키를 확실하게 예측하는 방법은 없다고 분명히 말합니다(<a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/exercise/faq-20057990">Mayo Clinic</a>).</p>
+<p>공식의 알려진 약점:</p>
+<ul>
+<li><strong>부모가 매우 크거나 매우 작은 경우.</strong> 키가 유난히 큰 부모의 자녀는 공식보다 조금 덜 크고, 유난히 작은 부모의 자녀는 공식보다 조금 덜 작은 경향이 있습니다. 이를 평균으로의 회귀라고 합니다.</li>
+<li><strong>형제자매도 다릅니다.</strong> 같은 부모를 둔 두 형제는 같은 목표 키를 받지만, 실제로는 몇 센티미터 차이가 날 수 있습니다.</li>
+<li><strong>사춘기 시기.</strong> 공식은 성장이 빠른지 늦은지를 고려하지 않으며, 이는 성장이 일어나는 시기를 바꿉니다(얼마나 크는지가 꼭 바뀌는 것은 아닙니다).</li>
+<li><strong>질환.</strong> 일부 질환은 성장에 영향을 줍니다. 아이가 가족 범위보다 훨씬 낮게 자라고 있다면 스트레칭을 더 열심히 할 것이 아니라 의사를 찾아가야 합니다.</li>
+</ul>
+<h2>성인 키를 예측하는 다른 방법은?</h2>
+<table>
+<thead>
+<tr>
+<th>방법</th>
+<th>필요한 것</th>
+<th>연령</th>
+<th>참고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>부모 키 중간값(Tanner) 목표 키</td>
+<td>부모 두 분의 키, 아이의 성별</td>
+<td>전 연령</td>
+<td>약 ±8.5 cm의 가족 범위를 제공합니다. 진료 현장에서 참고 기준으로 쓰입니다.</td>
+</tr>
+<tr>
+<td>Khamis-Roche</td>
+<td>아이의 현재 키와 몸무게, 부모 두 분의 키</td>
+<td>약 4~17.5세</td>
+<td><em>Pediatrics</em>(1994)에 발표. 미국 백인 아동을 대상으로 개발되어 다른 집단에서는 정확도가 떨어질 수 있습니다.</td>
+</tr>
+<tr>
+<td>골연령(손 X선 촬영)</td>
+<td>전문의가 판독한 X선 사진, 현재 키</td>
+<td>어린이와 청소년</td>
+<td>의사가 시행합니다. 성장판이 얼마나 성숙했는지를 반영하므로 남은 성장 여지를 보여 줍니다.</td>
+</tr>
+<tr>
+<td>"2세 때 키의 두 배"</td>
+<td>2세(남자) 또는 약 18개월(여자) 때의 키</td>
+<td>유아</td>
+<td>대략적인 경험칙이며 임상적 방법이 아닙니다.</td>
+</tr>
+</tbody>
+</table>
+<p>이미 급성장기를 지난 청소년이라면 현재 키가 가장 좋은 예측 지표인 경우가 많습니다. 사춘기가 끝나고 성장판이 닫히면 성장은 대부분 끝나며, 여자는 13~15세, 남자는 15~17세 무렵입니다(<a href="https://kidshealth.org/en/parents/growth-plates.html">KidsHealth, Nemours</a>). 여자의 경우 교과서에서는 초경 이후 평균 약 6~8 cm 자란다고 하지만, 2024년 예테보리 대학교(University of Gothenburg) 연구에서는 실제 범위가 매우 넓은 것으로 나타났습니다(<a href="https://www.gu.se/en/news/large-variation-in-how-girls-grow-after-their-first-period">University of Gothenburg</a>).</p>
+<h2>예상 키를 바꿀 수 있을까?</h2>
+<p>대부분의 "키 크는" 광고가 말하는 방식으로는 아닙니다. 아이나 청소년이 아직 자라는 동안 중요한 것은 몸이 유전적 범위에 도달하게 해 주는 기본입니다. 충분한 음식과 단백질, 충분한 수면, 질병 치료, 꾸준한 신체 활동입니다(<a href="https://medlineplus.gov/genetics/understanding/traits/height/">MedlinePlus Genetics, NIH</a>). 이것이 부족하면 키를 잃을 수 있지만, 완벽하게 지킨다고 유전자가 허락하는 것 이상으로 키가 크지는 않습니다.</p>
+<p>성장판이 닫힌 뒤에는 뼈가 더 길어지지 않습니다(<a href="https://kidshealth.org/en/parents/growth-plates.html">KidsHealth, Nemours</a>). 그래도 바뀔 수 있는 것은 얼마나 곧게 <em>서느냐</em>입니다. 구부정한 자세, 앞으로 나온 머리, 둥근 어깨는 측정 키를 조금 줄이고, 바른 자세는 그중 일부를 되찾아 줍니다. 의사와 물리치료사들은 스트레칭이 뼈 길이를 바꾸지 않고 자세를 통해 더 곧게 서도록 돕는다고 설명합니다(<a href="https://health.clevelandclinic.org/does-stretching-make-you-taller">Cleveland Clinic</a>). 척추 디스크도 낮 동안 눌리기 때문에 저녁에는 아침보다 조금 작게 측정됩니다. 한 연구에서는 약 7시간 동안 평균 6 mm 이상 줄어든 것으로 나타났습니다(<a href="https://orca.cardiff.ac.uk/id/eprint/145526/">Coles et al., Cardiff University</a>).</p>
+<h2>키 때문에 언제 병원에 가야 할까?</h2>
+<p>공식은 진단이 아니라 참고용으로 쓰세요. 부모를 위한 NHS(영국 국민보건서비스) 안내는 다음과 같은 경우 GP나 의사와 상담할 것을 권합니다(<a href="https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/short-height-children">Kingston and Richmond NHS</a>):</p>
+<ul>
+<li>아이의 키가 6개월 동안 자라지 않았을 때,</li>
+<li>아이가 성장 도표에서 더 낮은 백분위 선으로 떨어졌을 때,</li>
+<li>키가 작으면서 배앓이, 두통, 잦은 감염 같은 다른 증상이 함께 있을 때.</li>
+</ul>
+<p>아이의 키가 부모 키로 예상되는 범위보다 훨씬 낮거나 성장이 느려지고 있다면 역시 검진을 받아 볼 만합니다. 키가 작아 의뢰된 아이들 대부분은 치료가 필요하지 않은 것으로 밝혀지지만, 그것을 판단할 수 있는 사람은 의사입니다.</p>
+<h2>TallerBoost는 이 공식을 어떻게 쓰나요</h2>
+<p>Koza Lab의 iPhone 앱 TallerBoost는 입력한 부모의 키를 바탕으로 같은 부모 키 중간값 공식에서 키 예측을 시작하고, 입력한 수면과 활동 습관에 따라 약간 조정합니다. 예측값을 현재 키 옆에 보여 주고 측정값을 시간에 따라 기록할 수 있어, 실제 키가 예측과 비교해 어떻게 변하는지 볼 수 있습니다. 앱의 숫자도 이 페이지의 공식과 똑같이 대하세요. 의학적 예측이 아니라 범위가 있는 추정치입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>부모 키로 내 키를 어떻게 계산하나요?</h3>
+<p>아버지와 어머니의 키를 더하세요. 남자는 13 cm(5 in)를 더하고 여자는 13 cm를 뺀 뒤 2로 나누세요. 대부분의 사람은 결과에서 약 8.5 cm 이내에 들어갑니다.</p>
+<h3>부모 키 중간값 공식은 정확한가요?</h3>
+<p>유용한 가족 범위를 알려 주지만, 개인 예측은 몇 센티미터씩 빗나갈 수 있습니다. 키 차이는 대부분 유전으로 설명되고, 나머지는 영양, 건강, 사춘기 시기가 차지합니다.</p>
+<h3>몇 살에 키 성장이 멈추나요?</h3>
+<p>대부분의 여자는 13~15세, 대부분의 남자는 15~17세 무렵 사춘기가 끝날 때쯤 성장판이 닫히면서 성장이 끝납니다. 10대 후반에 조금 더 자라는 사람도 있습니다.</p>
+<h3>운동이나 스트레칭으로 예상 키를 늘릴 수 있나요?</h3>
+<p>아니요. 꾸준한 활동, 식사, 수면은 자라는 아이가 유전적 범위에 도달하도록 돕지만 그 이상으로 키를 키우지는 않습니다. 성장판이 닫힌 뒤에는 스트레칭과 자세 운동이 본래 키대로 서도록 도와줄 뿐입니다.</p>
+<h3>입양된 아이에게도 이 공식이 맞나요?</h3>
+<p>키의 유전적 부분을 추정하는 공식이므로 친부모의 키가 필요합니다. 친부모의 키를 모르면 의사가 대신 아이 자신의 성장 도표를 시간에 따라 볼 수 있습니다.</p>
+<hr />
+<p>측정값을 기록하고 매일의 자세·스트레칭 루틴을 한곳에서 관리하고 싶다면 <a href="https://apps.apple.com/app/id6762211945?pt=129081430&amp;ct=web-guide-how-tall-will-i-be-calculator-ko">App Store에서 TallerBoost 다운로드</a>. 다운로드는 무료이며, 설정 후 사용하려면 구독이 필요하고 연간 플랜에는 7일 무료 체험이 있습니다.</p>
+<p><em>2026년 12월 업데이트.</em></p><div class="cta"><strong>TallerBoost</strong> — Koza Lab이 만든 iPhone 앱입니다.<br><a class="btn" href="https://apps.apple.com/app/id6762211945?pt=129081430&ct=web-guide-how-tall-will-i-be-calculator-ko">App Store에서 받기</a></div>
+<p class="langs">이 페이지의 다른 언어: <a href="/taller/guides/how-tall-will-i-be-calculator/" hreflang="en" lang="en">English</a> · <a href="/taller/de/guides/how-tall-will-i-be-calculator/" hreflang="de" lang="de">Deutsch</a> · <a href="/taller/id/guides/how-tall-will-i-be-calculator/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/taller/ja/guides/how-tall-will-i-be-calculator/" hreflang="ja" lang="ja">日本語</a> · <a href="/taller/es/guides/how-tall-will-i-be-calculator/" hreflang="es" lang="es">Español</a> · <a href="/taller/zh/guides/how-tall-will-i-be-calculator/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+<footer>발행: <a href="https://koza-lab.co/">Koza Lab</a> (PT. Koza Lab Consulting), 발리 짱구(Canggu).</footer>
+</main>
+</body>
+</html>

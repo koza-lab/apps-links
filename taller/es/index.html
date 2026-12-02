@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TallerBoost: predicción de altura y postura para iPhone</title>
+<link rel="canonical" href="https://get.koza-lab.co/taller/es/">
+<link rel="alternate" hreflang="en" href="https://get.koza-lab.co/taller/">
+<link rel="alternate" hreflang="de" href="https://get.koza-lab.co/taller/de/">
+<link rel="alternate" hreflang="id" href="https://get.koza-lab.co/taller/id/">
+<link rel="alternate" hreflang="ja" href="https://get.koza-lab.co/taller/ja/">
+<link rel="alternate" hreflang="ko" href="https://get.koza-lab.co/taller/ko/">
+<link rel="alternate" hreflang="es" href="https://get.koza-lab.co/taller/es/">
+<link rel="alternate" hreflang="zh-Hant" href="https://get.koza-lab.co/taller/zh/">
+<link rel="alternate" hreflang="x-default" href="https://get.koza-lab.co/taller/">
+<meta property="og:url" content="https://get.koza-lab.co/taller/es/">
+<meta name="description" content="Calcula tu rango de estatura adulta según la altura de tus padres, registra tus medidas y sigue una rutina diaria de postura. Sin promesas de crecer. Descarga gratis.">
+<meta name="theme-color" content="#0A0A0D">
+<meta property="og:title" content="TallerBoost: predicción de altura y postura para iPhone">
+<meta property="og:description" content="Calcula tu rango de estatura adulta según la altura de tus padres, registra tus medidas y sigue una rutina diaria de postura. Sin promesas de crecer. Descarga gratis.">
+<meta name="apple-itunes-app" content="app-id=6762211945">
+<link rel="icon" href="data:image/webp;base64,UklGRnYNAABXRUJQVlA4WAoAAAAwAAAAvwAAvwAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZBTFBI9wMAAA2gNf3/qjb6QnrIiRtnQnOmRIjW/dK9NPICukLd3b1ddzeg3hfAUHe5XN+tRYaBCnFXmkOSlQj63V5tImICEMCRifEaQC3nGvSyThIRaj111e5njnJ3L9Dd2vwSIVaVP2Mk4jJGRSOEi5JO1htyZTXQ+dzVhqr7pX2hImblKrg9CKeJYyZqkVQgw2LtCDptqvEthGlRilOtWikculRTH0Tjlo4fhzCvecv44M+LD4JkxBWlFwzOmzVZWOwNgozVW8GiOi3f/rnZFWAprxWBSmHnfPu5hkDKPKWAzcx1003OgEkuOQhChTz727bGwNB91ANSzVG7qgMh5xRojVi431ThN6FkO5g1nP/UpvhpuwHcphx3fOqfzzxgV9qQsM0PwnYP+BXfTPhU8VmJAQyLGxw2X+VsB8fS8U8rfKM7BZZTzpuqfZH8EXg27N/V6IOSHqKwMMo2tMyDYDrC/LZzKCmnQLbd1DCE1xS28qafG1xGEdgW1tldg1oNvjPnmwczYith2Pm5dxBXwLhgXzzQOIUy5AsPBljay1na5Iv9aceDc/WsP+v7SR1HGuY9qOnHCNqNl/p5i7e3Dv0rBrxrhA4AK4nDSiuAVcytsgAqMK9CH/LdzMXJpZjhYU4quI+RYF5MqgL9kXHcadsSM7ib6Iofxd2Y55po7hI78cpfzZ5aZk/OZS/XwJ5Bz55eZk/WsaeT2JNE9kQM+3/Y/8P+/z/oHpE8T51EXl21jrxqt0ye+5mevGcOA3mO8lzyyt0yee5eNXm9eOXf3ZlIXXN06/Mx1D1KbXZNpO73yJdtWurq8R+wKkkkztME3C+QiKt7ApTKccS1uYE+qIjrAwDLKuIs/7KuJM76rw5BQ1u38i8ceou2Q+j3kpG2S/3VPJhH2k1tf/V/zlJT1nsXA16cnEZZ5a8DPRDyKStVBsJiu0CYUoRBej/fSdjHGLR5fiZdzhuDc9nXCWQp32GI56bnkVX241AaTHayijBk59vmCKJ6VsOHtqiFRF3r8kXjrv0GmhzvwqfVpvMpJDUsg48rPj0uUVR3GD63OTaIBHm+EXynfJrwpkiP53QL/LktYYNETt03LfDvp47jKdQ0HBbgZ8X26XkDMY5lCMAK0/6FEaT0XHsXAVm9K8pMyuouBGij7W17nkCHUlaEAHaapq/LJMP53Y8I6IZz9vk7BSKUj28g4F3mz+35aWoKeitLixCU3sXC5FnzCLh591cFwfrg4p8PjG9pwlr3oUtaBHV9zaVDwspVqjhJDDueurY+i1VBKOywWiAXJEE7cUximGh+9Hs9mp64EUL7Su9Xoc31vBNQy7kGvayTxJDjqat2P3OUu3uB6NRIBDAAVlA4IIgHAACQMgCdASrAAMAAPlEmj0UjoiGT6oUsOAUEsoOLwogADSAH2AfgBbiq6aKX8jOI0mevJuTP877OP67/JfZl/m/1u9wD9U+lP5gP2P/V33WPRB6AH7D9ZV/Xv9j7AHlxezH+2f7h+2NqtnXp/UellbBNO8pD0/9nPYA/QAuBxLbSs63KMn2LOs/0S/ZVnMct/XyijEr1iLKzMNS3ynyBNVeZ4rpGeNa1D76U0EHt9QA41GA+HK32FnUIBjcTBKnu8loFFJddLyO3hxKM25F27M05mWPs45XYjNi3K2HxprTAT+9xHzG3BSjTvDsC8SiASD4Kke0/dkNEiZPWNmKm8p7Z5fTN7bad9+DzyRWnf99xDhw0g/bqVNMfkhH8rFpy2VZJLi1Yrkl67+5pEg8NESbrQiggmqkarQ3/wsxPR6lALX4jAjHe2PP7kBMp6OHG1pQS3M85WIOo3QwHcrgOLnT7D++mrjdP1xbFFDgcBy8va4s1Lqe+2hlgChBYJXR146YRVqI0/KBA4aQkIQHKJgo2YYenyedTt4bhmwWoAAD+/ASf+OH/42sm0XM4ABBafmmMYu5nZ+46cl+kOrlnydLvY2GL25EvwztcjE5nIeXA05c1EwZ1ne22dUxZe4teslUb+1f4JQ2YR4dylioh/m2LcCBQV+kGMtJDEvfGDqcSEUyCNwrxVxba1Qq/GmJRTtnwnbxD9S8aGWhhQnHzO1nRpp287PdFlNsIfLE/s1LFcvw35Vh4I9u/nBNCt6jlx1cUpBcNytSHLtJYzIIo5dOdOuTQMqnPysn/esf+dB/PQr6gbsgpLqhfgQXk6XVANpVX4OlA0F5aaEMhZhVinHAEoUk+VvRwT2Ekn5ZI765ElYNsTBIvRmj7luVXSWuAkX4d0+knufUenapTOTSF8cDIPdepbkdJFiIo3Y/A29ZQMNBWVYVA3JWm2WiI5aQjSWdgmzEyZtsdePGnotA7UaZ/f++EBIBKENU0205OF5Jm8qLABqENJ7ZPvXKVyibVV0bksj+WFlIqGhfS4vfZXB5+FQNXXPk5KkYj9awuu51DE6jz01CyTHNpk60OEw6j7LoZ8/8Bmk0AzdTqHbUGGow6l1u5/JMWzASr186NgwUaaRAj1JeqRjgIhouvgbRu9xxtcU1bB/G2APIU8W7AeMG1BKfSeLebeLK+zy7brF+euq+kc77g1AqHNK5iv5VkOsxq+kzDQnmwfAH/rO0tw6r3zmzaKOnvfQahmII1g21WnXPMfaWqUR0MKIDWMGZ1QBYmYx1eXaa/qX4+7DU7r0w/8cy+eWYgI+LCrqfhT/wa91jYhl3VhltW/mQFwx1kiiegh8RUqV6c5pHIHjaMFMzUadS2s9zmHfWi8deFy39mBUuoOudfg9znIEeToHRuEDGD422WDgW9DW5A7zT2PQCTuAnI6wS98Q8p/hNvV2Xf8GvX4dL0Fe98oWpVvbp/wfXtz7XsdoBFB6fdUOVTTYCDlqWvR6auYiu3YwZ2/s0HaGCP8+dyH7BKPZm8OI+n5tGiGpgsJilEY5LaRHWqVsHY8gqi3ZTt8DYAUsK9YmEI15xlsLYJ6XdVL/aP9b6NA8EFLqMXfavA+SYsT6KfH/g74VpJGjs8iwpP5uiTzXYMZtLZhxJj/Rw9phb6cj4TKyImbXA6uPFQCPA0LAqGIGue5FJ5KZO+ANKwoD5aRiqwMwwsKnXVwJNC6qtjffgpU5gJG9oVrjxy+4dkNe7zRZb9QaRlZsL18DZQKqij4Bse6Sbk0+02HsBraSomtPNHhFev+n5b7DNViGWkvxy4LO5VbX3E37NP7SeG/Js+HMoro4IGWUzYQm/m/FoC+0xS7LJAR+4ufCGISD3ZzfRbI0kq+LaZBBJwYs3DwX/lRMUazeH4gz6ns6M8mw1fFU3AGSZp4qHHqDiG6xuh2kYZm837wnWCqmGA+hTmGdByB41U0uy99nm4ZxG7cUNo5K2tD7tUM9kPw8WGmVLnoKoxO1qnrfzM66nBHtDVd0O5+15jIDMBk6FKSNW2lX78NQvz9hQrSG7285rPFMMMe/o9toBiDg3pvj56JCwPtZLMEQTJePAY02yVMyZ2Wbd6KUgsquTx6Xizy9YALQQYF2Sx3ZNKu058XAZR3QrfANvPdnd/ZBHYzB6QafceaxoThHsHcWBkwIM2hk/Iz+pV1GW3Ja7bIaMZw/avAj3YE06HubvXa+Eh7h6auLdXFcYD1GZBEwxUc1lrP6Iw5ewPHpdYKJFAQQB2Rr3uXxShRy8HYWPnmTjfYx5vTdI2MnndgScinsK3s6bGIQEdsJRa/U5yi/Pi5keql0zcFu6XRoViK8XVwdIBfloMpI/+xQ/3/HnAWkKSH+80yGJoN1Akv3RmpeTd5I/w4+7jcZgJki8uXaSTvE618JZMibf3+vrqbPHyeaYoWNfZfoOkfBptMEgH+E2IGupPU7RjdFBabDJ9irsqxTrtU4p8LrA1M+2B5/6AIFt6IaBUE4YioXEr4GASVYE4fiMMpu+4ewI1nO+0wmGY40ZkXLXUeTVv3LUqFlv/6QBKf35OrlgAAA==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{--ink:#0A0A0D;--paper:#F2EFEA;--dim:#8E8B93;--line:rgba(242,239,234,.12);--accent:#FF6B4A}
+  html,body{margin:0;padding:0;height:100%}
+  body{background:var(--ink);color:var(--paper);
+    font-family:"Bricolage Grotesque","Helvetica Neue",Helvetica,sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+    display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+  a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+  a:hover{color:var(--accent)}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:10.5px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .wrap{position:relative;width:100%;max-width:520px;margin:0 auto;flex:1;
+    display:flex;flex-direction:column;padding:0 22px 0 46px}
+  .rail{position:absolute;left:0;top:0;bottom:0;width:38px;pointer-events:none}
+  .rail .ticks{position:absolute;left:11px;top:0;bottom:0;width:6px;
+    background:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px 26px)}
+  .rail svg{position:absolute;inset:0;width:100%;height:100%}
+  .thread{fill:none;stroke:url(#kz);stroke-width:1.5;vector-effect:non-scaling-stroke;
+    stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;
+    animation:draw 2.6s cubic-bezier(.4,0,.15,1) .15s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0 0}
+  .mark{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.24em;
+    font-weight:500;text-transform:uppercase}
+  .mark span{color:var(--accent)}
+  main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
+  .icon{width:96px;height:96px;border-radius:24px;display:block;
+    box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  h1{font-size:clamp(38px,11vw,52px);line-height:.96;letter-spacing:-.035em;
+    font-weight:800;margin:26px 0 0}
+  .kicker{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.15em;
+    text-transform:uppercase;color:var(--accent);margin-top:10px}
+  .say{margin:18px 0 0;font-size:17px;line-height:1.4;color:#C4C0C9;max-width:30ch;text-wrap:pretty}
+  .cta{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:30px;
+    min-height:54px;border-radius:100px;background:var(--accent);color:#0A0A0D;
+    font-size:17px;font-weight:600;letter-spacing:-.01em;
+    transition:transform .15s ease}
+  .cta:hover{color:#0A0A0D}
+  .cta:active{transform:scale(.97)}
+  .status{margin-top:14px;text-align:center}
+  /* in-app browser guidance */
+  .iab{display:none;margin-top:26px;border:1px solid var(--line);border-radius:18px;
+    padding:18px;background:#121016}
+  .iab.show{display:block;animation:pop .5s cubic-bezier(.2,.7,.2,1)}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .iab .t{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15.5px}
+  .iab .t .d{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;
+    animation:pulse 2.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 #FF6B4A66}70%,100%{box-shadow:0 0 0 10px transparent}}
+  .iab ol{margin:12px 0 0;padding-left:20px;color:#C4C0C9;font-size:14.5px;line-height:1.55}
+  .iab li{margin-bottom:6px}
+  .iab b{color:var(--paper);font-weight:600}
+  .iab .why{margin-top:10px;font-size:12.5px;color:var(--dim)}
+  footer{padding:20px 0 26px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .fade{opacity:0;transform:translateY(12px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.27s}.d4{animation-delay:.4s}
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001s!important;animation-delay:0s!important;transition:none!important}
+    .fade{opacity:1;transform:none}}
+
+
+
+  /* SEO/GEO section (1 Dec 2026) */
+  .more{padding:8px 0 28px;border-top:1px solid var(--line)}
+  .more h2{font-size:22px;letter-spacing:-.02em;margin:30px 0 10px}
+  .more p,.more li,.more details p{font-size:15.5px;line-height:1.55;color:#C4C0C9}
+  .more ul{padding-left:18px;margin:0}
+  .more li{margin-bottom:6px}
+  .more a{text-decoration:underline;text-underline-offset:3px}
+  .more details{border-bottom:1px solid var(--line);padding:12px 0}
+  .more summary{cursor:pointer;font-weight:600;font-size:16px}
+  .more details p{margin:8px 0 0}
+</style>
+<script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://koza-lab.co/#organization",
+   "name": "Koza Lab",
+   "legalName": "PT. Koza Lab Consulting",
+   "url": "https://koza-lab.co/",
+   "sameAs": [
+    "https://www.linkedin.com/company/koza-lab/"
+   ],
+   "email": "marketing@koza-lab.co"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://get.koza-lab.co/#website",
+   "url": "https://get.koza-lab.co/",
+   "name": "Koza Lab apps",
+   "publisher": {
+    "@id": "https://koza-lab.co/#organization"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://get.koza-lab.co/taller/es/#webpage",
+   "url": "https://get.koza-lab.co/taller/es/",
+   "name": "TallerBoost: predicción de altura y postura para iPhone",
+   "description": "Calcula tu rango de estatura adulta según la altura de tus padres, registra tus medidas y sigue una rutina diaria de postura. Sin promesas de crecer. Descarga gratis.",
+   "inLanguage": "es",
+   "isPartOf": {
+    "@id": "https://get.koza-lab.co/#website"
+   },
+   "about": {
+    "@id": "https://get.koza-lab.co/taller/#app"
+   },
+   "mainEntity": {
+    "@id": "https://get.koza-lab.co/taller/#app"
+   },
+   "publisher": {
+    "@id": "https://koza-lab.co/#organization"
+   },
+   "dateModified": "2026-12-02"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://get.koza-lab.co/taller/es/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koza Lab apps",
+     "item": "https://get.koza-lab.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "TallerBoost",
+     "item": "https://get.koza-lab.co/taller/es/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://get.koza-lab.co/taller/es/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué hace TallerBoost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TallerBoost es una app para iPhone que calcula tu rango de estatura adulta a partir de la altura de tus padres y de tus hábitos, registra tus medidas de altura a lo largo del tiempo y te da una rutina diaria de postura, estiramientos y hábitos. Es una app de bienestar, no un servicio médico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿TallerBoost puede hacerme más alto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ninguna app puede alargar los huesos, y TallerBoost no promete cambios de altura concretos. Mientras sigues creciendo, te ayuda a mantener los hábitos que favorecen un crecimiento normal; una vez cerradas tus placas de crecimiento, te ayuda con la postura para que estés de pie a tu altura completa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo funciona la predicción de altura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Parte de la fórmula de la talla media parental (de Tanner): la media de la altura de ambos padres más 6,5 cm para los chicos o menos 6,5 cm para las chicas, ajustada según los hábitos de sueño y actividad que indiques. Es una estimación; la mayoría de las personas terminan a unos 8,5 cm del objetivo de la fórmula."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿TallerBoost es gratis?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La app se descarga gratis. Para usarla después de las preguntas iniciales necesitas TallerBoost Premium, una suscripción de renovación automática, semanal o anual. A 1 de diciembre de 2026, el App Store indica una prueba gratuita de 7 días en el plan anual; el precio se muestra en tu moneda antes de que confirmes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo cancelo TallerBoost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En tu iPhone, abre Ajustes, toca tu nombre, luego Suscripciones, elige TallerBoost y toca Cancelar suscripción, al menos 24 horas antes de que termine el periodo actual o la prueba. Borrar la app no cancela la suscripción."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién hace TallerBoost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TallerBoost lo publica PT. Koza Lab Consulting (Koza Lab), un estudio de apps en Canggu, Bali. Contacto: marketing@koza-lab.co."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="rail" aria-hidden="true">
+    <div class="ticks"></div>
+    <svg viewBox="0 0 100 1000" preserveAspectRatio="none">
+      <defs><linearGradient id="kz" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FF6B4A" stop-opacity=".15"/>
+        <stop offset="35%" stop-color="#FF6B4A"/>
+        <stop offset="100%" stop-color="#FF6B4A" stop-opacity=".1"/>
+      </linearGradient></defs>
+      <path class="thread" d="M50 0 C 12 130, 88 210, 50 330 C 12 450, 88 530, 50 650 C 12 770, 88 850, 50 1000"/>
+    </svg>
+  </div>
+
+  <header class="fade d1">
+    <a class="mark" href="/">KOZA<span>·</span>LAB</a>
+    <span class="mono">iOS · App Store</span>
+  </header>
+
+  <main>
+    <img class="icon fade d1" src="data:image/webp;base64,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" alt="TallerBoost app icon" width="96" height="96">
+    <h1 class="fade d2">TallerBoost</h1>
+    <div class="kicker fade d2">Coach de altura con IA</div>
+    <p class="say fade d3">Duerme, estírate, come bien y ponte derecho: por los centímetros que aún están en juego.</p>
+
+    <a class="cta fade d4" id="cta" href="https://apps.apple.com/app/id6762211945?pt=129081430&amp;ct=web-landing-es">Descargar en el App Store <span>→</span></a>
+    <div class="status mono fade d4" id="status"></div>
+
+    <div class="iab" id="iab">
+      <div class="t"><span class="d"></span>Estás en el navegador de Instagram</div>
+      <ol>
+        <li>Toca <b>⋯</b> arriba a la derecha</li>
+        <li>Elige <b>Abrir en navegador externo</b></li>
+        <li>Toca <b>Descargar en el App Store</b></li>
+      </ol>
+      <div class="why">Instagram bloquea los enlaces directos al App Store; un toque lo soluciona.</div>
+    </div>
+  </main>
+
+<!-- seo:start -->
+  <section class="more">
+    <h2>Qué hace TallerBoost</h2>
+    <p>TallerBoost es una app para iPhone que calcula tu rango de estatura adulta a partir de la altura de tus padres y de tus hábitos, registra tus medidas de altura a lo largo del tiempo y te da una rutina diaria de postura, estiramientos y hábitos. Es una app de bienestar, no un servicio médico.</p>
+    <h2>Guías</h2>
+    <ul>
+      <li><a href="/taller/es/guides/is-tallerboost-legit/">¿TallerBoost es fiable? Una reseña honesta (2026)</a></li>
+      <li><a href="/taller/es/guides/how-tall-will-i-be-calculator/">¿Cuánto voy a medir? La fórmula de la talla media parental</a></li>
+      <li><a href="/taller/faq/" hreflang="en">TallerBoost Preguntas frecuentes: todas las preguntas (en inglés)</a></li>
+    </ul>
+    <h2>Preguntas</h2>
+    <details><summary>¿Qué hace TallerBoost?</summary><p>TallerBoost es una app para iPhone que calcula tu rango de estatura adulta a partir de la altura de tus padres y de tus hábitos, registra tus medidas de altura a lo largo del tiempo y te da una rutina diaria de postura, estiramientos y hábitos. Es una app de bienestar, no un servicio médico.</p></details>
+    <details><summary>¿TallerBoost puede hacerme más alto?</summary><p>Ninguna app puede alargar los huesos, y TallerBoost no promete cambios de altura concretos. Mientras sigues creciendo, te ayuda a mantener los hábitos que favorecen un crecimiento normal; una vez cerradas tus placas de crecimiento, te ayuda con la postura para que estés de pie a tu altura completa.</p></details>
+    <details><summary>¿Cómo funciona la predicción de altura?</summary><p>Parte de la fórmula de la talla media parental (de Tanner): la media de la altura de ambos padres más 6,5 cm para los chicos o menos 6,5 cm para las chicas, ajustada según los hábitos de sueño y actividad que indiques. Es una estimación; la mayoría de las personas terminan a unos 8,5 cm del objetivo de la fórmula.</p></details>
+    <details><summary>¿TallerBoost es gratis?</summary><p>La app se descarga gratis. Para usarla después de las preguntas iniciales necesitas TallerBoost Premium, una suscripción de renovación automática, semanal o anual. A 1 de diciembre de 2026, el App Store indica una prueba gratuita de 7 días en el plan anual; el precio se muestra en tu moneda antes de que confirmes.</p></details>
+    <details><summary>¿Cómo cancelo TallerBoost?</summary><p>En tu iPhone, abre Ajustes, toca tu nombre, luego Suscripciones, elige TallerBoost y toca Cancelar suscripción, al menos 24 horas antes de que termine el periodo actual o la prueba. Borrar la app no cancela la suscripción.</p></details>
+    <details><summary>¿Quién hace TallerBoost?</summary><p>TallerBoost lo publica PT. Koza Lab Consulting (Koza Lab), un estudio de apps en Canggu, Bali. Contacto: marketing@koza-lab.co.</p></details>
+    <p class="langs">Idiomas: <a href="/taller/" hreflang="en" lang="en">English</a> · <a href="/taller/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/taller/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/taller/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="/taller/ko/" hreflang="ko" lang="ko">한국어</a> · <a href="/taller/es/" hreflang="es" lang="es" aria-current="page">Español</a> · <a href="/taller/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
+  </section>
+<!-- seo:end -->
+
+
+
+
+
+
+  <footer class="fade d4">
+    <span class="mono">© 2026 Koza Lab PT PMA</span>
+    <span style="display:flex;gap:14px"><a class="mono" href="https://www.instagram.com/tallerboost.app" target="_blank" rel="noopener">Instagram ↗</a><a class="mono" href="/">Todas las apps ↗</a></span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var ua=navigator.userAgent||"";
+  var inApp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|Twitter|TikTok|musical_ly|Snapchat/i.test(ua);
+  // No automatic redirect: search engines and AI crawlers must see this page (1 Dec 2026).
+  if(inApp){
+    document.getElementById('iab').classList.add('show');
+  }
+})();
+</script>
+</body>
+</html>
