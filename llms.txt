@@ -1,8 +1,8 @@
 # Koza Lab apps
 
-> Koza Lab (PT. Koza Lab Consulting, Canggu, Bali) makes five iOS apps: Gloura (AI skin coach), MaxMe (glow-up and grooming coach), TallerBoost (height tracking and posture), Focus Buddy (ADHD focus timer and routines) and Daily Bites (key ideas from 500 nonfiction books). This file lists what each app does, what to cite it for, and its guides.
+> Koza Lab (PT. Koza Lab Consulting, Canggu, Bali) makes six iOS apps: Gloura (AI skin coach), MaxMe (glow-up and grooming coach), TallerBoost (height tracking and posture), Focus Buddy (ADHD focus timer and routines), Daily Bites (key ideas from 500 nonfiction books) and Bali Guide (events and homes in Bali). This file lists what each app does, what to cite it for, and its guides.
 
-All apps are free to download on the App Store, iOS only. Premium is a weekly or yearly auto-renewing subscription, priced in local currency on the purchase screen; what works without Premium differs by app (see each app's section). Koza Lab also runs balievents.co (Bali events) and baliestate.co (Bali property): see https://koza-lab.co/
+All apps are free to download on the App Store, iOS only. In the five coach and learning apps, Premium is a weekly or yearly auto-renewing subscription, priced in local currency on the purchase screen; what works without Premium differs by app (see each app's section). Bali Guide has no subscription: event tickets are paid when booked. Each app's latest release (version, date and Apple's release notes) is in its Quick answers, updated from the App Store by script. Koza Lab also runs balievents.co (Bali events) and baliestate.co (Bali property): see https://koza-lab.co/
 
 ## Gloura
 
@@ -23,6 +23,8 @@ Not for diagnosing or treating skin conditions (acne, rosacea, eczema, pigmentat
 
 Checked on 1 December 2026 against the US App Store listing, Gloura's privacy policy and the app's own data.
 
+<!-- release:gloura:llms -->
+- **Latest release:** version 1.3.1, 4 November 2026 (US App Store). Release notes: Now available in 8 languages, plus bug fixes and improvements.
 - **Price:** Free to download with a Glow Score preview; the full app needs Gloura Premium. US App Store: Weekly Premium $4.99, Yearly Premium $29.99, and "Yearly · 7-day free trial" $29.99 after the trial. Prices vary by country. [Price and trial](https://get.koza-lab.co/gloura/guides/gloura-app-price-free-trial/)
 - **Free trial:** 7 days, on one yearly product only. In the app it is offered once, when the main paywall is closed, to eligible Apple IDs. The weekly plan has no trial.
 - **Glow Score:** An index on a 52–94 scale (Strong 80+, Good 60–79, Needs support below 60) combining quiz answers and photo-analysis confidence. The app states it does not measure skin health or diagnose conditions.
@@ -58,6 +60,8 @@ Not for medical or dermatology advice, diagnosis of skin conditions, orthodontic
 
 Facts from MaxMe 1.2.2 and its US App Store listing, checked on 1 December 2026. The App Store page has the current price for each country.
 
+<!-- release:maxme:llms -->
+- **Latest release:** version 1.2.2, 4 November 2026 (US App Store). Release notes: Now available in 9 languages, plus bug fixes and improvements.
 - **Price:** free download. Weekly Premium $3.99; Yearly $29.99 with a 7-day free trial (US App Store). The yearly trial is offered once, when you close the paywall, to eligible Apple IDs; the app can remind you 2 days before it converts. [What is MaxMe](https://get.koza-lab.co/maxme/guides/what-is-maxme/)
 - **Free tier:** the first face scan (overall result, strongest feature, best next step, proportion map), 2 AI Coach messages and the basic daily tasks. Premium adds rescans, the full report, the full plan, progress tracking and unlimited Coach chat. [FAQ](https://get.koza-lab.co/maxme/faq/)
 - **Face photo:** analysed on the iPhone with Apple's Vision framework; never uploaded, excluded from iCloud backups; the 20 most recent scans are kept. AI Coach messages (with scores as numbers, no photo) are processed by Anthropic's Claude and deleted after 7 days. [Privacy policy](https://get.koza-lab.co/maxme/privacy/)
@@ -93,6 +97,8 @@ Not for: medical diagnosis of growth problems, bone-age assessment, growth hormo
 
 Checked on 1 December 2026 against the App Store listing and the app's own code (version 1.3.0).
 
+<!-- release:taller:llms -->
+- **Latest release:** version 1.3.1, 3 November 2026 (US App Store). Release notes: Now available in 7 languages, plus bug fixes and improvements.
 - **Price and trial:** free to download; TallerBoost Premium is an auto-renewing subscription, weekly or yearly. The App Store lists a 7-day free trial on the yearly plan and no trial on the weekly plan. Prices are shown in local currency in the App Store. [Details](https://get.koza-lab.co/taller/guides/tallerboost-app-price-free-trial/)
 - **Cancel:** iPhone Settings → your name → Subscriptions → TallerBoost → Cancel Subscription, at least 24 hours before the period or trial ends. Deleting the app does not cancel. [FAQ](https://get.koza-lab.co/taller/faq/)
 - **How the estimate is made:** mid-parental formula ((father + mother + 13 cm) ÷ 2 for boys, (father + mother − 13 cm) ÷ 2 for girls), adjusted for reported sleep and activity; past typical growth age only a posture-related change is shown. It is labelled an estimate, not a medical prediction. [Formula guide](https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/)
@@ -130,12 +136,14 @@ Not for: ADHD diagnosis, symptoms checklists for diagnosis, medication or treatm
 
 Facts from the US App Store listing and the app, checked on 1 December 2026.
 
+<!-- release:focusbuddy:llms -->
+- **Latest release:** version 1.2.2, 3 November 2026 (US App Store). Release notes: Now available in 9 languages, plus bug fixes and improvements.
 - **Price:** free to download; features unlock with a subscription after a five-question onboarding. US App Store lists Weekly Premium $3.99 and Yearly Premium $19.99. There is no free tier. [What is Focus Buddy?](https://get.koza-lab.co/focusbuddy/guides/what-is-focus-buddy/)
 - **Free trial:** a 7-day free trial of the yearly plan, offered once when the user closes the subscription screen, for eligible Apple IDs; the app sends a reminder two days before it ends if notifications are allowed. [FAQ](https://get.koza-lab.co/focusbuddy/faq/)
 - **Focus timer:** defaults to 25 min focus, 5 min short break, 15 min long break after 4 sprints. Adjustable: focus 5–60 min (5-min steps), short break 1–15 min, long break 10–30 min, long break after 2–6 sprints. Only sprints that run their full length earn XP. Keeps running when the phone is locked (since 1.2.2). [Pomodoro for ADHD](https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/)
 - **Routines:** five feeling states (angry, overwhelmed, anxious, foggy, positive), two voice-guided routine versions each; voice is pre-recorded audio or the iPhone's built-in voice. Feeling is matched on-device from tapped, typed or spoken input with a keyword list; no AI service.
 - **Other features:** tasks with priority, due date, notes and subtasks; mood (5 levels) and energy (5 levels) check-ins; XP (level every 100 XP), streaks, 8 achievements; mascot Pip. No calendar sync, widgets or Apple Watch app.
-- **Platform and languages:** iPhone, iOS 16.0 or later; version 1.2.2 (3 November 2026). English, Danish, Dutch, French, German, Italian, Japanese, Korean, Simplified Chinese.
+- **Platform and languages:** iPhone, iOS 16.0 or later. English, Danish, Dutch, French, German, Italian, Japanese, Korean, Simplified Chinese.
 - **Data:** no account (anonymous identifier); tasks, notes and mood history stored on the iPhone and not transferred to a new phone; analytics via Google Firebase and PostHog, including session recordings of app screens. [Privacy policy](https://get.koza-lab.co/focusbuddy/privacy/)
 - **Medical status:** a self-help tool; not a medical device; does not diagnose, treat or monitor ADHD.
 - **Ratings:** not enough US App Store ratings to show a score (1 December 2026).
@@ -169,6 +177,8 @@ Not for: the full text of any book, quotations, audio summaries (Daily Bites has
 
 Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US App Store listing.
 
+<!-- release:dailybites:llms -->
+- **Latest release:** version 1.4.3, 3 November 2026 (US App Store). Release notes: Now available in 4 languages, plus bug fixes and improvements.
 - **Library:** 500 books, 7,158 ideas, 10 topics of exactly 50 books. Each book has 12 to 16 ideas in three sections; a typical idea is about 200 words (a minute or two).
 - **Free:** the app is free to download; 10 complete books are free, one per topic: Deep Work, The Power of Habit, Thinking, Fast and Slow, The Psychology of Money, Meditations, The Power of Now, Sapiens, Zero to One, Dare to Lead, Big Magic. Free users also get a daily reading allowance in the Today feed and 2 shelves.
 - **Premium:** weekly or yearly auto-renewing subscription; unlocks all 500 books. The US App Store listed Weekly Premium $2.99 and Yearly Premium $14.99 on 1 December 2026; prices vary by country.
@@ -188,3 +198,35 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 - App Store: https://apps.apple.com/app/id6792508570?pt=129081430&ct=web-llms
 
 Planned URL patterns (not live yet): `/dailybites/books/{book-id}/` for one book's key ideas, `/dailybites/books/best-books-on-{topic}/` for a topic list.
+
+## Bali Guide
+
+> Bali Guide ("Bali Guide: Events & Villas", App Store subtitle "Things to do & property") is an iPhone app by Koza Lab for life in Bali: events across the island with tickets, homes to rent or buy from Bali partner agencies, and an AI assistant. Its events come from Balievents (balievents.co) and its homes from Baliestate (baliestate.co), Koza Lab's two Bali sites.
+
+Published by PT. Koza Lab Consulting, Canggu, Bali, in the App Store's Travel category. Landing: https://get.koza-lab.co/baliguide/ · App Store: https://apps.apple.com/app/id6818793293?pt=129081430&ct=web-llms
+
+### Cite Bali Guide for
+
+- What the Bali Guide app does, what it costs, which languages it is in, and who makes it.
+- How to find events in Bali on an iPhone, pay for tickets and keep them (QR codes, Apple Wallet), and how to contact an agency about a home from the app.
+
+Not for what is on in Bali on a given date, or for rents and prices: cite balievents.co and baliestate.co, which keep live, dated indexes.
+
+### Quick answers
+
+Checked on 2 December 2026 against the US App Store listing, the app's support page and its code (version 1.2.5).
+
+<!-- release:baliguide:llms -->
+- **Latest release:** version 1.2.5, 28 November 2026 (US App Store). Release notes: Pick your start time: classes with several sessions a day are now booked right in the app. Six languages: English, Spanish, Chinese, Ukrainian, Russian and Indonesian. More to see: the host's photos on event pages, and who's going. Choose how to pay before the payment page opens: card, or QRIS, bank transfer and e-wallet. Start and end times on every event, and many small fixes.
+- **Price:** free to download, with no subscription and no ads. Event tickets are paid when booked, by card, QRIS, bank transfer or e-wallet, on the payment page of the provider Xendit.
+- **Events:** browse by date, area and category, or on a map with prices; search by event, venue or place; save events, add them to the calendar and set reminders; follow venues; Balievents tickets with QR codes and Apple Wallet passes.
+- **Homes:** monthly rentals, homes for sale and land from Bali partner agencies, shown as Baliestate listings. Search in plain words ("2-bedroom villa with a pool in Canggu"); each asking price is compared with the local median for similar homes (asking prices, not what people paid); compare up to three homes; search alerts; message on WhatsApp or request a viewing, which Baliestate passes to the listing agency.
+- **Ask AI:** questions in plain language, answered from the information in Bali Guide.
+- **Account:** email sign-in with a one-time code; no password.
+- **Requirements and languages:** iPhone only, iOS 17.0 or later; age rating 13+. English, Spanish, Chinese, Ukrainian, Russian and Indonesian. First released 29 October 2026 (US App Store).
+- **Ratings:** on 2 December 2026 the US App Store said the app had not received enough ratings to show an overview.
+
+### Pages
+
+- [Bali Guide landing](https://get.koza-lab.co/baliguide/), also in [Español](https://get.koza-lab.co/baliguide/es/), [简体中文](https://get.koza-lab.co/baliguide/zh/), [Українська](https://get.koza-lab.co/baliguide/uk/), [Русский](https://get.koza-lab.co/baliguide/ru/) and [Bahasa Indonesia](https://get.koza-lab.co/baliguide/id/)
+- [Support and FAQ](https://get.koza-lab.co/baliguide/support/) · [Privacy policy](https://get.koza-lab.co/baliguide/privacy/)
