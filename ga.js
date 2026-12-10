@@ -1,16 +1,17 @@
-// Google Analytics for get.koza-lab.co, in the same property as koza-lab.co
-// ("koza-lab.co", G-NQNFNX2HH2), so both sites are read in one place; the
-// Hostname dimension tells them apart. Every page loads this file from <head>.
+// Google Analytics for get.koza-lab.co, in its own property
+// ("get.koza-lab.co – apps", G-JNCSY9V7QB). koza-lab.co, balievents.co and the
+// other Bali sites are measured elsewhere, so the app pages are kept apart from
+// them. Every page loads this file from <head>.
 //
 // It sends page views, and an "app_store_click" event when a visitor taps a
-// link to an app on the App Store. Mark app_store_click as a key event in
-// GA (Admin > Events) to count it as a conversion.
+// link to an app on the App Store; its "app" parameter says which app.
+// app_store_click is marked as a key event in that property.
 //
 // Only on the live host, so local and preview loads are not counted.
 (function () {
   if (location.hostname !== 'get.koza-lab.co') return;
 
-  var ID = 'G-NQNFNX2HH2';
+  var ID = 'G-JNCSY9V7QB';
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
