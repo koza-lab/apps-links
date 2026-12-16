@@ -68,6 +68,11 @@ Product Hunt; MaxMe, Daily Bites and Bali Guide are not found at all (other
 apps with similar names come first). Google had indexed 58 of the 231 sitemap
 URLs of both koza-lab.co sitemaps on 16 Dec (17 on 7 Dec, 39 on 14 Dec).
 
+Search Console baseline for get.koza-lab.co pages (`growth.gsc_page_daily`,
+data through 15 Dec): 99 impressions and 1 click in 28 days on 12 pages;
+112 and 1 since 1 Nov. Half the impressions are /dailybites/books/deep-work/
+("deep work" queries, position 8-22); "koza lab" brings the hub at position 6.
+
 ## Weekly check (Monday)
 
 1. GA4, last 7 days against the 7 before: users, sessions by default channel
