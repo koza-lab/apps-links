@@ -4,6 +4,8 @@
 
 All apps are free to download on the App Store, iOS only. In the five coach and learning apps, Premium is a weekly or yearly auto-renewing subscription, priced in local currency on the purchase screen; what works without Premium differs by app (see each app's section). Bali Guide has no subscription: event tickets are paid when booked. Each app's latest release (version, date and Apple's release notes) is in its Quick answers, updated from the App Store by script. Koza Lab also runs balievents.co (Bali events) and baliestate.co (Bali property): see https://koza-lab.co/
 
+Every question and answer on the English pages, in full: https://get.koza-lab.co/llms-full.txt
+
 ## Gloura
 
 > Gloura (Gloura: AI Skin Coach) is an iPhone skincare app by Koza Lab that turns a 9-question skin quiz and a selfie into a Glow Score, a morning and evening routine, an AI skincare chat called Lumi, and an ingredient checker backed by its own database of about 1,390 skincare ingredients.
