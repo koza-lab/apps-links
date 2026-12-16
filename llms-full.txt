@@ -1,0 +1,1007 @@
+# Koza Lab apps: every question and answer, in full
+
+> The questions and answers from the English pages of get.koza-lab.co, as each page shows them and marks them up (FAQPage).
+> Grouped by app; each block is one page, with its URL. The short map of the site, with what to cite each app for, is https://get.koza-lab.co/llms.txt.
+> Koza Lab (PT Koza Lab Consulting, Canggu, Bali, Indonesia) makes these iPhone apps; its company site is https://koza-lab.co/.
+
+## Gloura
+
+### Gloura FAQ: subscription, privacy, Glow Score
+
+https://get.koza-lab.co/gloura/faq/
+
+**What does Gloura do?**
+Gloura is an iPhone skincare app. You answer a 9-question skin quiz and take a selfie, and Gloura gives you a Glow Score, a morning and evening routine, an AI coach called Lumi to ask questions, and an ingredient checker for products in its catalog. It is made by Koza Lab (PT. Koza Lab Consulting) in Bali, Indonesia.
+
+**What is the Glow Score?**
+It is an index on a 52–94 scale that combines your quiz answers with how confident the photo analysis is. It is meant for tracking your own routine over time. It does not measure skin health or diagnose any skin condition, and lighting and photo quality can change it.
+
+**How does the ingredient checker work?**
+Each ingredient on a product's page gets one of five ratings (Gentle, Generally fine, Use with care, Best avoided, No details yet), with short notes such as "Fragrance allergen" or "May clog pores" and flags for sensitive skin and pregnancy. You can also type any ingredient name to look it up. Ratings come from Gloura's own ingredient database and do not account for concentration.
+
+**Can I scan any product?**
+You can scan a barcode or photograph a front label. A barcode gives an exact match only if the product is in Gloura's catalog; a label photo suggests possible matches for you to confirm. For a product that is not in the catalog, you can type its ingredients into the checker or share a label photo with Lumi.
+
+**Is Gloura a medical app?**
+No. Gloura gives general skincare information. Lumi's answers can be wrong, and nothing in the app is a diagnosis or treatment. For acne that hurts or scars, rashes, changing moles or anything that worries you, see a dermatologist.
+
+**Is Gloura free?**
+The app is free to download, and you see a preview of your Glow Score after the quiz and selfie. Using the full app after that needs Gloura Premium, which comes as a weekly or a yearly subscription. The current prices for your country are shown on the App Store listing and on the paywall before you confirm; see Gloura price and free trial for the US prices checked in December 2026.
+
+**Is there a free trial?**
+The App Store lists a yearly plan with a 7-day free trial. In the app it is offered once, when you close the main paywall, and only if your Apple ID is eligible. If you do not cancel at least 24 hours before the trial ends, the yearly price is charged.
+
+**How do I cancel my subscription?**
+On your iPhone, open Settings → your name → Subscriptions → Gloura → Cancel Subscription. Deleting the app does not cancel the subscription. After cancelling you keep Premium until the end of the period you paid for.
+
+**How do I get a refund?**
+Subscriptions are billed by Apple, so refunds are requested from Apple at reportaproblem.apple.com. Gloura cannot issue refunds directly.
+
+**I bought Premium on another device. How do I get it back?**
+Sign in with the same Apple ID and use Restore Purchases on the paywall. Since version 1.3.1, signing in on a new device also brings back your profile and history.
+
+**What happens to my selfie?**
+Your selfie and quiz answers are sent to Gloura's server and processed by Anthropic's Claude to create your analysis. Gloura does not use facial recognition or identify you from your face. Your latest selfie is stored in Google Firebase Storage under your account until you delete the account; Anthropic may not use it to train its models.
+
+**Are my Lumi chats private?**
+Lumi messages are processed by Anthropic's Claude to answer you and are saved to your account. Gloura counts how many messages fall under general topics (such as "acne") to learn what people ask, without keeping the message text for that count. Photos you share with Lumi are not stored by Gloura.
+
+**How do I delete my account and data?**
+In the app, go to Profile → Delete Account. This removes your account, selfie, chats and routine, including the matching records in Gloura's data warehouse. You can also email marketing@koza-lab.co to request a copy, correction or deletion of your data.
+
+**Which devices does Gloura work on?**
+Gloura needs an iPhone with iOS 17.0 or later. The App Store also lists it for Apple Silicon Macs and Apple Vision Pro as an iPhone app. There is no Android version.
+
+**Which languages is Gloura available in, and who can use it?**
+Gloura is available in English, French, German, Japanese, Korean, Russian, Turkish and Ukrainian. It is rated 13+ on the App Store and is not intended for children under 13.
+
+### Best Skincare App for iPhone? How to Choose (2026)
+
+https://get.koza-lab.co/gloura/guides/best-skincare-app-iphone/
+
+**What is the best skincare app for iPhone?**
+It depends on what you need. Ingredient checkers such as SkinSort suit people who want to vet products; scan-and-routine apps such as Skan or Gloura suit people who want a plan. Compare what is free, where your selfie goes and how scores are explained.
+
+**Are skincare apps accurate?**
+They give general guidance. Selfie scores change with light and camera, and ingredient ratings rarely account for concentration. No app can diagnose acne, rosacea, eczema or a mole; that needs a dermatologist.
+
+**Is there a free skincare app?**
+Most skincare apps are free to download with in-app purchases, and how much works for free differs. Check the In-App Purchases section of the App Store listing before you install.
+
+**Is Gloura free?**
+Gloura is free to download and shows a preview of your Glow Score. The full app needs Gloura Premium, weekly or yearly; a yearly option includes a 7-day free trial for eligible Apple IDs.
+
+**Is it safe to upload a selfie to a skincare app?**
+Read the app's privacy section first: where the photo is analysed, how long it is kept, whether it is used for training, and how to delete it. Gloura, for example, stores your latest selfie under your account until you delete the account and does not use facial recognition.
+
+### How to Cancel Gloura: Subscription, Free Trial and Refund
+
+https://get.koza-lab.co/gloura/guides/cancel-gloura-subscription/
+
+**How do I cancel my Gloura subscription?**
+On iPhone: Settings, your name, Subscriptions, Gloura, Cancel Subscription. Do it at least 24 hours before the renewal date. You keep Premium until the end of the period you paid for.
+
+**How do I cancel the Gloura free trial?**
+Cancel in Settings, your name, Subscriptions, Gloura, at least 24 hours before the 7-day trial ends. If you cancel in time you are not charged; otherwise the yearly price is charged.
+
+**Does deleting the Gloura app cancel my subscription?**
+No. Neither deleting the app nor deleting your Gloura account cancels an App Store subscription. Cancel it in your iPhone Settings first.
+
+**Can I get a refund from Gloura?**
+Refunds for App Store purchases are decided by Apple. Request one at reportaproblem.apple.com: choose Request a refund, pick a reason, select the Gloura subscription and submit.
+
+**How do I contact Gloura support?**
+Email marketing@koza-lab.co. Gloura is made by Koza Lab (PT. Koza Lab Consulting) in Bali, Indonesia.
+
+### Gloura app: what it does, price and free trial
+
+https://get.koza-lab.co/gloura/guides/gloura-app-price-free-trial/
+
+**Is Gloura free?**
+Gloura is free to download and you can see a preview of your Glow Score for free. Using the app after that needs Gloura Premium (weekly or yearly).
+
+**How do I cancel Gloura?**
+On your iPhone, open Settings → your name → Subscriptions → Gloura → Cancel Subscription. Cancel at least 24 hours before the renewal or trial end date to avoid the next charge.
+
+**Does Gloura work on Android?**
+No. Gloura is an iOS app for iPhone (iOS 17 or later). It also runs on Apple Silicon Macs and Apple Vision Pro as an iPhone app.
+
+**Does Gloura diagnose acne or skin conditions?**
+No. The Glow Score and the AI tips are general skincare guidance. For a diagnosis or treatment, see a dermatologist.
+
+**Can Gloura check a product that is not in its catalog?**
+Not by barcode. You can still type each ingredient into the ingredient checker or share a photo of the label with Lumi.
+
+### Which ingredients clog pores? 15 to check
+
+https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/
+
+**Is coconut oil comedogenic?**
+Coconut oil is one of the ingredients most often rated as highly comedogenic, and it carries a "May clog pores" flag in Gloura's database. It is not a problem for everyone, but if you are acne-prone, avoid it in leave-on face products.
+
+**Is isopropyl myristate bad for acne-prone skin?**
+It is one of the classic pore-clogging esters on comedogenic lists. In a rinse-off product or low on the ingredient list it matters less; high up in a leave-on moisturizer or foundation, it is worth avoiding if you break out.
+
+**Does "non-comedogenic" on a label guarantee no breakouts?**
+No. It means the maker believes the product does not clog pores, often based on its own testing. It lowers the odds but cannot account for every skin.
+
+**Is dimethicone comedogenic?**
+Dimethicone is not on the flagged list, and Gloura's database rates it as no concern. Silicones like it are widely used in "oil-free" formulas.
+
+**How long does it take for a product to cause breakouts?**
+Clogged pores take time to form, so a pore-clogging product often shows up as more blackheads or small bumps after a few weeks, not overnight. A reaction within a day or two is more likely irritation or allergy.
+
+### Can you use retinol and vitamin C together?
+
+https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/
+
+**Can I use vitamin C and retinol on the same night?**
+You can, but it is more likely to irritate. If you want both at night, wait until your skin tolerates retinol well, apply vitamin C first, let it dry for several minutes, then apply retinol. Most people do fine with vitamin C in the morning instead.
+
+**Which goes first, vitamin C or retinol?**
+In a split routine there is no order to choose: vitamin C goes on in the morning after cleansing, retinol at night after cleansing. In a single routine, thinner and lower-pH products usually go first.
+
+**Can I use niacinamide with retinol and vitamin C?**
+Niacinamide is generally well tolerated and is often used alongside both. Add one new product at a time and patch test.
+
+**How long before retinol shows results?**
+Expect several weeks of consistent use before you see changes in texture, and longer for fine lines. Stopping and starting resets the adjustment period.
+
+**Do I need sunscreen if I use vitamin C?**
+Yes. Vitamin C supports sun protection but does not replace sunscreen. With retinol in your routine, daily SPF 30 or higher is important.
+
+### What Is My Skin Type? A 30-Minute Test You Can Do at Home
+
+https://get.koza-lab.co/gloura/guides/skin-type-test/
+
+**What are the 5 skin types?**
+Oily, dry, combination, normal and sensitive. Sensitive is about how skin reacts (redness, stinging, itching), so it can occur together with oily, dry or combination skin.
+
+**How do I know my skin type?**
+Wash with a gentle cleanser, pat dry, apply nothing and wait 30 minutes. Shiny all over is oily, tight or flaky is dry, an oily T-zone with normal or dry cheeks is combination, and comfortable everywhere is normal.
+
+**How do I know if I have combination skin?**
+Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks.
+
+**Can your skin type change?**
+Yes. Climate, seasons, hormones, age, medicines and products can all change how oily or dry your skin is. Repeat the test when your skin starts to feel different.
+
+**Does Gloura tell me my skin type?**
+No. Gloura's quiz asks you to choose your skin type (or Not sure) and how sensitive your skin is, then builds your routine from your answers and a selfie. Doing the 30-minute test first helps you answer accurately.
+
+### Gloura: AI Skin Analysis, Routine & Ingredient Checker
+
+https://get.koza-lab.co/gloura/
+
+**What does Gloura do?**
+Gloura is an iPhone skincare app. You answer a 9-question skin quiz and take a selfie, and Gloura gives you a Glow Score, a morning and evening routine, an AI coach called Lumi and an ingredient checker for products in its catalog.
+
+**How much does Gloura cost?**
+Gloura is free to download and shows a preview of your Glow Score. The full app needs Gloura Premium, a weekly or yearly subscription. On 1 December 2026 the US App Store listed $4.99 a week or $29.99 a year; prices vary by country.
+
+**Is there a free trial?**
+The App Store lists a yearly plan with a 7-day free trial. In the app it is offered once, when you close the main paywall, to eligible Apple IDs. Cancel at least 24 hours before the trial ends to avoid the yearly charge.
+
+**Is the Glow Score a medical measurement?**
+No. The Glow Score is an index on a 52–94 scale that combines your quiz answers with how confident the photo analysis is. It does not measure skin health or diagnose skin conditions.
+
+**How does the ingredient checker work?**
+Each ingredient gets one of five ratings (Gentle, Generally fine, Use with care, Best avoided, No details yet) from Gloura's ingredient database, with notes such as 'Fragrance allergen' or 'May clog pores'. Barcode scans match products in Gloura's catalog; any ingredient can be searched by name.
+
+**Who makes Gloura?**
+Gloura is made by Koza Lab (PT. Koza Lab Consulting), an app studio in Canggu, Bali, Indonesia. Contact: marketing@koza-lab.co.
+
+## MaxMe
+
+### MaxMe FAQ: Price, Trial, Privacy and Face Scan
+
+https://get.koza-lab.co/maxme/faq/
+
+**What does MaxMe do?**
+MaxMe scans your face on your iPhone and turns the result into a plan for skin, jawline appearance, beard, haircut and glasses, plus daily tasks for grooming, posture and fitness. It also has an AI Coach you can ask about routines. It is a grooming and self-care app, not a medical service.
+
+**Who makes MaxMe?**
+MaxMe is made by Koza Lab (PT. Koza Lab Consulting), an app studio in Canggu, Bali, Indonesia. The same team makes Gloura, TallerBoost, Focus Buddy and Daily Bites.
+
+**Is MaxMe free?**
+The download is free, and so are your first face scan, two AI Coach messages and the basic daily tasks. Rescans, the full report, the complete plan, progress tracking and unlimited coaching are part of MaxMe Premium.
+
+**How do MaxMe subscriptions work?**
+Premium is an auto-renewing subscription, weekly or yearly, billed to your Apple ID. The price and billing period are shown before you confirm. It renews automatically unless you cancel at least 24 hours before the end of the current period.
+
+**Is there a free trial?**
+The yearly plan can start with a 7-day free trial if your Apple ID is eligible; the app offers it once, when you close the subscription screen. If you allow notifications, MaxMe reminds you two days before the trial converts to a paid subscription.
+
+**How do I cancel?**
+Open iPhone Settings, tap your name, then Subscriptions, select MaxMe and cancel. Deleting the app does not cancel a subscription. Refunds are handled by Apple through reportaproblem.apple.com.
+
+**I bought Premium on another phone. How do I get it back?**
+Open the subscription screen and tap Restore Purchases while signed in to the same Apple ID. You can also Sign in with Apple in Settings to link your subscription to an account.
+
+**Is my face photo uploaded to a server?**
+No. The face scan runs on your iPhone with Apple's Vision framework. The scan photo, landmarks and measurements stay in the app's private storage, are excluded from iCloud and computer backups, and are not shared with anyone. MaxMe keeps your 20 most recent scans.
+
+**What data does the AI Coach send?**
+When you message the Coach, your message, your latest scores (numbers only) and your onboarding answers go to MaxMe's server and are processed by Anthropic's Claude to write the reply. No photo is sent. Coach requests are deleted after 7 days, or right away if you delete your account.
+
+**How do I delete my scans or my account?**
+Settings → Delete My Scans removes every scan photo and result on the phone. Settings → Delete Account removes your account data from MaxMe's servers and your scans from the device. You can also email marketing@koza-lab.co for a copy or deletion of your data.
+
+**Which devices does MaxMe support?**
+MaxMe is an iPhone app that needs iOS 17 or later. There is no Android or web version.
+
+**How accurate is the face scan?**
+The scan measures what one photo shows, so light, angle, distance and expression change the result. For comparable results, scan in even light, facing the camera at eye level, with nothing covering your face. Scores are a guide to your own changes over time, not a verdict on your looks.
+
+**Can MaxMe change my jaw or face shape?**
+No app can change adult bone structure, and there is no evidence that mewing does. MaxMe's plan works on what you can change: skin, posture, puffiness, beard lines, haircut, glasses and fitness. If you want structural changes, talk to an orthodontist or surgeon.
+
+**Is MaxMe suitable for teenagers?**
+The App Store rating is 13+ and the youngest onboarding option is 16-18. For teens, the useful parts are the basics: gentle skin care, sleep, a good haircut and sport. Skip diet or body-fat goals, and see a doctor with a parent for acne that does not improve.
+
+**Is MaxMe medical advice?**
+No. MaxMe gives general grooming and self-care information. For persistent acne, irritation, hair loss or anything that worries you, see a doctor or a board-certified dermatologist.
+
+### Best Looksmaxxing App in 2026? An Honest 8-Point Checklist
+
+https://get.koza-lab.co/maxme/guides/best-looksmaxxing-app/
+
+**What is the best free looksmaxxing app?**
+Few are fully free; most give one free scan and charge for the full plan. MaxMe's first scan, two coach messages and basic daily tasks are free. The most useful free resources are not apps: a dermatologist-backed skin routine and a barber who knows your face shape.
+
+**Are looksmaxxing apps accurate?**
+They measure what a photo shows, and that changes with light, angle, distance and expression. Use the same setup every time and treat scores as a rough guide to track your own changes, never as a verdict on your worth.
+
+**Is looksmaxxing safe?**
+The self-care part (skin care, grooming, sleep, exercise, posture) is safe. Bonesmashing, steroids, crash diets and DIY jaw or teeth "fixes" are not, and doctors and orthodontists warn against them.
+
+**Can an app tell me my face shape?**
+Yes, roughly. Apps compare the width of your forehead, cheekbones and jaw and the length of your face. Face shape is a styling convention rather than a medical measure, so use it to pick haircuts, beards and glasses.
+
+**Do looksmaxxing apps keep my photos?**
+It depends on the app. Check the privacy policy and App Store privacy label. MaxMe processes the scan on your iPhone and does not upload the photo.
+
+### What Face Shape Do I Have? 7 Shapes and Best Haircuts
+
+https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/
+
+**What is the most common face shape for men?**
+There is no reliable published count, and different stylists draw the lines differently. Oval and square are the shapes most haircut guides treat as the reference, but most faces are a blend of two shapes.
+
+**Can I have two face shapes?**
+Yes. Many faces sit between two shapes, such as oval and oblong or square and round. Use the advice for the closer one, or combine the rules that the two have in common.
+
+**What haircut suits every face shape?**
+A classic taper with short sides and a little texture on top works on most faces, because you can adjust the height and fringe to suit your shape. Very tall volume and very blunt fringes are the riskiest choices.
+
+**Does a beard make your face look slimmer?**
+It can. A beard that is fuller at the chin and tight at the sides makes a round face look longer, and a neckline above the jawbone draws a sharper jaw. A beard that is wide at the cheeks does the opposite.
+
+**How accurate are face shape photos?**
+They are fine if the camera is at eye level, an arm's length away, with your hair pulled back. A low angle or a wide-angle lens close to the face distorts the jaw and forehead widths.
+
+### Looksmaxxing Tips That Actually Work (and the Ones to Skip)
+
+https://get.koza-lab.co/maxme/guides/looksmaxxing-tips/
+
+**What is looksmaxxing?**
+Looksmaxxing means trying to improve your appearance. The safe, evidence-based part ("softmaxxing") is sleep, skin care, grooming, fitness and posture. Some trends in the subculture, such as bonesmashing or steroids, cause real harm.
+
+**Does mewing work?**
+There is no research showing that mewing improves the jawline, and the American Association of Orthodontists warns that pressure on the teeth can shift them. For bite or jaw problems, see an orthodontist.
+
+**What are the best looksmaxxing tips for beginners?**
+Sleep at least 7 hours, wash your face and wear sunscreen daily, get a haircut that suits your face shape, train two or more days a week, and fix your posture. These give the biggest visible change for the least risk.
+
+**Is looksmaxxing safe?**
+Grooming, skin care, sleep and exercise are safe. Bonesmashing, steroids, extreme dieting and DIY procedures are not, and doctors warn against them. If appearance worries take over your day, talk to a doctor.
+
+**How long does a glow-up take?**
+A haircut and grooming change things the same day. Skin routines, sleep and training take weeks to months, and results vary from person to person. Track your own changes rather than comparing with others.
+
+### MaxMe vs Umax: How the Two Looksmax Apps Differ (2026)
+
+https://get.koza-lab.co/maxme/guides/maxme-vs-umax/
+
+**Is MaxMe better than Umax?**
+It depends on what you want. MaxMe analyses your face on the iPhone, shows your first result free and is rated 13+ in nine languages. Umax has about 52,000 US ratings, is English-only and rated 18+, and its listing says results require a subscription.
+
+**Is Umax free?**
+Umax is free to download, but its App Store listing says analysis results require a subscription and additional scans require an additional purchase (checked 2 December 2026).
+
+**Is MaxMe free?**
+The download, your first face scan, two AI Coach messages and the basic daily tasks are free. Rescans, the full report, the full plan and unlimited coaching need MaxMe Premium: $3.99 a week or $29.99 a year in the US, with a 7-day free trial on the yearly plan.
+
+**Is MaxMe legit?**
+Yes. MaxMe is published on the App Store by PT. Koza Lab Consulting (Koza Lab), an app studio in Bali, and its privacy policy, prices and support address (marketing@koza-lab.co) are public.
+
+**Does MaxMe upload my face?**
+No. The face scan runs on your iPhone with Apple's Vision framework, and the scan photo stays on the device. Nothing from the scan leaves the phone except your scores, as numbers, when you use the AI Coach.
+
+### How to Get a Sharper Jawline: What Works and What Doesn't
+
+https://get.koza-lab.co/maxme/guides/sharper-jawline/
+
+**How can I get a sharper jawline naturally?**
+Reduce overall body fat if you carry extra, keep your head over your shoulders, shape your beard and neckline, choose a haircut that balances your face, and sleep 7+ hours. These change how defined the jaw looks without changing the bone.
+
+**Does mewing give you a jawline?**
+There is no research showing it does. The American Association of Orthodontists warns that pressure on the teeth can shift them and contribute to bite problems.
+
+**Do jawline exercisers work?**
+Claims that exercises reshape the jaw are not supported by evidence. If a chewing device gives you jaw pain or clicking, stop using it and see a dentist.
+
+**Can losing weight change your jawline?**
+If you carry extra body fat, losing some usually makes the jawline more visible, because the face carries fat too. You cannot target fat loss to the face alone.
+
+**How do I get rid of a double chin?**
+Body fat, neck posture and camera angle all play a part. Losing excess weight and holding your head over your shoulders help; medical treatments for fat under the chin exist and are a decision for a board-certified dermatologist.
+
+### What Is MaxMe? Price, Free Trial and Features (2026)
+
+https://get.koza-lab.co/maxme/guides/what-is-maxme/
+
+**Is MaxMe free?**
+Downloading MaxMe and your first face scan are free, along with two AI Coach messages and the free daily tasks. Rescans, the full report, the complete plan and unlimited coaching need Premium, listed at $3.99 per week or $29.99 per year in the US on 1 December 2026.
+
+**Does MaxMe have a free trial?**
+Yes. The App Store lists a yearly plan with a 7-day free trial. In the app it is offered once, when you close the paywall, if your Apple ID is eligible, and MaxMe can remind you two days before it converts.
+
+**How do I cancel a MaxMe subscription?**
+Open iPhone Settings, tap your name, then Subscriptions, choose MaxMe and cancel. Cancel at least 24 hours before the renewal date to avoid the next charge; deleting the app does not cancel the subscription.
+
+**Does MaxMe upload my face?**
+No. The scan runs on your iPhone with Apple's Vision framework and the photo stays on the device. Nothing from the scan leaves the phone except your scores, as numbers, when you use the AI Coach.
+
+**Does MaxMe work on Android?**
+No. MaxMe is an iPhone app and needs iOS 17 or later. There is no Android or web version.
+
+### MaxMe: Face Scan & Glow-Up Plan for iPhone | Koza Lab
+
+https://get.koza-lab.co/maxme/
+
+**What does MaxMe do?**
+MaxMe scans your face on your iPhone and turns the result into a plan for skin, jawline appearance, beard, haircut and glasses, plus daily grooming, posture and fitness tasks and an AI Coach. It is a grooming and self-care app, not a medical service.
+
+**Is MaxMe free?**
+The download, your first face scan, two AI Coach messages and the basic daily tasks are free. Rescans, the full report, the complete plan, progress tracking and unlimited coaching are part of MaxMe Premium, a weekly or yearly auto-renewing subscription.
+
+**Does MaxMe have a free trial?**
+The yearly plan can start with a 7-day free trial if your Apple ID is eligible. The app offers it once, when you close the subscription screen, and can remind you two days before the trial converts.
+
+**Is my face photo uploaded?**
+No. The face scan runs on your iPhone with Apple's Vision framework. The scan photo and measurements stay on the device, are excluded from iCloud backups and are not shared with anyone.
+
+**Can MaxMe change my jaw or face shape?**
+No app can change adult bone structure, and there is no evidence that mewing does. MaxMe works on what you can change: skin, posture, puffiness, beard lines, haircut, glasses and fitness.
+
+**How do I cancel MaxMe?**
+Open iPhone Settings, tap your name, then Subscriptions, select MaxMe and cancel at least 24 hours before the renewal date. Deleting the app does not cancel the subscription.
+
+## TallerBoost
+
+### TallerBoost FAQ: Price, Trial, Prediction and Privacy
+
+https://get.koza-lab.co/taller/faq/
+
+**What is TallerBoost?**
+TallerBoost ("TallerBoost: Grow Taller Coach" on the App Store) is an iPhone app that estimates your adult height range, logs your height measurements, and gives you a daily posture, stretching and habit routine. It is made by Koza Lab (PT. Koza Lab Consulting) in Bali. It is a wellness app, not a medical service.
+
+**How does the height prediction work?**
+It starts from the mid-parental (Tanner) formula, using your parents' heights and your sex, and adjusts it for the sleep and activity habits you report. If you are past typical growth age, it only shows the change that better posture can make. Treat it as an estimate: even the clinical formula gives a range of about ±8.5 cm.
+
+**Can TallerBoost make me taller?**
+No app can lengthen bones, and TallerBoost does not promise a number of centimetres. While you are still growing, it helps you keep the habits that support normal growth (sleep, food, activity). After your growth plates close, it helps with posture so you stand at your full height.
+
+**What exercises are in the app?**
+The library has 116 posture, mobility and stretching exercises in 13 groups, such as spinal decompression, upper-back strength, chest opening, neck position, core stability, hips and hamstrings, and balance. Each one has a short benefit line and how-to, and the daily routine picks from them.
+
+**What is the AI Coach?**
+A chat assistant for general questions about posture, sleep, nutrition and growth. Replies are generated by Anthropic's Claude and are general guidance only, not medical advice. For a medical question, ask a doctor.
+
+**Who is TallerBoost for?**
+The App Store age rating is 13+, and the app does not accept a younger age. Teens get food-based nutrition tasks instead of supplement tasks. Adults can use it for posture and habits, knowing that adult bones no longer grow.
+
+**Is TallerBoost free?**
+The app is free to download. Using the app after the setup questions needs TallerBoost Premium, an auto-renewing subscription with a weekly plan and a yearly plan. The exact price is shown in the App Store in your currency before you confirm.
+
+**Is there a free trial?**
+The App Store lists a 7-day free trial on the yearly plan (checked 1 December 2026). If you cancel at least 24 hours before the trial ends, you are not charged. Otherwise the yearly subscription starts automatically.
+
+**How do I cancel my subscription?**
+Open iPhone Settings, tap your name, then Subscriptions, choose TallerBoost and tap Cancel Subscription. You keep Premium until the end of the period you paid for. Deleting the app does not cancel the subscription.
+
+**How do I get a refund?**
+App Store purchases are billed by Apple, so refunds are requested from Apple (reportaproblem.apple.com), not from Koza Lab. Apple decides each request.
+
+**What data does TallerBoost collect?**
+Your profile inputs (age, height, weight, parents' heights, sleep and activity), measurements and habit logs, AI Coach messages, account info if you sign in, and usage and crash data. Koza Lab does not sell data or show third-party ads in the app. The full list is in the privacy policy.
+
+**Are my AI Coach messages used to train AI?**
+No. Messages are sent to Anthropic to generate replies, under terms that do not allow training on them. TallerBoost keeps only a count of messages per general topic (such as "sleep" or "posture"), not the message text, for that statistic.
+
+**How do I delete my account?**
+In the app, go to Profile → Settings → Delete Account. You can also email marketing@koza-lab.co with the subject "Delete My Account."
+
+**Which devices does TallerBoost work on?**
+TallerBoost needs iOS 17.0 or later and is built for iPhone. The App Store also lists it for Mac computers with Apple silicon and for Apple Vision Pro.
+
+**Which languages is the App Store page in?**
+English, German, Indonesian, Japanese, Korean, Spanish and Traditional Chinese.
+
+### Best App to Grow Taller? An Honest Answer (2026)
+
+https://get.koza-lab.co/taller/guides/best-app-to-grow-taller/
+
+**Can an app make you taller?**
+No app can lengthen bones. An app can help you keep the habits that support normal growth while you are still growing, track your measurements, and improve posture so you stand at your full height.
+
+**Is there a free app to predict height?**
+You do not need a paid app: the mid-parental formula is free. Add both parents' heights, add 13 cm for a boy or subtract 13 cm for a girl, and divide by two; most people land within about 8.5 cm of that.
+
+**Do height increase exercises work for adults?**
+They do not add bone length once growth plates have closed. They can improve posture and mobility, which helps you stand straighter and measure at your full height.
+
+**What age is too late to grow taller?**
+Most girls finish growing around 13 to 15 and most boys around 15 to 17, when growth plates close. Some people gain a little more in their late teens; after that, only posture changes how tall you stand.
+
+**Are grow taller apps safe for teenagers?**
+Check the age rating, avoid apps that push supplements to minors, and treat any prediction as an estimate. A teen worried about growth should talk to a doctor first. --- If you want a measurement log and a daily posture and stretching routine on your iPhone, you can download TallerBoost on the App Store. It is free to download, and it will not promise you centimetres.
+
+### Can Posture Make You Taller? How Much, and Which Exercises
+
+https://get.koza-lab.co/taller/guides/can-posture-make-you-taller/
+
+**Can posture make you taller?**
+It can make you stand taller, not grow. Correcting a forward head, a rounded upper back or a tilted pelvis lets you reach the height your skeleton already has; it does not lengthen bones.
+
+**How much height can bad posture take away?**
+There is no reliable figure that applies to everyone; it depends on how much you slouch. Someone who already stands straight gains almost nothing. Measure at the same time of day, because everyone is a few millimetres shorter in the evening.
+
+**Does hanging from a bar make you taller?**
+Only for a short time. Hanging decompresses the spine, but the discs compress again once you are upright. It does not add bone length.
+
+**What is the best exercise for posture?**
+There is no single best one. Chin tucks, thoracic extensions, doorway chest stretches, hip flexor lunges, planks and bird dogs each target a common cause of slouching. Daily habits, like a screen at eye level, matter as much.
+
+**When should I see a doctor about posture?**
+If a curve stays when you try to stand straight, gets worse, or comes with back pain, numbness or height loss, see a doctor or physiotherapist. It can be kyphosis or another condition that needs a proper exam.
+
+### Can You Grow Taller After 18? What the Evidence Says
+
+https://get.koza-lab.co/taller/guides/can-you-grow-taller-after-18/
+
+**Can you grow taller after 18?**
+Usually not. Most girls stop growing around 13 to 15 and most boys around 15 to 17, when the growth plates close. Some late developers grow a little more in their late teens; after the plates close, only posture changes how tall you stand.
+
+**Can you grow after 21?**
+Very rarely. By the early twenties almost everyone's growth plates have closed. If you are still getting taller at that age, see a doctor, since it can point to a hormonal condition.
+
+**How do I know if my growth plates are closed?**
+A hand and wrist X-ray ordered by a doctor shows it. Without one, measure at the same time of day every few months: no change over a year means you have most likely finished growing.
+
+**Do height increase exercises work for adults?**
+They do not add bone length. They can improve posture and mobility, which helps you stand at your full height.
+
+**Is limb lengthening surgery worth it?**
+It is major surgery with a long recovery and real risks, done by specialist surgeons, mostly for medical reasons. It is a decision for a specialist consultation, not something to choose from social media.
+
+### How Tall Will I Be? The Mid-Parental Height Formula
+
+https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/
+
+**How do I calculate my height from my parents' heights?**
+Add your father's and mother's heights. Add 13 cm (5 in) for a boy or subtract 13 cm for a girl, then divide by two. Most people land within about 8.5 cm of the result.
+
+**Is the mid-parental height formula accurate?**
+It gives a useful family range, but single predictions can be off by several centimetres. Genetics explains most of the variation in height, and nutrition, health and puberty timing account for the rest.
+
+**At what age do you stop growing?**
+Most girls finish growing around 13 to 15 and most boys around 15 to 17, when the growth plates close near the end of puberty. Some people gain a little more height in their late teens.
+
+**Can exercise or stretching increase my predicted height?**
+No. Regular activity, food and sleep help a growing child reach their genetic range, but they do not push height beyond it. After the growth plates close, stretching and posture work can only help you stand at your full height.
+
+**Does the formula work for adopted children?**
+It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead. --- If you want to log your measurements and keep a daily posture and stretching routine in one place, you can download TallerBoost on the App Store. It is free to download; using it after setup needs a subscription, with a 7-day free trial on the yearly plan.
+
+### Is TallerBoost Legit? An Honest Review (2026)
+
+https://get.koza-lab.co/taller/guides/is-tallerboost-legit/
+
+**Is TallerBoost legit?**
+Yes. TallerBoost is a real iPhone app published by PT. Koza Lab Consulting (Koza Lab) in Bali and listed on the App Store since May 2026. It gives a height estimate, a measurement log and a posture routine; it does not promise or produce bone growth in adults.
+
+**Is TallerBoost free?**
+It is free to download, but it has no free tier: after the setup questions you need TallerBoost Premium to use the app. The yearly plan can start with a 7-day free trial for eligible Apple IDs.
+
+**How much does TallerBoost cost?**
+On 2 December 2026 the US App Store listed Weekly Premium at $4.99 and the yearly plan at $39.99, also available with a 7-day free trial. Prices vary by country and are shown before you confirm.
+
+**Does TallerBoost actually make you taller?**
+No. It cannot lengthen bones. It can help teens keep the habits that support normal growth, and help anyone measure consistently and stand at their full height through posture work.
+
+**How do I cancel TallerBoost?**
+iPhone Settings, your name, Subscriptions, TallerBoost, Cancel Subscription, at least 24 hours before renewal or the end of the trial. Deleting the app does not cancel it; refunds go through Apple at reportaproblem.apple.com.
+
+**Is TallerBoost safe for teenagers?**
+It is rated 13+ and does not accept a younger age. Under-18s get food tasks instead of supplements and are not asked for ad tracking. A teen worried about growth should see a doctor rather than rely on any app.
+
+### TallerBoost App: What It Does, Price and Free Trial
+
+https://get.koza-lab.co/taller/guides/tallerboost-app-price-free-trial/
+
+**Is TallerBoost free?**
+The app is free to download. Using it after setup needs Premium, a weekly or yearly subscription; the App Store lists a 7-day free trial on the yearly plan.
+
+**How do I cancel the TallerBoost free trial?**
+Go to iPhone Settings → your name → Subscriptions → TallerBoost → Cancel Subscription, at least 24 hours before the trial ends. Deleting the app does not cancel it.
+
+**Is TallerBoost safe for teenagers?**
+The App Store age rating is 13+, and the app does not accept a younger age. Under-18 users see food-based nutrition tasks instead of supplements. It is a wellness app, so teens worried about their growth should talk to a doctor.
+
+**How accurate is the TallerBoost height prediction?**
+It is an estimate built on the mid-parental height formula, which most people fall within about 8.5 cm of. It is not a medical prediction, and genetics, puberty timing and health can move the real result either way.
+
+**Who makes TallerBoost?**
+TallerBoost is published by PT. Koza Lab Consulting (Koza Lab), an app studio in Canggu, Bali. Support and account questions go to marketing@koza-lab.co. --- You can get TallerBoost on the App Store. It is free to download, and the trial and subscription terms are shown before you confirm anything.
+
+### TallerBoost: Height Predictor & Posture App for iPhone
+
+https://get.koza-lab.co/taller/
+
+**What does TallerBoost do?**
+TallerBoost is an iPhone app that estimates your adult height range from your parents' heights and habits, logs your height measurements over time, and gives you a daily posture, stretching and habit routine. It is a wellness app, not a medical service.
+
+**Can TallerBoost make me taller?**
+No app can lengthen bones, and TallerBoost does not promise specific height changes. While you are still growing it helps you keep the habits that support normal growth; after your growth plates close it helps with posture so you stand at your full height.
+
+**How does the height prediction work?**
+It starts from the mid-parental (Tanner) formula: the average of both parents' heights plus 6.5 cm for boys or minus 6.5 cm for girls, adjusted for the sleep and activity habits you report. It is an estimate; most people end up within about 8.5 cm of the formula's target.
+
+**Is TallerBoost free?**
+The app is free to download. Using the app after the setup questions needs TallerBoost Premium, an auto-renewing subscription, weekly or yearly. As of 1 December 2026 the App Store lists a 7-day free trial on the yearly plan; the price is shown in your currency before you confirm.
+
+**How do I cancel TallerBoost?**
+On your iPhone open Settings, tap your name, then Subscriptions, choose TallerBoost and tap Cancel Subscription, at least 24 hours before the current period or trial ends. Deleting the app does not cancel the subscription.
+
+**Who makes TallerBoost?**
+TallerBoost is published by PT. Koza Lab Consulting (Koza Lab), an app studio in Canggu, Bali. Contact: marketing@koza-lab.co.
+
+## Focus Buddy
+
+### Focus Buddy FAQ: Price, Trial, Privacy and How It Works
+
+https://get.koza-lab.co/focusbuddy/faq/
+
+**What is Focus Buddy?**
+Focus Buddy: ADHD Timer is an iPhone app for getting started on hard days. You tell its mascot, Pip, how you feel, and it plays a short voice-guided routine for that feeling, then offers a focus timer, a simple task list, a mood check-in and gentle streaks. It is made by PT. Koza Lab Consulting.
+
+**Who is Focus Buddy for?**
+Adults who find it hard to start the day or a task, including people with ADHD or who think they may have it. You do not need a diagnosis to use it. It is not designed for children; the app is not directed to users under 13.
+
+**How does Pip choose a routine?**
+You tap a feeling, or type or say a sentence. The app matches your words against a fixed keyword list on your phone and picks one of five states: angry, overwhelmed, anxious, foggy or positive. Each state has two routine versions. If the match is unclear, the app asks you instead of guessing.
+
+**Does Focus Buddy use AI?**
+No AI model is involved in choosing or writing your routines. They are pre-written, and the voice is pre-recorded audio or your iPhone's built-in voice. The privacy policy states that what you type or say is not sent to any AI service.
+
+**How does the focus timer work?**
+It starts at 25 minutes of focus and a 5-minute break, with a 15-minute long break after four sprints. You can set focus sprints from 5 to 60 minutes, short breaks from 1 to 15, long breaks from 10 to 30, and the long break after 2 to 6 sprints. The timer keeps running if you lock the phone or switch apps.
+
+**Is Focus Buddy free?**
+It is free to download, but the app's features unlock with a subscription after a short onboarding. There is no free tier. The current price in your currency is shown on the subscription screen before you buy.
+
+**What plans are there?**
+There are two plans, Weekly and Yearly, and both unlock the same features. Weekly renews every week; Yearly renews every year and costs less per week. Both renew automatically unless cancelled at least 24 hours before the period ends.
+
+**Is there a free trial?**
+Yes, for eligible Apple IDs. When you close the subscription screen, the app offers the yearly plan with a 7-day free trial, once. If you allow notifications, it reminds you two days before the trial ends.
+
+**How do I cancel?**
+Open Settings on your iPhone, tap your name, then Subscriptions, then Focus Buddy: ADHD Timer, then Cancel Subscription. You keep access until the end of the period you paid for. Deleting the app does not cancel the subscription.
+
+**What data does Focus Buddy collect, and do I need an account?**
+No account is needed; the app uses an anonymous identifier. Your task titles, notes and mood history stay on your iPhone. The app collects onboarding answers, routine and timer activity, the mood levels you pick, and usage and crash data through Google Firebase and PostHog. The App Store version also records app screens to find where people get stuck, and text you type can appear in those recordings; the privacy policy explains how to ask for deletion.
+
+**Does it use my microphone?**
+Only when you tap the microphone to tell Pip how you feel. Speech is turned into text by Apple's speech recognition, and the app does not store voice recordings. You can always type instead.
+
+**Which devices does Focus Buddy run on?**
+iPhone with iOS 16 or later. The App Store also lists it for Apple silicon Macs and Apple Vision Pro as an iPhone app. There is no Android version, no iPad-specific layout, no Apple Watch app and no widgets as of December 2026.
+
+**Will my progress move to a new phone?**
+Your subscription comes back with Restore Purchases on the same Apple ID. Streaks, XP, tasks and mood history are stored on the iPhone, so they do not transfer and are removed if you delete the app.
+
+**Can Focus Buddy diagnose or treat ADHD?**
+No. It is a self-help tool for routines and focus, not a medical device, and it is not a substitute for a doctor, therapist or medication plan. For diagnosis and treatment, talk to a qualified healthcare professional.
+
+**What happens if I tell Pip I'm in crisis?**
+If your words suggest you might harm yourself, the app shows a support card with a helpline instead of a routine. In the US you can call or text 988; elsewhere, findahelpline.com lists free lines. If you are in danger, call your local emergency number.
+
+### ADHD Morning Routine: A 10-Minute Start for Hard Mornings
+
+https://get.koza-lab.co/focusbuddy/guides/adhd-morning-routine-app/
+
+**How long should an ADHD morning routine be?**
+About ten minutes is enough for most mornings. Short routines are easier to start and to repeat, which matters more than how much they contain.
+
+**What is the best first step in an ADHD morning routine?**
+A physical one that needs no decision: a glass of water, cold water on your face, daylight, or a minute of movement. Decisions come after.
+
+**Is there an app for an ADHD morning routine?**
+Focus Buddy for iPhone asks how you feel each morning and plays a voice-guided routine of about ten minutes for that feeling, then offers a focus timer. It is a subscription app with a 7-day free trial of the yearly plan offered once to eligible Apple IDs.
+
+**Does a morning routine treat ADHD?**
+No. A routine is a self-help habit. Diagnosis and treatment come from a qualified healthcare professional.
+
+### Best ADHD Timer Apps for iPhone (Checked December 2026)
+
+https://get.koza-lab.co/focusbuddy/guides/best-adhd-timer-apps-iphone/
+
+**What is the best free ADHD timer app for iPhone?**
+Of the four apps here, Time Timer, Tiimo and Forest all have a free tier as of 1 December 2026. Time Timer's free version is the simplest pure visual timer. Focus Buddy has no free tier.
+
+**Which ADHD app has a visual timer like the red disk?**
+Time Timer is the app version of the classic shrinking red disk. Focus Buddy and Tiimo also show progress visually, but the disk is Time Timer's core feature.
+
+**Is Focus Buddy better than Tiimo?**
+They solve different problems. Tiimo is a visual day planner with calendar sync and AI planning; Focus Buddy is built for getting started, with feeling-matched voice routines and a focus timer. If you need a planner, Tiimo is the stronger choice.
+
+**Do these apps work on Apple Watch?**
+Time Timer and Tiimo list Apple Watch support. Forest's listing does not mention it, and Focus Buddy has no Apple Watch app as of December 2026.
+
+### Body Doubling Apps for ADHD: What Body Doubling Is and Which App Fits
+
+https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/
+
+**What is the best body doubling app?**
+It depends on the format you want. On the US App Store on 2 December 2026, dubbii offered live group sessions and Think Divergent paired you with one person for a 30-minute text-based session. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
+
+**Does body doubling work for ADHD?**
+Many people with ADHD say it helps them start and stay on a task, and Cleveland Clinic describes it as a form of external executive functioning. As of December 2026 we found no controlled trials, so treat it as a technique to try, not a proven treatment.
+
+**Is Focus Buddy a body doubling app?**
+No. Focus Buddy does not connect you with other people. It plays a voice-guided routine of about ten minutes based on how you feel, then runs a focus timer.
+
+**Can AI be a body double?**
+Some apps offer an AI or a virtual character as company while you work. That can help with accountability, but it is not body doubling as usually described, which relies on another person being present.
+
+### Focus Buddy Review (2026): Who It Suits and What It Lacks
+
+https://get.koza-lab.co/focusbuddy/guides/focus-buddy-review/
+
+**Is Focus Buddy any good?**
+It suits people whose main problem is starting: it asks how you feel, plays a voice-guided routine of about ten minutes and then runs an adjustable focus timer. It lacks a free tier, a planner, calendar sync, widgets and an Apple Watch app, and has no App Store ratings yet. Koza Lab, which makes it, wrote this summary.
+
+**How much does Focus Buddy cost?**
+It is free to download, but features unlock with a subscription. On the US App Store on 2 December 2026, the Weekly plan was $3.99 and the Annual plan $19.99. A 7-day free trial of the yearly plan is offered once to eligible Apple IDs.
+
+**Does Focus Buddy have ratings or reviews?**
+On 2 December 2026 it had no ratings yet on the US App Store. We do not quote individual reviews.
+
+**Is Focus Buddy safe for my data?**
+There is no account; tasks, notes and mood history stay on the iPhone. The app sends usage analytics to Google Firebase and PostHog, including session recordings of app screens, as its privacy policy explains.
+
+### Does Pomodoro Work for ADHD? Is 25 Minutes Too Long?
+
+https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/
+
+**What is the best Pomodoro length for ADHD?**
+There is no single best length. Many people with ADHD start with 10 to 15-minute blocks and 5-minute breaks, then lengthen the block once starting gets easier. On very hard days, two to five minutes is enough to break the freeze.
+
+**Is there research on Pomodoro for ADHD?**
+Not much. As of December 2026 we found no controlled trials of the Pomodoro Technique specifically in people with ADHD. The advice comes from clinicians, ADHD organisations and lived experience.
+
+**Should breaks be shorter for ADHD?**
+Usually short breaks of about 5 minutes work better than long ones, because a long break can turn into a new start. Choose breaks that are easy to end: stretching or getting water rather than scrolling.
+
+**Is Pomodoro good for hyperfocus?**
+It can be. A timer gives hyperfocus an end point, so you remember to eat, rest or switch tasks. If interruptions ruin your flow, use longer blocks of 45 to 60 minutes.
+
+**Does Pomodoro replace ADHD treatment?**
+No. It is a time-management technique. Diagnosis and treatment should come from a qualified healthcare professional.
+
+### What Is Focus Buddy? ADHD Timer App, Price and Free Trial
+
+https://get.koza-lab.co/focusbuddy/guides/what-is-focus-buddy/
+
+**Is Focus Buddy free?**
+It is free to download, but the features unlock with a weekly or yearly subscription. A 7-day free trial of the yearly plan is offered once when you close the subscription screen, if your Apple ID is eligible.
+
+**Does Focus Buddy use AI?**
+The app matches what you type or say to a feeling on your phone, using a fixed keyword list, and its privacy policy says it does not send your words to any AI service. The routines are pre-written and pre-recorded.
+
+**Does Focus Buddy work on Android?**
+No. As of December 2026 it is an iPhone app only (iOS 16 or later).
+
+**Will my streak move to a new phone?**
+No. Streaks, XP, tasks and mood history are stored on the iPhone. Your subscription comes back with Restore Purchases on the same Apple ID.
+
+**Can Focus Buddy replace ADHD medication or therapy?**
+No. It is a routine and focus tool, not a treatment. Talk to a healthcare professional about diagnosis and treatment.
+
+### Focus Buddy: ADHD Timer for iPhone | Routines & Focus
+
+https://get.koza-lab.co/focusbuddy/
+
+**What does Focus Buddy do?**
+You tell Pip, the app's mascot, how you feel by tapping, typing or speaking. Focus Buddy plays a short voice-guided routine for that feeling, then offers a focus timer, a simple task list, a mood check-in, XP and streaks.
+
+**Is Focus Buddy free?**
+It is free to download, but its features unlock with a weekly or yearly subscription after a short onboarding. Eligible Apple IDs are offered a 7-day free trial of the yearly plan once, when they close the subscription screen.
+
+**Can I change the focus timer length?**
+Yes. The timer starts at 25 minutes of focus and a 5-minute break, and you can set sprints from 5 to 60 minutes, short breaks from 1 to 15 minutes and long breaks from 10 to 30 minutes.
+
+**Does Focus Buddy send what I say to an AI service?**
+No. The app matches your words to a feeling on your iPhone using a fixed keyword list, and its privacy policy states that what you type or say is not sent to any AI service. Routines are pre-written and pre-recorded.
+
+**Which devices does Focus Buddy support?**
+iPhone with iOS 16 or later. It is available in English, Danish, Dutch, French, German, Italian, Japanese, Korean and Simplified Chinese. There is no Android version or Apple Watch app.
+
+**Is Focus Buddy a treatment for ADHD?**
+No. Focus Buddy is a self-help tool for routines and focus. It does not diagnose, treat or monitor ADHD and is not a substitute for a doctor, therapist or medication plan.
+
+## Daily Bites
+
+### Best Books on Habits: 12 Picks and What Each Teaches
+
+https://get.koza-lab.co/dailybites/books/best-books-on-habits/
+
+**What is the number one book on habits?**
+*Atomic Habits* by James Clear is the most widely read and the most practical. For the research behind it, *Good Habits, Bad Habits* by Wendy Wood is the stronger book.
+
+**What should I read after Atomic Habits?**
+*Tiny Habits* if you want an even smaller starting point, *Good Habits, Bad Habits* for the science, or *How to Change* if a specific obstacle keeps stopping you.
+
+**How long does it take to form a habit?**
+In the best-known real-world study, about 66 days on average, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
+
+**Is The Power of Habit still worth reading?**
+Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like *Atomic Habits* or *Tiny Habits*.
+
+### Deep Work Summary: 5 Key Ideas From Cal Newport
+
+https://get.koza-lab.co/dailybites/books/deep-work/
+
+**What is the main idea of Deep Work?**
+That focused, distraction-free work on hard problems is becoming more valuable and rarer at the same time, so training the ability to do it is one of the best career investments a knowledge worker can make.
+
+**What are the four rules of Deep Work?**
+Work deeply, embrace boredom, quit social media, and drain the shallows. The first builds the habit, the second and third protect your attention, and the fourth cuts low-value work.
+
+**What is the difference between deep work and shallow work?**
+Deep work is demanding, distraction-free effort that creates new value and is hard to replicate. Shallow work is logistical, can be done while distracted, and is easy for someone else to do.
+
+**How many hours of deep work a day are realistic?**
+Newport suggests about one hour for beginners and up to roughly four for people well practiced in it. Most people do better starting with a single protected block.
+
+**Is Deep Work worth reading in 2026?**
+Yes, if your work depends on thinking and your day is full of interruptions. The core ideas have held up; the specific rules work best adapted to your job rather than copied whole.
+
+### Daily Bites FAQ: Books, Price, Trial and Privacy
+
+https://get.koza-lab.co/dailybites/faq/
+
+**What is Daily Bites?**
+Daily Bites is an iPhone app that summarizes 500 popular nonfiction books as short idea cards, 7,158 in total. Each idea is a few short screens built around one story or study, ending in a single takeaway. You set a daily goal of 5, 10 or 15 minutes and read from a personal feed or any book in the library.
+
+**Which topics and books does Daily Bites cover?**
+Ten topics with 50 books each: productivity, habits, psychology, finance, philosophy, mindfulness, science, business, leadership and creativity. The books are mostly well-known nonfiction, such as Deep Work, Atomic Habits, Thinking, Fast and Slow and The Psychology of Money. You can browse and search the full list in the Explore tab.
+
+**Who writes the summaries?**
+The Daily Bites team writes them in its own words. They do not quote the books, and Daily Bites is not affiliated with the authors or publishers. If you find a mistake in a summary, email marketing@koza-lab.co.
+
+**How long does an idea take to read?**
+A typical idea is about 200 words, so a minute or two. A whole book has 12 to 16 ideas, which takes roughly 20 to 30 minutes, or a few days at a 10-minute daily goal.
+
+**Does Daily Bites have audio?**
+No. Ideas are read on screen, with an illustration on each. There is no narration.
+
+**What are the quizzes?**
+At the end of each section of a book, Daily Bites asks short scenario questions that check whether you can apply the idea, with an explanation after you answer. Recalling and applying an idea is one of the better-supported ways to remember it.
+
+**Is Daily Bites free?**
+The app is free to download. Ten complete books, one per topic, are free, and the Today feed includes a daily reading allowance without a subscription. The rest of the library needs Premium.
+
+**How does Premium work?**
+Premium is an auto-renewing subscription through your Apple ID, offered weekly or yearly. It unlocks every book and removes the daily reading allowance and the shelf limit. The App Store shows the price in your local currency before you confirm.
+
+**Is there a free trial?**
+The App Store lists a yearly plan with a 7-day free trial for Apple IDs eligible for an introductory offer. The app shows the trial length and the price that follows before you start. If you cancel at least 24 hours before the trial ends, you are not charged.
+
+**How do I cancel my subscription?**
+Open iOS Settings, tap your name, then Subscriptions, and choose Daily Bites. You keep Premium until the end of the period you already paid for. Deleting the app does not cancel the subscription.
+
+**How do I get a refund or restore a purchase?**
+Apple handles refunds; request one at reportaproblem.apple.com. If you reinstall or change phones, tap Restore Purchases on the subscription screen while signed in with the same Apple ID.
+
+**Do I need an account?**
+No. Daily Bites signs you in with an anonymous identifier, so there is no email or password. Your saved ideas, shelves and progress are tied to that identifier.
+
+**What data does Daily Bites collect?**
+Your onboarding choices (topics, daily goal, reminder time), saved ideas, reading activity, usage and crash data, and subscription status. If you allow tracking, the advertising identifier is used to measure ad campaigns. The full list and your rights are in the privacy policy; to delete your data, email marketing@koza-lab.co with the subject "Delete My Data".
+
+**Which devices does Daily Bites run on?**
+iPhone with iOS 17 or later. It also runs on Macs with Apple silicon as an iPhone app. There is no Android version and no web reader.
+
+**Which languages is Daily Bites in?**
+The app's menus are in English, Arabic, Dutch and German. The book ideas themselves are written in English.
+
+### Best Book Summary App for 10 Minutes a Day (2026)
+
+https://get.koza-lab.co/dailybites/guides/best-book-summary-app/
+
+**What is the best free book summary app?**
+Deepstash has the largest free feed (with ads), Blinkist gives one free summary a day, and Daily Bites gives 10 complete books free. Which is best depends on whether you want variety or whole books.
+
+**Which book summary app has audio?**
+Blinkist, Headway and Shortform include audio; Deepstash has audio in its Pro plan. Daily Bites does not have audio.
+
+**Is microlearning effective?**
+It can be, mainly because short daily sessions spread learning over time. The strongest evidence supports spacing and self-testing, so a format that adds recall or quizzes helps more than reading alone.
+
+**Can a book summary replace reading the book?**
+For the main argument of a practical nonfiction book, often yes. For evidence, nuance and the author's voice, no. Use summaries to decide which books deserve a full read.
+
+### Best Microlearning App in 2026? Pick by What You Want to Learn
+
+https://get.koza-lab.co/dailybites/guides/best-microlearning-app/
+
+**What is the best microlearning app?**
+It depends on the subject. For languages, Duolingo; for maths and coding, Brilliant; for general knowledge, Imprint or Nibble; for book summaries with audio, Headway; for short text ideas from nonfiction books with quizzes, Daily Bites.
+
+**Is microlearning effective?**
+It can be, mainly because short daily sessions spread learning over time and make it easy to test yourself. Spacing and retrieval practice are among the best-supported learning techniques; reading short content without recall helps much less.
+
+**What is the best free microlearning app?**
+All of these apps are free to download and sell in-app purchases or subscriptions. Daily Bites gives 10 complete books free, one per topic; Duolingo describes itself as free. Check each listing for what the free version includes in your country.
+
+**How many minutes a day of microlearning is enough?**
+Five to fifteen minutes on most days is a common target. Consistency over weeks matters more than the length of a single session.
+
+### Daily Bites App: What It Does, Price and Free Trial
+
+https://get.koza-lab.co/dailybites/guides/daily-bites-app/
+
+**Is Daily Bites free?**
+Yes, it is free to download, and 10 complete books (one per topic) plus a daily reading allowance in the Today feed are free. The other 490 books need a weekly or yearly Premium subscription.
+
+**Does Daily Bites have a free trial?**
+The App Store lists a yearly plan with a 7-day free trial. It is offered to Apple IDs eligible for an introductory offer; cancel at least 24 hours before it ends to avoid being charged.
+
+**Is Daily Bites on Android?**
+No. Daily Bites is iPhone-only (iOS 17 or later). It also runs on Apple silicon Macs as an iPhone app.
+
+**Does Daily Bites have audio summaries?**
+No. Ideas are read as short text screens with illustrations. There is no narration.
+
+**Who owns Daily Bites?**
+Koza Lab, the trading name of PT. Koza Lab Consulting, based in Canggu, Bali, Indonesia.
+
+### Daily Bites vs Blinkist: Which Book Summary App Fits You?
+
+https://get.koza-lab.co/dailybites/guides/daily-bites-vs-blinkist/
+
+**Is Daily Bites better than Blinkist?**
+They suit different readers. Blinkist has a far larger library and audio; Daily Bites has shorter idea cards, scenario quizzes and 10 complete free books, but no audio and English-only book content.
+
+**Is Daily Bites cheaper than Blinkist?**
+On the US App Store on 2 December 2026, Daily Bites listed Weekly Premium at $2.99 and Yearly Premium at $14.99. Blinkist lists monthly, yearly and Pro plans; compare the local prices each app shows before you subscribe.
+
+**Does Daily Bites have audio like Blinkist?**
+No. Daily Bites is read, not listened to.
+
+**Is there a free Blinkist alternative?**
+Daily Bites gives 10 complete books free, one per topic, without an account or trial. Deepstash has a free feed with ads.
+
+### Free Book Summaries: 10 Full Books You Can Read Free in Daily Bites
+
+https://get.koza-lab.co/dailybites/guides/free-book-summaries/
+
+**Is there a free book summary app?**
+Yes. Daily Bites for iPhone has 10 complete nonfiction book summaries free, one per topic, with no account or trial. Blinkist offers one free daily summary chosen by its editors, and Deepstash has a free idea feed with ads.
+
+**Which books are free in Daily Bites?**
+Deep Work, The Power of Habit, Thinking, Fast and Slow, The Psychology of Money, Meditations, The Power of Now, Sapiens, Zero to One, Dare to Lead and Big Magic.
+
+**Do the free Daily Bites books expire?**
+No. The 10 free books stay free; you do not need to start a trial to read them.
+
+**Do I need an account to read the free books?**
+No. Daily Bites signs you in anonymously, so you can read the 10 free books without an email address or password.
+
+### Daily Bites: Key Ideas From 500 Nonfiction Books
+
+https://get.koza-lab.co/dailybites/
+
+**What is Daily Bites?**
+Daily Bites is an iPhone app that summarizes 500 popular nonfiction books as 7,158 short idea cards across 10 topics. Each idea is a few short screens around one story or study, ending in a single takeaway, and you set a daily goal of 5, 10 or 15 minutes.
+
+**Is Daily Bites free?**
+Yes, it is free to download. Ten complete books, one per topic, are free, and the Today feed includes a daily reading allowance. The rest of the library needs a weekly or yearly Premium subscription.
+
+**Does Daily Bites have a free trial?**
+The App Store lists a yearly plan with a 7-day free trial for Apple IDs eligible for an introductory offer. The app shows the trial length and the price that follows before you start, and you can cancel in iOS Settings up to 24 hours before it ends.
+
+**Which books are in Daily Bites?**
+500 nonfiction books in 10 topics of 50: productivity, habits, psychology, finance, philosophy, mindfulness, science, business, leadership and creativity. Examples include Deep Work, Atomic Habits, Thinking, Fast and Slow and The Psychology of Money.
+
+**Is Daily Bites available on Android?**
+No. Daily Bites is for iPhone with iOS 17 or later, and it also runs on Apple silicon Macs as an iPhone app. There is no Android version and no web reader.
+
+**Who makes Daily Bites?**
+Koza Lab, the trading name of PT. Koza Lab Consulting, an app studio in Canggu, Bali, Indonesia. The summaries are written by the Daily Bites team in its own words and the app is not affiliated with the books' authors or publishers.
+
+## Bali Guide
+
+### Best App for Events in Bali: How to See What&#x27;s On Today
+
+https://get.koza-lab.co/baliguide/guides/bali-events-app/
+
+**What is the best app for events in Bali?**
+Bali Guide, a free iPhone app by Koza Lab, lists events across Bali by date, area and category, on a map with prices, and sells Balievents tickets with QR codes. On the web, balievents.co shows the same calendar.
+
+**How can I see what's on in Bali today?**
+Open Events in Bali Guide and choose today, or visit balievents.co/bali-events/today/ in a browser. Ask AI in the app also answers questions like "What's on in Canggu today?".
+
+**Can I pay for Bali event tickets with QRIS?**
+Yes, for tickets sold by Balievents. You can pay by card, or by QRIS, bank transfer or e-wallet, on the payment page of the provider Xendit.
+
+**Is Bali Guide free?**
+Yes. It is free to download, with no subscription and no ads. You pay only for the tickets you book.
+
+### Bali Guide App: What It Does, Price and Languages
+
+https://get.koza-lab.co/baliguide/guides/bali-guide-app/
+
+**What is the Bali Guide app?**
+Bali Guide (Bali Guide: Events & Villas) is a free iPhone app by Koza Lab with events across Bali and tickets, homes to rent or buy from Bali agencies, and an AI assistant. Its events come from balievents.co and its homes from baliestate.co.
+
+**Is Bali Guide free?**
+Yes. It is free to download, with no subscription and no ads. You pay only for event tickets you book.
+
+**What languages is Bali Guide in?**
+English, Spanish, Chinese, Ukrainian, Russian and Indonesian, since version 1.2.5.
+
+**Is Bali Guide on Android?**
+No. It is an iPhone app (iOS 17.0 or later). On Android, use balievents.co for events and baliestate.co for homes in the browser.
+
+**Who makes Bali Guide?**
+PT. Koza Lab Consulting (Koza Lab), a company in Canggu, Bali, which also runs balievents.co and baliestate.co.
+
+### How to Find a Long-Term Rental in Bali on iPhone
+
+https://get.koza-lab.co/baliguide/guides/long-term-rental-bali-iphone/
+
+**How do I find a long-term rental in Bali?**
+On iPhone, use the free Bali Guide app: choose Rent, an area and a monthly budget, check each home's terms and its price against the local median, then message on WhatsApp or request a viewing, which Baliestate passes to the listing agency. On the web, the same listings are at baliestate.co/rent/long-term.
+
+**Can I book a villa viewing in Bali through the app?**
+You can request one. Bali Guide sends your preferred day and time to Baliestate, which passes it to the agency that listed the home; the agent then messages you on WhatsApp to confirm or suggest another time. The app does not book viewings itself.
+
+**Are the rents in Bali Guide final prices?**
+No. They are the agencies' asking prices. The comparison with the local median also uses asking prices, not what people actually paid.
+
+**Do I pay a fee to enquire through Bali Guide?**
+No. The app is free and there is no fee to enquire or request a viewing.
+
+### Bali Guide: Events & Villas app for iPhone | Koza Lab
+
+https://get.koza-lab.co/baliguide/
+
+**Is Bali Guide free?**
+Yes, it is free to download on the App Store. Event tickets are paid when you book them, by card, QRIS, bank transfer or e-wallet. The app has no ads.
+
+**Which languages is it in?**
+English, Spanish, Chinese, Ukrainian, Russian and Indonesian, since version 1.2.5.
+
+**How do I sign in?**
+With your email: the app sends a one-time code, so there is no password to remember.
+
+**Where do the homes and their prices come from?**
+From Bali partner agencies, shown as Baliestate listings. Prices are the agencies' asking prices; "vs median" compares asking prices, not what people paid.
+
+**What do I need to use it?**
+An iPhone with iOS 17.0 or later.
