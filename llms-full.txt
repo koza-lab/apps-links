@@ -777,6 +777,12 @@ Deep work is demanding, distraction-free effort that creates new value and is ha
 **How many hours of deep work a day are realistic?**
 Newport suggests about one hour for beginners and up to roughly four for people well practiced in it. Most people do better starting with a single protected block.
 
+**What does a deep work schedule look like?**
+For most people, the rhythmic version: the same 60 to 90 minute block at the same time every day, with email, chat and phone out of reach, then shallow work after it and a short shutdown at the end of the day. Newport also describes monastic, bimodal and journalistic schedules.
+
+**What are examples of deep work?**
+Writing a draft, designing a system, solving a hard problem, planning a strategy, or working practice problems: tasks that need full concentration and are hard for someone else to do in your place. Email, scheduling and routine meetings are shallow work.
+
 **Is Deep Work worth reading in 2026?**
 Yes, if your work depends on thinking and your day is full of interruptions. The core ideas have held up; the specific rules work best adapted to your job rather than copied whole.
 
