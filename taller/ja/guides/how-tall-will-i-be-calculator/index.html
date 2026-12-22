@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>将来の身長は何cm？両親の身長から予測する計算式</title>
-<meta name="description" content="両親の身長を足し、男の子は 13 cm を足し、女の子は 13 cm を引いて 2 で割ります。ほとんどの人はその目標身長から約 8.5 cm 以内に収まります。">
+<title>身長予測の計算ツール：両親の身長から将来の身長を計算</title>
+<meta name="description" content="両親の身長を入れるだけで、将来の身長の目安を計算できます。式は（父＋母±13 cm）÷2。日本人の子どもの範囲は男の子 ±9 cm、女の子 ±8 cm です。">
 <link rel="canonical" href="https://get.koza-lab.co/taller/ja/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="en" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="de" href="https://get.koza-lab.co/taller/de/guides/how-tall-will-i-be-calculator/">
@@ -15,8 +15,8 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://get.koza-lab.co/taller/zh/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="将来の身長は何cm？両親の身長から予測する計算式">
-<meta property="og:description" content="両親の身長を足し、男の子は 13 cm を足し、女の子は 13 cm を引いて 2 で割ります。ほとんどの人はその目標身長から約 8.5 cm 以内に収まります。">
+<meta property="og:title" content="身長予測の計算ツール：両親の身長から将来の身長を計算">
+<meta property="og:description" content="両親の身長を入れるだけで、将来の身長の目安を計算できます。式は（父＋母±13 cm）÷2。日本人の子どもの範囲は男の子 ±9 cm、女の子 ±8 cm です。">
 <meta property="og:url" content="https://get.koza-lab.co/taller/ja/guides/how-tall-will-i-be-calculator/">
 <meta property="og:image" content="https://get.koza-lab.co/og/taller.png">
 <meta property="og:image:width" content="1200">
@@ -46,6 +46,13 @@ blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--accent);col
 .cta{margin:2.4em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
 .cta a.btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}
 footer{margin-top:48px;font-size:14px;color:var(--dim)}
+.calc{margin:1.6em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
+.calc h2{margin-top:0}
+.calc .row{display:flex;flex-wrap:wrap;gap:12px}
+.calc label{flex:1 1 150px;font-size:14px;color:var(--dim)}
+.calc input,.calc select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:17px}
+.calc .out{font-weight:600}
+.calc .note{margin-bottom:0;font-size:14px;color:var(--dim)}
 </style>
 <script type="application/ld+json">
 {
@@ -94,11 +101,11 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   },
   {
    "@type": "Article",
-   "headline": "将来の身長は何cm？両親の身長から予測する計算式",
-   "description": "両親の身長を足し、男の子は 13 cm を足し、女の子は 13 cm を引いて 2 で割ります。ほとんどの人はその目標身長から約 8.5 cm 以内に収まります。",
+   "headline": "身長予測の計算ツール：両親の身長から将来の身長を計算",
+   "description": "両親の身長を入れるだけで、将来の身長の目安を計算できます。式は（父＋母±13 cm）÷2。日本人の子どもの範囲は男の子 ±9 cm、女の子 ±8 cm です。",
    "mainEntityOfPage": "https://get.koza-lab.co/taller/ja/guides/how-tall-will-i-be-calculator/",
    "inLanguage": "ja",
-   "dateModified": "2026-12-02",
+   "dateModified": "2026-12-22",
    "author": {
     "@id": "https://koza-lab.co/#organization"
    },
@@ -118,7 +125,15 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "両親の身長から自分の身長を計算するには？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "父親と母親の身長を足します。男の子は 13 cm（5 in）を足し、女の子は 13 cm を引いて、2 で割ります。ほとんどの人はその結果から約 8.5 cm 以内に収まります。"
+      "text": "父親と母親の身長を足します。男の子は 13 cm を足し、女の子は 13 cm を引いて、2 で割ります。日本人の子どもでは、その結果から男の子は ±9 cm、女の子は ±8 cm が目安の範囲です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "日本人の子どもの身長予測の計算式は？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2007 年に見直された式は、男の子が（父の身長 + 母の身長 + 13 cm）÷ 2 で範囲は ±9 cm、女の子が（父の身長 + 母の身長 − 13 cm）÷ 2 で範囲は ±8 cm です。1990 年の古い式は、これに 2 cm を足していました。"
      }
     },
     {
@@ -163,25 +178,54 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <body>
 <main>
 <nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab のアプリ</a> / <a href="https://get.koza-lab.co/taller/ja/">TallerBoost</a> / <a href="https://get.koza-lab.co/taller/ja/guides/how-tall-will-i-be-calculator/">ガイド</a></nav>
-<h1>将来の身長は何cm？両親の身長から予測する計算式</h1>
-<p>いちばん手早いのは両親の身長を使う方法です。両親の身長を足し、男の子なら 13 cm（5 in）を足し、女の子なら 13 cm を引いて、2 で割ります。医師はこの結果を「両親の平均身長（mid-parental height）」または「目標身長」と呼び、ほとんどの人はその上下約 8.5 cm（約 3.3 in）以内に収まります（<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>）。これは範囲であって約束ではなく、後から「解放」できるセンチメートルについては何も示しません。</p>
+<h1>身長予測の計算ツール：両親の身長から将来の身長を計算</h1>
+<p>将来の身長は、両親の身長から計算して予測できます。男の子は（父の身長 + 母の身長 + 13 cm）÷ 2、女の子は（父の身長 + 母の身長 − 13 cm）÷ 2 です。この結果を「目標身長」と呼び、日本人の子どもでは男の子で ±9 cm、女の子で ±8 cm が目安の範囲です（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4004886/">Ogata ほか, 2007, <em>Clinical Pediatric Endocrinology</em></a>）。これは範囲であって約束ではなく、後から「解放」できるセンチメートルについては何も示しません。</p>
+<div class="calc" id="calc" hidden>
+<h2>身長予測を計算する</h2>
+<div class="row">
+<label>父の身長（cm）<input id="c-f" type="number" inputmode="decimal" min="120" max="230" step="0.1" placeholder="172"></label>
+<label>母の身長（cm）<input id="c-m" type="number" inputmode="decimal" min="120" max="230" step="0.1" placeholder="158"></label>
+<label>子どもの性別<select id="c-s"><option value="b">男の子</option><option value="g">女の子</option></select></label>
+</div>
+<p class="out" id="c-o" aria-live="polite">両親の身長を入力すると、ここに結果が出ます。</p>
+<p class="note">計算はお使いの端末の中だけで行い、入力した身長は送信しません。</p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var f = $('c-f'), m = $('c-m'), sex = $('c-s'), out = $('c-o');
+  function run() {
+    var a = parseFloat(f.value), b = parseFloat(m.value);
+    if (!(a >= 120 && a <= 230 && b >= 120 && b <= 230)) {
+      out.textContent = '両親の身長（120〜230 cm）を入力すると、ここに結果が出ます。';
+      return;
+    }
+    var boy = sex.value === 'b', t = (a + b + (boy ? 13 : -13)) / 2, r = boy ? 9 : 8;
+    out.textContent = '目標身長は ' + t.toFixed(1) + ' cm、目安の範囲は ' + (t - r).toFixed(1) + '〜' + (t + r).toFixed(1) + ' cm です。';
+  }
+  [f, m, sex].forEach(function (el) { el.addEventListener('input', run); });
+  $('calc').hidden = false;
+})();
+</script>
 <p><em>このページは一般的な情報であり、医学的なアドバイスではありません。ご自身やお子さんの成長が心配な場合は医師に相談してください。</em></p>
 <h2>両親の平均身長の式とは？</h2>
 <p>この式は 1970 年の Tanner と Goldstein の研究に由来し、子どもの成長が家族の体格に見合っているかを判断するために、今も臨床で日常的に使われています（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12797921/">BMC Pediatrics, 2025</a>）。13 cm の差は、成人男性と成人女性の平均身長差を反映しています（<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>）。</p>
 <p><strong>男の子の場合：</strong>（父の身長 + 母の身長 + 13 cm）÷ 2</p>
 <p><strong>女の子の場合：</strong>（父の身長 + 母の身長 − 13 cm）÷ 2</p>
 <p>インチで計算する場合は、13 cm の代わりに 5 in を使います（13 cm は約 5.1 in）。</p>
-<p>結果の前後の一般的な幅は ±8.5 cm で、MSD Manual はこれを標準偏差の約 2 倍としています。幅については資料によって見解が異なり、米国小児科学会（American Academy of Pediatrics）の臨床成長ガイドは約 ±10 cm というより広い幅を用いています（<a href="https://eqipp.aap.org/courses/growth2/mn/clinical-guide/popups/mid-parental-height">AAP EQIPP clinical guide</a>）。いずれにしても、正しい読み方は「この幅のどこか」であり、ミリ単位の一つの数字ではありません。</p>
+<h3>日本人の子どもの場合：男の子 ±9 cm、女の子 ±8 cm</h3>
+<p>日本人向けの式は 1990 年に発表され、当時は世代ごとに身長が伸びていたため、最後に 2 cm を足していました。2007 年に日本人のデータを分析し直した研究で、世代間の差は小さくなったとして 2 cm の加算がなくなり、現在の式になりました（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4004886/">Ogata ほか, 2007, <em>Clinical Pediatric Endocrinology</em></a>）。古い式を載せている資料では、結果が 2 cm 高く出ます。</p>
+<p>範囲の幅は資料によって違います。MSD Manual は ±8.5 cm（標準偏差の約 2 倍）、米国小児科学会（American Academy of Pediatrics）の臨床成長ガイドは約 ±10 cm です（<a href="https://eqipp.aap.org/courses/growth2/mn/clinical-guide/popups/mid-parental-height">AAP EQIPP clinical guide</a>）。いずれにしても、正しい読み方は「この幅のどこか」であり、ミリ単位の一つの数字ではありません。</p>
 <h3>計算の手順</h3>
 <ol>
 <li>両親の身長を、裸足でまっすぐ立った状態で、できれば朝に測ります（一晩眠った後は少し背が高くなります）。</li>
 <li>2 人の身長を足します。</li>
 <li>息子なら 13 cm を足し、娘なら 13 cm を引きます。</li>
 <li>2 で割ります。これが目標身長です。</li>
-<li>8.5 cm を引いた値と足した値で、可能性の高い範囲がわかります。</li>
+<li>男の子は 9 cm、女の子は 8 cm を引いた値と足した値が、目安の範囲です。</li>
 </ol>
 <h2>よくある両親の身長だと、式の結果は？</h2>
-<p>上の式で計算した例で、小数点以下 1 桁に丸めています。実際に観察された結果ではなく、単なる計算です。</p>
+<p>上の式と日本人の範囲（男の子 ±9 cm、女の子 ±8 cm）で計算した例で、小数点以下 1 桁に丸めています。実際に観察された結果ではなく、単なる計算です。</p>
 <table>
 <thead>
 <tr>
@@ -192,39 +236,14 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>170 cm</td>
-<td>155 cm</td>
-<td>169.0 cm（160.5–177.5）</td>
-<td>156.0 cm（147.5–164.5）</td>
-</tr>
-<tr>
-<td>175 cm</td>
-<td>160 cm</td>
-<td>174.0 cm（165.5–182.5）</td>
-<td>161.0 cm（152.5–169.5）</td>
-</tr>
-<tr>
-<td>178 cm</td>
-<td>165 cm</td>
-<td>178.0 cm（169.5–186.5）</td>
-<td>165.0 cm（156.5–173.5）</td>
-</tr>
-<tr>
-<td>180 cm</td>
-<td>168 cm</td>
-<td>180.5 cm（172.0–189.0）</td>
-<td>167.5 cm（159.0–176.0）</td>
-</tr>
-<tr>
-<td>185 cm</td>
-<td>170 cm</td>
-<td>184.0 cm（175.5–192.5）</td>
-<td>171.0 cm（162.5–179.5）</td>
-</tr>
+<tr><td>165 cm</td><td>153 cm</td><td>165.5 cm（156.5–174.5）</td><td>152.5 cm（144.5–160.5）</td></tr>
+<tr><td>170 cm</td><td>155 cm</td><td>169.0 cm（160.0–178.0）</td><td>156.0 cm（148.0–164.0）</td></tr>
+<tr><td>172 cm</td><td>158 cm</td><td>171.5 cm（162.5–180.5）</td><td>158.5 cm（150.5–166.5）</td></tr>
+<tr><td>175 cm</td><td>160 cm</td><td>174.0 cm（165.0–183.0）</td><td>161.0 cm（153.0–169.0）</td></tr>
+<tr><td>180 cm</td><td>165 cm</td><td>179.0 cm（170.0–188.0）</td><td>166.0 cm（158.0–174.0）</td></tr>
 </tbody>
 </table>
-<p>参考までに、CDC（米国疾病予防管理センター）の年齢別身長成長曲線における 20 歳時点の中央値（50 パーセンタイル）は、男性で約 176.8 cm、女性で約 163.3 cm です（<a href="https://www.cdc.gov/growthcharts/data/zscore/statage.csv">CDC 成長曲線データ</a>、<a href="https://www.cdc.gov/growthcharts/">CDC 成長曲線</a>）。</p>
+<p>参考までに、日本の 17 歳の平均身長は男子 170.8 cm、女子 158.0 cm です（<a href="https://www.mext.go.jp/content/20250213-mxt_chousa01-000040132_1.pdf">文部科学省、令和6年度学校保健統計</a>）。</p>
 <h2>両親の身長からの予測はどれくらい正確？</h2>
 <p>家族全体の平均としてはかなり当てになりますが、一人ひとりについては大まかです。人による身長の差の大部分は遺伝で説明されます。科学者の推定では、その約 80% は数百もの遺伝子変異にまたがる、受け継いだ DNA の違いによるものです（<a href="https://medlineplus.gov/genetics/understanding/traits/height/">MedlinePlus Genetics, NIH</a>）。残りは、子ども時代の栄養、病気、医療などによるものです。Mayo Clinic ははっきりと、子どもの大人になったときの身長を確実に予測する方法はないと述べています（<a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/exercise/faq-20057990">Mayo Clinic</a>）。</p>
 <p>この式の弱点として知られているもの：</p>
@@ -249,7 +268,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <td>両親の平均身長（Tanner）による目標身長</td>
 <td>両親の身長、子どもの性別</td>
 <td>全年齢</td>
-<td>約 ±8.5 cm の家族の範囲が得られます。臨床で参考値として使われます。</td>
+<td>日本人では男の子 ±9 cm、女の子 ±8 cm の範囲が得られます。臨床で参考値として使われます。</td>
 </tr>
 <tr>
 <td>Khamis-Roche 法</td>
@@ -287,7 +306,9 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <p>Koza Lab の iPhone アプリ TallerBoost は、入力された両親の身長をもとに同じ両親の平均身長の式から身長予測を始め、申告された睡眠と運動の習慣に応じて少しだけ調整します。予測値を現在の身長と並べて表示し、測定値を記録できるので、実際の身長が予測とどう推移しているかを確認できます。アプリの数字も、このページの式と同じように扱ってください。範囲をもつ推定値であり、医学的な予測ではありません。</p>
 <h2>よくある質問</h2>
 <h3>両親の身長から自分の身長を計算するには？</h3>
-<p>父親と母親の身長を足します。男の子は 13 cm（5 in）を足し、女の子は 13 cm を引いて、2 で割ります。ほとんどの人はその結果から約 8.5 cm 以内に収まります。</p>
+<p>父親と母親の身長を足します。男の子は 13 cm を足し、女の子は 13 cm を引いて、2 で割ります。日本人の子どもでは、その結果から男の子は ±9 cm、女の子は ±8 cm が目安の範囲です。</p>
+<h3>日本人の子どもの身長予測の計算式は？</h3>
+<p>2007 年に見直された式は、男の子が（父の身長 + 母の身長 + 13 cm）÷ 2 で範囲は ±9 cm、女の子が（父の身長 + 母の身長 − 13 cm）÷ 2 で範囲は ±8 cm です。1990 年の古い式は、これに 2 cm を足していました。</p>
 <h3>両親の平均身長の式は正確ですか？</h3>
 <p>家族としての目安の範囲には役立ちますが、一人ひとりの予測は数センチずれることがあります。身長の差の大部分は遺伝で説明され、残りは栄養、健康状態、思春期のタイミングによるものです。</p>
 <h3>身長は何歳で止まりますか？</h3>
@@ -298,7 +319,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <p>身長のうち遺伝による部分を推定する式なので、生物学上の両親の身長が必要です。それがない場合は、医師が子ども自身の成長曲線の推移を代わりに使うことができます。</p>
 <hr />
 <p>測定値の記録と毎日の姿勢・ストレッチのルーティンを一か所で管理したいなら、<a href="https://apps.apple.com/app/id6762211945?pt=129081430&amp;ct=web-guide-how-tall-will-i-be-calculator-ja">App Store から TallerBoost をダウンロード</a>できます。ダウンロードは無料です。初期設定の後に使うにはサブスクリプションが必要で、年間プランには 7 日間の無料トライアルがあります。</p>
-<p><em>2026年12月更新。</em></p><div class="cta"><strong>TallerBoost</strong> は Koza Lab の iPhone アプリです。<br><a class="btn" href="https://apps.apple.com/app/id6762211945?pt=129081430&ct=web-guide-how-tall-will-i-be-calculator-ja">App Store で入手</a></div>
+<p><em>2026年12月22日更新。</em></p><div class="cta"><strong>TallerBoost</strong> は Koza Lab の iPhone アプリです。<br><a class="btn" href="https://apps.apple.com/app/id6762211945?pt=129081430&ct=web-guide-how-tall-will-i-be-calculator-ja">App Store で入手</a></div>
 <p class="langs">このページの他の言語版： <a href="/taller/guides/how-tall-will-i-be-calculator/" hreflang="en" lang="en">English</a> · <a href="/taller/de/guides/how-tall-will-i-be-calculator/" hreflang="de" lang="de">Deutsch</a> · <a href="/taller/id/guides/how-tall-will-i-be-calculator/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/taller/ko/guides/how-tall-will-i-be-calculator/" hreflang="ko" lang="ko">한국어</a> · <a href="/taller/es/guides/how-tall-will-i-be-calculator/" hreflang="es" lang="es">Español</a> · <a href="/taller/zh/guides/how-tall-will-i-be-calculator/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
 <footer>発行：<a href="https://koza-lab.co/">Koza Lab</a>（PT. Koza Lab Consulting、バリ島チャングー）。</footer>
 </main>
