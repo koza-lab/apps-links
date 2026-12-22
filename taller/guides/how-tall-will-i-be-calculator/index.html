@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>How Tall Will I Be? The Mid-Parental Height Formula</title>
-<meta name="description" content="Add your parents&#x27; heights, add 13 cm for a boy or subtract 13 cm for a girl, then halve it. Most adults end up within about 8.5 cm of that target height.">
+<title>How Tall Will I Be? Height Calculator From Parents' Heights</title>
+<meta name="description" content="Free height calculator: enter your parents' heights in feet or cm for your target height and likely range (about 3.3 in either way), and see the formula.">
 <link rel="canonical" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="en" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="de" href="https://get.koza-lab.co/taller/de/guides/how-tall-will-i-be-calculator/">
@@ -15,8 +15,8 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://get.koza-lab.co/taller/zh/guides/how-tall-will-i-be-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How Tall Will I Be? The Mid-Parental Height Formula">
-<meta property="og:description" content="Add your parents&#x27; heights, add 13 cm for a boy or subtract 13 cm for a girl, then halve it. Most adults end up within about 8.5 cm of that target height.">
+<meta property="og:title" content="How Tall Will I Be? Height Calculator From Parents' Heights">
+<meta property="og:description" content="Free height calculator: enter your parents' heights in feet or cm for your target height and likely range (about 3.3 in either way), and see the formula.">
 <meta property="og:url" content="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">
 <meta property="og:image" content="https://get.koza-lab.co/og/taller.png">
 <meta property="og:image:width" content="1200">
@@ -46,6 +46,15 @@ blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--accent);col
 .cta{margin:2.4em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
 .cta a.btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}
 footer{margin-top:48px;font-size:14px;color:var(--dim)}
+.calc{margin:1.6em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
+.calc h2{margin-top:0}
+.calc .row{display:flex;flex-wrap:wrap;gap:12px}
+.calc label{flex:1 1 150px;font-size:14px;color:var(--dim)}
+.calc input,.calc select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:17px}
+.calc .out{font-weight:600}
+.calc .note{margin-bottom:0;font-size:14px;color:var(--dim)}
+.calc .row+.row{margin-top:12px}
+.calc .row[hidden]{display:none}
 </style>
 <script type="application/ld+json">
 {
@@ -94,11 +103,11 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   },
   {
    "@type": "Article",
-   "headline": "How Tall Will I Be? The Mid-Parental Height Formula",
+   "headline": "How Tall Will I Be? Height Calculator From Parents' Heights",
    "description": "Add your parents' heights, add 13 cm for a boy or subtract 13 cm for a girl, then halve it. Most adults end up within about 8.5 cm of that target height.",
    "mainEntityOfPage": "https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/",
    "inLanguage": "en",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-22",
    "author": {
     "@id": "https://koza-lab.co/#organization"
    },
@@ -118,6 +127,14 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Add your father's and mother's heights. Add 13 cm (5 in) for a boy or subtract 13 cm for a girl, then divide by two. Most people land within about 8.5 cm of the result."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How tall will I be if my dad is 5 ft 10 in and my mom is 5 ft 5 in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By the mid-parental formula, a boy's target is about 5 ft 10 in (likely range 5 ft 6.5 in to 6 ft 1.5 in) and a girl's is about 5 ft 5 in (5 ft 1.5 in to 5 ft 8.5 in). It is a family estimate, not a promise."
      }
     },
     {
@@ -149,7 +166,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "Does the formula work for adopted children?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead. --- If you want to log your measurements and keep a daily posture and stretching routine in one place, you can download TallerBoost on the App Store. It is free to download; using it after setup needs a subscription, with a 7-day free trial on the yearly plan."
+      "text": "It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead."
      }
     }
    ]
@@ -162,9 +179,58 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <body>
 <main>
 <nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab apps</a> / <a href="https://get.koza-lab.co/taller/">TallerBoost</a> / <a href="https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/">Guides</a></nav>
-<h1>How tall will I be? The mid-parental height formula</h1>
-<p>The quickest answer uses your parents' heights: add them together, add 13 cm (5 in) if you are a boy or subtract 13 cm if you are a girl, and divide by two. Doctors call the result your mid-parental or "target" height, and most people end up within about 8.5 cm (roughly 3.3 in) above or below it (<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>). It is a range, not a promise, and it says nothing about centimetres you can "unlock" later.</p>
+<h1>How tall will I be? Height calculator from your parents' heights</h1>
+<p>To estimate how tall you will be, use your parents' heights: add them together, add 13 cm (5 in) if you are a boy or subtract 13 cm if you are a girl, and divide by two. Doctors call the result your mid-parental or "target" height, and most people end up within about 8.5 cm (roughly 3.3 in) above or below it (<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>). It is a range, not a promise, and it says nothing about centimetres you can "unlock" later.</p>
 <p><em>This page is general information, not medical advice. If you are worried about your own or your child's growth, talk to a doctor.</em></p>
+<div class="calc" id="calc" hidden>
+<h2>Calculate your target height</h2>
+<div class="row">
+<label>Units<select id="c-u"><option value="ft">Feet and inches</option><option value="cm">Centimetres</option></select></label>
+<label>I am / my child is<select id="c-s"><option value="b">A boy</option><option value="g">A girl</option></select></label>
+</div>
+<div class="row" id="c-ft">
+<label>Father, feet<input id="c-ff" type="number" inputmode="numeric" min="4" max="7" placeholder="5"></label>
+<label>Father, inches<input id="c-fi" type="number" inputmode="decimal" min="0" max="11.9" step="0.5" placeholder="10"></label>
+<label>Mother, feet<input id="c-mf" type="number" inputmode="numeric" min="4" max="7" placeholder="5"></label>
+<label>Mother, inches<input id="c-mi" type="number" inputmode="decimal" min="0" max="11.9" step="0.5" placeholder="5"></label>
+</div>
+<div class="row" id="c-cm" hidden>
+<label>Father, cm<input id="c-f" type="number" inputmode="decimal" min="120" max="230" step="0.1" placeholder="178"></label>
+<label>Mother, cm<input id="c-m" type="number" inputmode="decimal" min="120" max="230" step="0.1" placeholder="165"></label>
+</div>
+<p class="out" id="c-o" aria-live="polite">Enter both parents' heights to see the result.</p>
+<p class="note">The calculation runs on your device; the heights you enter are not sent anywhere.</p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var HINT = "Enter both parents' heights to see the result.";
+  var num = function (id) { return parseFloat($(id).value); };
+  function parent(feetId, inchId) { // cm, or NaN while the feet are missing
+    var inches = $(inchId).value === '' ? 0 : num(inchId);
+    return inches >= 0 && inches < 12 ? (num(feetId) * 12 + inches) * 2.54 : NaN;
+  }
+  function ftin(cm) {
+    var half = Math.round(cm / 2.54 * 2) / 2, ft = Math.floor(half / 12), left = half - ft * 12;
+    return ft + ' ft ' + left + ' in';
+  }
+  function run() {
+    var feet = $('c-u').value === 'ft';
+    $('c-ft').hidden = !feet;
+    $('c-cm').hidden = feet;
+    var f = feet ? parent('c-ff', 'c-fi') : num('c-f');
+    var m = feet ? parent('c-mf', 'c-mi') : num('c-m');
+    if (!(f >= 120 && f <= 230 && m >= 120 && m <= 230)) { $('c-o').textContent = HINT; return; }
+    var t = (f + m + ($('c-s').value === 'b' ? 13 : -13)) / 2, lo = t - 8.5, hi = t + 8.5;
+    var cm = function (v) { return v.toFixed(1) + ' cm'; };
+    $('c-o').textContent = feet
+      ? 'Target height: ' + ftin(t) + ' (' + cm(t) + '). Likely range: ' + ftin(lo) + ' to ' + ftin(hi) + '.'
+      : 'Target height: ' + cm(t) + ' (' + ftin(t) + '). Likely range: ' + cm(lo) + ' to ' + cm(hi) + '.';
+  }
+  ['c-u', 'c-s', 'c-ff', 'c-fi', 'c-mf', 'c-mi', 'c-f', 'c-m'].forEach(function (id) { $(id).addEventListener('input', run); });
+  $('calc').hidden = false;
+})();
+</script>
 <h2>What is the mid-parental height formula?</h2>
 <p>The formula comes from Tanner and Goldstein's work in 1970 and is still used routinely in clinics to judge whether a child's growth fits their family (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12797921/">BMC Pediatrics, 2025</a>). The 13 cm shift reflects the average height difference between adult men and women (<a href="https://www.msdmanuals.com/medical-calculators/HeightPotential.htm">MSD Manual</a>).</p>
 <p><strong>For a boy:</strong> (father's height + mother's height + 13 cm) ÷ 2</p>
@@ -221,6 +287,17 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <td>184.0 cm (175.5–192.5)</td>
 <td>171.0 cm (162.5–179.5)</td>
 </tr>
+</tbody>
+</table>
+<p>The same formula in feet and inches, rounded to the nearest half inch:</p>
+<table>
+<thead><tr><th>Father</th><th>Mother</th><th>Boy: target (range)</th><th>Girl: target (range)</th></tr></thead>
+<tbody>
+<tr><td>5 ft 6 in</td><td>5 ft 2 in</td><td>5 ft 6.5 in (5 ft 3 in to 5 ft 10 in)</td><td>5 ft 1.5 in (4 ft 10 in to 5 ft 5 in)</td></tr>
+<tr><td>5 ft 8 in</td><td>5 ft 3 in</td><td>5 ft 8 in (5 ft 4.5 in to 5 ft 11.5 in)</td><td>5 ft 3 in (4 ft 11.5 in to 5 ft 6.5 in)</td></tr>
+<tr><td>5 ft 10 in</td><td>5 ft 5 in</td><td>5 ft 10 in (5 ft 6.5 in to 6 ft 1.5 in)</td><td>5 ft 5 in (5 ft 1.5 in to 5 ft 8.5 in)</td></tr>
+<tr><td>6 ft 0 in</td><td>5 ft 6 in</td><td>5 ft 11.5 in (5 ft 8 in to 6 ft 3 in)</td><td>5 ft 6.5 in (5 ft 3 in to 5 ft 10 in)</td></tr>
+<tr><td>6 ft 2 in</td><td>5 ft 8 in</td><td>6 ft 1.5 in (5 ft 10 in to 6 ft 5 in)</td><td>5 ft 8.5 in (5 ft 5 in to 6 ft 0 in)</td></tr>
 </tbody>
 </table>
 <p>For reference, the median (50th percentile) height at age 20 on the CDC's stature-for-age growth charts is about 176.8 cm for men and 163.3 cm for women (<a href="https://www.cdc.gov/growthcharts/data/zscore/statage.csv">CDC growth chart data</a>; <a href="https://www.cdc.gov/growthcharts/">CDC growth charts</a>).</p>
@@ -287,6 +364,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h2>FAQ</h2>
 <h3>How do I calculate my height from my parents' heights?</h3>
 <p>Add your father's and mother's heights. Add 13 cm (5 in) for a boy or subtract 13 cm for a girl, then divide by two. Most people land within about 8.5 cm of the result.</p>
+<h3>How tall will I be if my dad is 5 ft 10 in and my mom is 5 ft 5 in?</h3>
+<p>By the mid-parental formula, a boy's target is about 5 ft 10 in (likely range 5 ft 6.5 in to 6 ft 1.5 in) and a girl's is about 5 ft 5 in (5 ft 1.5 in to 5 ft 8.5 in). It is a family estimate, not a promise.</p>
 <h3>Is the mid-parental height formula accurate?</h3>
 <p>It gives a useful family range, but single predictions can be off by several centimetres. Genetics explains most of the variation in height, and nutrition, health and puberty timing account for the rest.</p>
 <h3>At what age do you stop growing?</h3>
@@ -297,7 +376,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <p>It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead.</p>
 <hr />
 <p>If you want to log your measurements and keep a daily posture and stretching routine in one place, you can <a href="https://apps.apple.com/app/id6762211945?pt=129081430&amp;ct=web-guide-how-tall-will-i-be-calculator">download TallerBoost on the App Store</a>. It is free to download; using it after setup needs a subscription, with a 7-day free trial on the yearly plan.</p>
-<p><em>Updated December 2026.</em></p><div class="cta"><strong>TallerBoost</strong> is an iPhone app by Koza Lab.<br><a class="btn" href="https://apps.apple.com/app/id6762211945?pt=129081430&ct=web-guide-how-tall-will-i-be-calculator">Get it on the App Store</a></div>
+<p><em>Updated 22 December 2026.</em></p><div class="cta"><strong>TallerBoost</strong> is an iPhone app by Koza Lab.<br><a class="btn" href="https://apps.apple.com/app/id6762211945?pt=129081430&ct=web-guide-how-tall-will-i-be-calculator">Get it on the App Store</a></div>
 <p class="langs">This page in other languages: <a href="/taller/de/guides/how-tall-will-i-be-calculator/" hreflang="de" lang="de">Deutsch</a> · <a href="/taller/id/guides/how-tall-will-i-be-calculator/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/taller/ja/guides/how-tall-will-i-be-calculator/" hreflang="ja" lang="ja">日本語</a> · <a href="/taller/ko/guides/how-tall-will-i-be-calculator/" hreflang="ko" lang="ko">한국어</a> · <a href="/taller/es/guides/how-tall-will-i-be-calculator/" hreflang="es" lang="es">Español</a> · <a href="/taller/zh/guides/how-tall-will-i-be-calculator/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
 <footer>Published by <a href="https://koza-lab.co/">Koza Lab</a> (PT. Koza Lab Consulting), Canggu, Bali.</footer>
 </main>
