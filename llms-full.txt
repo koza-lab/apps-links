@@ -486,12 +486,15 @@ They do not add bone length. They can improve posture and mobility, which helps 
 **Is limb lengthening surgery worth it?**
 It is major surgery with a long recovery and real risks, done by specialist surgeons, mostly for medical reasons. It is a decision for a specialist consultation, not something to choose from social media.
 
-### How Tall Will I Be? The Mid-Parental Height Formula
+### How Tall Will I Be? Height Calculator From Parents' Heights
 
 https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/
 
 **How do I calculate my height from my parents' heights?**
 Add your father's and mother's heights. Add 13 cm (5 in) for a boy or subtract 13 cm for a girl, then divide by two. Most people land within about 8.5 cm of the result.
+
+**How tall will I be if my dad is 5 ft 10 in and my mom is 5 ft 5 in?**
+By the mid-parental formula, a boy's target is about 5 ft 10 in (likely range 5 ft 6.5 in to 6 ft 1.5 in) and a girl's is about 5 ft 5 in (5 ft 1.5 in to 5 ft 8.5 in). It is a family estimate, not a promise.
 
 **Is the mid-parental height formula accurate?**
 It gives a useful family range, but single predictions can be off by several centimetres. Genetics explains most of the variation in height, and nutrition, health and puberty timing account for the rest.
@@ -503,7 +506,7 @@ Most girls finish growing around 13 to 15 and most boys around 15 to 17, when th
 No. Regular activity, food and sleep help a growing child reach their genetic range, but they do not push height beyond it. After the growth plates close, stretching and posture work can only help you stand at your full height.
 
 **Does the formula work for adopted children?**
-It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead. --- If you want to log your measurements and keep a daily posture and stretching routine in one place, you can download TallerBoost on the App Store. It is free to download; using it after setup needs a subscription, with a 7-day free trial on the yearly plan.
+It needs the biological parents' heights, because it estimates the inherited part of height. Without them, a doctor can use the child's own growth chart over time instead.
 
 ### Is TallerBoost Legit? An Honest Review (2026)
 
