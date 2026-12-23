@@ -141,7 +141,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "Is there a quick skin type quiz?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination or normal, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions."
+      "text": "Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination, normal or between normal and dry, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions."
      }
     },
     {
@@ -179,7 +179,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <main>
 <nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab apps</a> / <a href="https://get.koza-lab.co/gloura/">Gloura</a> / <a href="https://get.koza-lab.co/gloura/guides/skin-type-test/">Guides</a></nav>
 <h1>Skin type test: what is my skin type?</h1>
-<p>To find your skin type, wash your face with a gentle cleanser, pat it dry, put nothing on it, and check it after 30 minutes: shiny or greasy all over means oily skin, tight or flaky means dry, an oily forehead, nose and chin with normal or dry cheeks means combination, and comfortable everywhere means normal. Sensitive skin is a separate trait: it is about reacting (redness, stinging, burning or itching), and it can come with any of the other four (<a href="https://health.clevelandclinic.org/understanding-skin-types">Cleveland Clinic</a>).</p>
+<p>To find your skin type, wash your face with a gentle cleanser, pat it dry, put nothing on it, and check it after 30 minutes: shiny or greasy all over means oily skin, tight or flaky means dry, an oily forehead, nose and chin with normal or dry cheeks means combination, and comfortable everywhere means normal. Sensitive skin is a separate trait: it is about reacting (redness, stinging, burning or itching), and sensitive skin can also be oily, dry or combination (<a href="https://health.clevelandclinic.org/understanding-skin-types">Cleveland Clinic</a>).</p>
 <p><em>General information, not medical advice. For a rash, acne that hurts or scars, or a changing mole, see a dermatologist.</em></p>
 <h2>The test, step by step</h2>
 <ol>
@@ -207,7 +207,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
     if (t === c) r = { o: 'Oily skin: shiny across most of the face.', d: 'Dry skin: tight, rough or flaky across the face.', n: 'Normal skin: neither tight nor oily.' }[t];
     else if (t === 'o' || c === 'o') r = 'Combination skin: oily in one area, ' + (t === 'd' || c === 'd' ? 'dry' : 'comfortable') + ' in another.';
     else r = 'Between normal and dry: comfortable in one area, dry in another. Use a richer cream only where it feels tight.';
-    if (s === 'y') r += ' It also reacts easily, which points to sensitive skin; that can come with any type.';
+    if (s === 'y') r = (t === 'n' && c === 'n') ? 'Sensitive skin: neither tight nor oily, but it reacts easily.' : r + ' It also reacts easily, which points to sensitive skin.';
     $('q-o').textContent = r;
   }
   ['q-t', 'q-c', 'q-s'].forEach(function (id) { $(id).addEventListener('input', run); });
@@ -222,7 +222,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <tr><td>Dry</td><td>Still tight, rough or flaky</td><td>Dull look, fine flakes, stinging after harsh cleansers</td></tr>
 <tr><td>Combination</td><td>Oily forehead, nose and chin (the T-zone), normal or dry cheeks; sometimes the reverse</td><td>Different areas need different products</td></tr>
 <tr><td>Normal</td><td>Comfortable, neither tight nor oily</td><td>Few breakouts and few reactions</td></tr>
-<tr><td>Sensitive (any of the above)</td><td>Redness, stinging, burning or itching, especially after new products</td><td>Reactions to fragrance, dyes or harsh ingredients; can be linked with eczema, rosacea or contact dermatitis</td></tr>
+<tr><td>Sensitive (can overlap with oily, dry or combination)</td><td>Redness, stinging, burning or itching, especially after new products</td><td>Reactions to fragrance, dyes or harsh ingredients; can be linked with eczema, rosacea or contact dermatitis</td></tr>
 </tbody>
 </table>
 <p>Your result can change with the seasons, climate, hormones, age and the products or medicines you use. Repeat the test if your skin starts to feel different, and test new products on a small patch first (<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products">American Academy of Dermatology</a>).</p>
@@ -245,7 +245,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h3>How do I know my skin type?</h3>
 <p>Wash with a gentle cleanser, pat dry, apply nothing and wait 30 minutes. Shiny all over is oily, tight or flaky is dry, an oily T-zone with normal or dry cheeks is combination, and comfortable everywhere is normal.</p>
 <h3>Is there a quick skin type quiz?</h3>
-<p>Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination or normal, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions.</p>
+<p>Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination, normal or between normal and dry, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions.</p>
 <h3>How do I know if I have combination skin?</h3>
 <p>Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks.</p>
 <h3>Can your skin type change?</h3>
