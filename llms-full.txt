@@ -815,7 +815,7 @@ A typical idea is about 200 words, so a minute or two. A whole book has 12 to 16
 No. Ideas are read on screen, with an illustration on each. There is no narration.
 
 **What are the quizzes?**
-At the end of each section of a book, Daily Bites asks short scenario questions that check whether you can apply the idea, with an explanation after you answer. Recalling and applying an idea is one of the better-supported ways to remember it.
+Right after some of the ideas in a book, Daily Bites asks short scenario questions that check whether you can apply the idea, with an explanation after you answer. Recalling and applying an idea is one of the better-supported ways to remember it.
 
 **Is Daily Bites free?**
 The app is free to download. Ten complete books, one per topic, are free, and the Today feed includes a daily reading allowance without a subscription. The rest of the library needs Premium.
