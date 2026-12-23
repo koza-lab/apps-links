@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Skin Type Test: What Is My Skin Type? 3 Questions at Home</title>
-<meta name="description" content="Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to see if your skin is oily, dry, combination or normal, and if it is sensitive.">
+<meta name="description" content="Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to find your likely skin type (oily, dry, combination or normal) and signs of sensitivity.">
 <link rel="canonical" href="https://get.koza-lab.co/gloura/guides/skin-type-test/">
 <link rel="alternate" hreflang="en" href="https://get.koza-lab.co/gloura/guides/skin-type-test/">
 <link rel="alternate" hreflang="fr" href="https://get.koza-lab.co/gloura/fr/guides/skin-type-test/">
@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="x-default" href="https://get.koza-lab.co/gloura/guides/skin-type-test/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Skin Type Test: What Is My Skin Type? 3 Questions at Home">
-<meta property="og:description" content="Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to see if your skin is oily, dry, combination or normal, and if it is sensitive.">
+<meta property="og:description" content="Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to find your likely skin type (oily, dry, combination or normal) and signs of sensitivity.">
 <meta property="og:url" content="https://get.koza-lab.co/gloura/guides/skin-type-test/">
 <meta property="og:image" content="https://get.koza-lab.co/og/gloura.png">
 <meta property="og:image:width" content="1200">
@@ -102,7 +102,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   {
    "@type": "Article",
    "headline": "Skin Type Test: What Is My Skin Type? 3 Questions at Home",
-   "description": "Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to see if your skin is oily, dry, combination or normal, and if it is sensitive.",
+   "description": "Free skin type test: wash your face, wait 30 minutes, then answer 3 questions to find your likely skin type (oily, dry, combination or normal) and signs of sensitivity.",
    "mainEntityOfPage": "https://get.koza-lab.co/gloura/guides/skin-type-test/",
    "inLanguage": "en",
    "dateModified": "2026-12-23",
@@ -149,7 +149,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "How do I know if I have combination skin?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks."
+      "text": "Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks. The reverse, a dry T-zone with oilier cheeks, is combination skin too."
      }
     },
     {
@@ -195,6 +195,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <label>Cheeks<select id="q-c"><option value="">Choose</option><option value="o">Shiny or greasy</option><option value="n">Comfortable</option><option value="d">Tight, rough or flaky</option></select></label>
 <label>Does your skin often turn red, sting, burn or itch, for example after a new product?<select id="q-s"><option value="">Choose</option><option value="y">Yes</option><option value="n">No</option></select></label>
 <p class="out" id="q-o" aria-live="polite">Answer all three to see your skin type.</p>
+<p id="q-g" hidden>Next step: <a href="https://apps.apple.com/app/id6760882839?pt=129081430&amp;ct=web-guide-skin-type-test">Gloura for iPhone</a> gives you a Glow Score from a selfie and builds a morning and evening routine for this skin type. Free to download; the routine needs Gloura Premium.</p>
 <p class="note">The quiz sorts what you noticed; it does not analyse or diagnose your skin. It runs on your device and your answers are not sent anywhere.</p>
 </div>
 <script>
@@ -202,12 +203,13 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   var $ = function (id) { return document.getElementById(id); };
   function run() {
     var t = $('q-t').value, c = $('q-c').value, s = $('q-s').value;
+    $('q-g').hidden = !(t && c && s);
     if (!t || !c || !s) { $('q-o').textContent = 'Answer all three to see your skin type.'; return; }
     var r;
     if (t === c) r = { o: 'Oily skin: shiny across most of the face.', d: 'Dry skin: tight, rough or flaky across the face.', n: 'Normal skin: neither tight nor oily.' }[t];
     else if (t === 'o' || c === 'o') r = 'Combination skin: oily in one area, ' + (t === 'd' || c === 'd' ? 'dry' : 'comfortable') + ' in another.';
     else r = 'Between normal and dry: comfortable in one area, dry in another. Use a richer cream only where it feels tight.';
-    if (s === 'y') r = (t === 'n' && c === 'n') ? 'Sensitive skin: neither tight nor oily, but it reacts easily.' : r + ' It also reacts easily, which points to sensitive skin.';
+    if (s === 'y') r = (t === 'n' && c === 'n') ? 'Likely sensitive skin: neither tight nor oily, but it reacts easily.' : r + ' It also reacts easily, so it may be sensitive too.';
     $('q-o').textContent = r;
   }
   ['q-t', 'q-c', 'q-s'].forEach(function (id) { $(id).addEventListener('input', run); });
@@ -227,13 +229,13 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 </table>
 <p>Your result can change with the seasons, climate, hormones, age and the products or medicines you use. Repeat the test if your skin starts to feel different, and test new products on a small patch first (<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products">American Academy of Dermatology</a>).</p>
 <h2>What to do with your skin type</h2>
-<p>Every skin type needs the same three basics: a gentle cleanser, a moisturiser and daily sunscreen of SPF 30 or higher (<a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-tips-dermatologists-use">AAD</a>). The type changes the texture and extras:</p>
+<p>Every skin type needs the same three basics: a gentle cleanser, a moisturiser and daily sunscreen (<a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-tips-dermatologists-use">AAD</a>). Choose a broad-spectrum, water-resistant sunscreen of SPF 30 or higher (<a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/healthier-looking-skin">AAD</a>). The type changes the texture and extras:</p>
 <ul>
 <li><strong>Oily:</strong> lighter, oil-free moisturiser and sunscreen; wash after sweating; do not scrub harder to remove oil (<a href="https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101">AAD face washing</a>). If you break out, check your products against our <a href="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">list of pore-clogging ingredients</a>.</li>
 <li><strong>Dry:</strong> short lukewarm washes, a richer cream applied right after, and fragrance-free products (<a href="https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin">AAD dry-skin tips</a>).</li>
 <li><strong>Combination:</strong> a light moisturiser everywhere, and extra cream only where you are dry.</li>
 <li><strong>Normal:</strong> keep it simple; you do not need many steps.</li>
-<li><strong>Sensitive:</strong> fewer products, fragrance-free, and one new product at a time with a patch test. Introduce actives such as retinol slowly; see <a href="https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/">retinol and vitamin C together</a>.</li>
+<li><strong>Sensitive:</strong> fewer products, fragrance-free, and one new product at a time with a patch test. With eczema, lasting redness or very dry skin, ask a dermatologist before you try retinol; see <a href="https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/">retinol and vitamin C together</a>.</li>
 </ul>
 <h2>When is it not about skin type?</h2>
 <p>Persistent redness, acne that leaves marks, patches that itch or scale, or skin that suddenly changes are reasons to see a dermatologist. A home test describes how your skin behaves; it does not diagnose rosacea, eczema or acne.</p>
@@ -247,7 +249,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h3>Is there a quick skin type quiz?</h3>
 <p>Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination, normal or between normal and dry, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions.</p>
 <h3>How do I know if I have combination skin?</h3>
-<p>Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks.</p>
+<p>Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks. The reverse, a dry T-zone with oilier cheeks, is combination skin too.</p>
 <h3>Can your skin type change?</h3>
 <p>Yes. Climate, seasons, hormones, age, medicines and products can all change how oily or dry your skin is. Repeat the test when your skin starts to feel different.</p>
 <h3>Does Gloura tell me my skin type?</h3>

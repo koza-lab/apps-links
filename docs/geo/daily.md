@@ -39,6 +39,10 @@ look-alike page hurts.
 3. **Language slot:** the next item of the queue below; when it is empty, carry a
    page with impressions into another of its app's languages.
 
+Three is a ceiling, not a target: one page people act on beats three that only
+add text. On skin, height or body pages, say what the sources say and link them,
+call our own plan our own, and never describe the app beyond what its code does.
+
 Skip a page changed in the last 14 days (`learnings.md`): it has not had time.
 Log every change in `learnings.md`.
 
@@ -57,6 +61,9 @@ Log every change in `learnings.md`.
 | 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | fix in the next TallerBoost slot |
 | 10 | /gloura/ skin type guide in fr, de, ja, ko, ru, tr, uk | The English one has a quiz since 23 Dec; carry it over only if it moves | wait for the 6 Jan reading |
 | 11 | /maxme/guides/sharper-jawline/ | 28 impressions for "sharp jawline", "sharper jawline", position 51 | candidate for the next query slot |
+| 12 | New MaxMe guide: how to glow up as a guy, a 30-day plan | A question no page answers (outside review, 23 Dec) | candidate for a Monday app slot; check Search Console first |
+| 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | candidate for a Tuesday app slot; check Search Console first |
+| 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
 
 ## Daily report (in Turkish, at most 15 lines)
 
