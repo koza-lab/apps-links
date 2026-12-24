@@ -131,26 +131,29 @@ Dimethicone is not on the flagged list, and Gloura's database rates it as no con
 **How long does it take for a product to cause breakouts?**
 Clogged pores take time to form, so a pore-clogging product often shows up as more blackheads or small bumps after a few weeks, not overnight. A reaction within a day or two is more likely irritation or allergy.
 
-### Can you use retinol and vitamin C together?
+### Can You Use Retinol and Vitamin C Together? Order and Schedule
 
 https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/
 
 **Can I use vitamin C and retinol on the same night?**
-You can, but it is more likely to irritate. If you want both at night, wait until your skin tolerates retinol well, apply vitamin C first, let it dry for several minutes, then apply retinol. Most people do fine with vitamin C in the morning instead.
+You can, but it is more likely to irritate. Alternate nights are gentler. If you still want both in one evening, wait until your skin tolerates retinol well and layer from thinnest to thickest. Most people do fine with vitamin C in the morning instead.
 
-**Which goes first, vitamin C or retinol?**
-In a split routine there is no order to choose: vitamin C goes on in the morning after cleansing, retinol at night after cleansing. In a single routine, thinner and lower-pH products usually go first.
+**Do you put vitamin C on before or after retinol?**
+In a morning and night split there is no order to choose: vitamin C goes on in the morning after cleansing, retinol at night after cleansing. If you use both in one evening, the general rule is thinnest to thickest, which usually means the vitamin C serum first. Expect more irritation.
+
+**Can you mix vitamin C and retinol?**
+You can use both, but keep them as separate steps instead of stirring two products together. The exception is a product made with both ingredients: use it as its label says.
 
 **Can I use niacinamide with retinol and vitamin C?**
 Niacinamide is generally well tolerated and is often used alongside both. Add one new product at a time and patch test.
 
 **How long before retinol shows results?**
-Expect several weeks of consistent use before you see changes in texture, and longer for fine lines. Stopping and starting resets the adjustment period.
+Expect several weeks of consistent use before you see changes in texture, and longer for fine lines. After a long break, start again slowly.
 
 **Do I need sunscreen if I use vitamin C?**
 Yes. Vitamin C supports sun protection but does not replace sunscreen. With retinol in your routine, daily SPF 30 or higher is important.
 
-### What Is My Skin Type? A 30-Minute Test You Can Do at Home
+### Skin Type Test: What Is My Skin Type? 3 Questions at Home
 
 https://get.koza-lab.co/gloura/guides/skin-type-test/
 
@@ -160,8 +163,11 @@ Oily, dry, combination, normal and sensitive. Sensitive is about how skin reacts
 **How do I know my skin type?**
 Wash with a gentle cleanser, pat dry, apply nothing and wait 30 minutes. Shiny all over is oily, tight or flaky is dry, an oily T-zone with normal or dry cheeks is combination, and comfortable everywhere is normal.
 
+**Is there a quick skin type quiz?**
+Yes. The quiz on this page asks three questions about what you see 30 minutes after washing and sorts the answers into oily, dry, combination, normal or between normal and dry, with sensitivity noted separately. It relies on what you notice and does not diagnose skin conditions.
+
 **How do I know if I have combination skin?**
-Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks.
+Thirty minutes after washing, your forehead, nose and chin look shiny while your cheeks feel normal or dry. A blotting paper picks up oil from the T-zone but little from the cheeks. The reverse, a dry T-zone with oilier cheeks, is combination skin too.
 
 **Can your skin type change?**
 Yes. Climate, seasons, hormones, age, medicines and products can all change how oily or dry your skin is. Repeat the test when your skin starts to feel different.
@@ -318,7 +324,7 @@ Yes. MaxMe is published on the App Store by PT. Koza Lab Consulting (Koza Lab), 
 **Does MaxMe upload my face?**
 No. The face scan runs on your iPhone with Apple's Vision framework, and the scan photo stays on the device. Nothing from the scan leaves the phone except your scores, as numbers, when you use the AI Coach.
 
-### How to Get a Sharper Jawline: What Works and What Doesn't
+### How to Get a Sharp Jawline: What Works and What Doesn't
 
 https://get.koza-lab.co/maxme/guides/sharper-jawline/
 
@@ -330,6 +336,9 @@ There is no research showing it does. The American Association of Orthodontists 
 
 **Do jawline exercisers work?**
 Claims that exercises reshape the jaw are not supported by evidence. If a chewing device gives you jaw pain or clicking, stop using it and see a dentist.
+
+**Does chewing gum sharpen your jawline?**
+A 2024 randomised trial says no: 58 adults took part, and six months of chewing gum three times a day raised bite force but did not change masseter thickness or jaw shape.
 
 **Can losing weight change your jawline?**
 If you carry extra body fat, losing some usually makes the jawline more visible, because the face carries fat too. You cannot target fat loss to the face alone.
@@ -753,16 +762,16 @@ No. Focus Buddy is a self-help tool for routines and focus. It does not diagnose
 https://get.koza-lab.co/dailybites/books/best-books-on-habits/
 
 **What is the number one book on habits?**
-*Atomic Habits* by James Clear is the most widely read and the most practical. For the research behind it, *Good Habits, Bad Habits* by Wendy Wood is the stronger book.
+Atomic Habits by James Clear is the most widely read and the most practical. For the research behind it, Good Habits, Bad Habits by Wendy Wood is the stronger book.
 
 **What should I read after Atomic Habits?**
-*Tiny Habits* if you want an even smaller starting point, *Good Habits, Bad Habits* for the science, or *How to Change* if a specific obstacle keeps stopping you.
+Tiny Habits if you want an even smaller starting point, Good Habits, Bad Habits for the science, or How to Change if a specific obstacle keeps stopping you.
 
 **How long does it take to form a habit?**
 In the best-known real-world study, about 66 days on average, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
 
 **Is The Power of Habit still worth reading?**
-Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like *Atomic Habits* or *Tiny Habits*.
+Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like Atomic Habits or Tiny Habits.
 
 ### Deep Work Summary: 5 Key Ideas From Cal Newport
 
@@ -789,6 +798,28 @@ Writing a draft, designing a system, solving a hard problem, planning a strategy
 **Is Deep Work worth reading in 2026?**
 Yes, if your work depends on thinking and your day is full of interruptions. The core ideas have held up; the specific rules work best adapted to your job rather than copied whole.
 
+### The Power of Habit Summary: The Habit Loop and 5 Key Ideas
+
+https://get.koza-lab.co/dailybites/books/the-power-of-habit/
+
+**What is the main idea of The Power of Habit?**
+That habits run on a loop of cue, routine and reward, driven by craving. Once you can name the three parts of a habit, you can keep the cue and the reward and put a better routine between them.
+
+**What are the three parts of the habit loop?**
+The cue, which triggers the behavior; the routine, which is the behavior itself; and the reward, which is what your brain gets out of it and the reason it repeats.
+
+**What is a keystone habit?**
+A habit that sets off changes in other areas without your planning them. Duhigg's best-known example is Alcoa, where a new chief executive began with one thing, worker safety.
+
+**How do you change a habit according to Charles Duhigg?**
+In four steps: identify the routine, experiment with rewards to find out what you really crave, isolate the cue, and write a plan that gives you the same reward through a different routine.
+
+**The Power of Habit or Atomic Habits: which should you read first?**
+Read Atomic Habits first if you want a system to apply today. Read The Power of Habit first if you want to understand why habits work, and to see them in companies and movements as well as in people.
+
+**Can I read The Power of Habit summary free?**
+Yes. The Power of Habit is one of the 10 free books in Daily Bites for iPhone: 15 short ideas in English, with no subscription and no account.
+
 ### Daily Bites FAQ: Books, Price, Trial and Privacy
 
 https://get.koza-lab.co/dailybites/faq/
@@ -809,7 +840,7 @@ A typical idea is about 200 words, so a minute or two. A whole book has 12 to 16
 No. Ideas are read on screen, with an illustration on each. There is no narration.
 
 **What are the quizzes?**
-At the end of each section of a book, Daily Bites asks short scenario questions that check whether you can apply the idea, with an explanation after you answer. Recalling and applying an idea is one of the better-supported ways to remember it.
+Right after some of the ideas in a book, Daily Bites asks short scenario questions that check whether you can apply the idea, with an explanation after you answer. Recalling and applying an idea is one of the better-supported ways to remember it.
 
 **Is Daily Bites free?**
 The app is free to download. Ten complete books, one per topic, are free, and the Today feed includes a daily reading allowance without a subscription. The rest of the library needs Premium.

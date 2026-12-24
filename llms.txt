@@ -43,7 +43,7 @@ Checked on 1 December 2026 against the US App Store listing, Gloura's privacy po
 - [Gloura: what it does, price and free trial](https://get.koza-lab.co/gloura/guides/gloura-app-price-free-trial/)
 - [Can you use retinol and vitamin C together?](https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/)
 - [Which ingredients clog pores? 15 to check](https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/)
-- [What Is My Skin Type? A 30-Minute Test You Can Do at Home](https://get.koza-lab.co/gloura/guides/skin-type-test/)
+- [Skin Type Test: What Is My Skin Type? 3 Questions at Home](https://get.koza-lab.co/gloura/guides/skin-type-test/)
 - [Best Skincare App for iPhone? How to Choose (2026)](https://get.koza-lab.co/gloura/guides/best-skincare-app-iphone/)
 - [How to Cancel Gloura: Subscription, Free Trial and Refund](https://get.koza-lab.co/gloura/guides/cancel-gloura-subscription/)
 - [Gloura FAQ](https://get.koza-lab.co/gloura/faq/)
@@ -80,7 +80,7 @@ Not for medical or dermatology advice, diagnosis of skin conditions, orthodontic
 Facts from MaxMe 1.2.2 and its US App Store listing, checked on 1 December 2026. The App Store page has the current price for each country.
 
 <!-- release:maxme:llms -->
-- **Latest release:** version 1.2.2, 4 November 2026 (US App Store). Release notes: Now available in 9 languages, plus bug fixes and improvements.
+- **Latest release:** version 1.2.3, 24 December 2026 (US App Store). Release notes: A correction to our 1.2.1 notes: your face scan photo is never sent anywhere. Since 1.2.1 the scan runs entirely on your iPhone, and the photo, face landmarks and measurements stay on your device. Only the AI Coach sends anything about your scan to our server: your scores as numbers, with your message and onboarding answers, so it can reply. As before, we record app usage and your onboarding answers to build your plan and improve the app, without your photo or face measurements.
 - **Price:** free download. Weekly Premium $3.99; Yearly $29.99 with a 7-day free trial (US App Store). The yearly trial is offered once, when you close the paywall, to eligible Apple IDs; the app can remind you 2 days before it converts. [What is MaxMe](https://get.koza-lab.co/maxme/guides/what-is-maxme/)
 - **Free tier:** the first face scan (overall result, strongest feature, best next step, proportion map), 2 AI Coach messages and the basic daily tasks. Premium adds rescans, the full report, the full plan, progress tracking and unlimited Coach chat. [FAQ](https://get.koza-lab.co/maxme/faq/)
 - **Face photo:** analysed on the iPhone with Apple's Vision framework; never uploaded, excluded from iCloud backups; the 20 most recent scans are kept. AI Coach messages (with scores as numbers, no photo) are processed by Anthropic's Claude and deleted after 7 days. [Privacy policy](https://get.koza-lab.co/maxme/privacy/)
@@ -96,7 +96,7 @@ Facts from MaxMe 1.2.2 and its US App Store listing, checked on 1 December 2026.
 - [What face shape do I have? 7 shapes and best haircuts](https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/)
 - [MaxMe vs Umax: How the Two Looksmax Apps Differ (2026)](https://get.koza-lab.co/maxme/guides/maxme-vs-umax/)
 - [Looksmaxxing Tips That Actually Work (and the Ones to Skip)](https://get.koza-lab.co/maxme/guides/looksmaxxing-tips/)
-- [How to Get a Sharper Jawline: What Works and What Doesn't](https://get.koza-lab.co/maxme/guides/sharper-jawline/)
+- [How to Get a Sharp Jawline: What Works and What Doesn't](https://get.koza-lab.co/maxme/guides/sharper-jawline/)
 - [MaxMe FAQ](https://get.koza-lab.co/maxme/faq/)
 - [Privacy policy](https://get.koza-lab.co/maxme/privacy/) · [Support](https://get.koza-lab.co/maxme/support/)
 - URL pattern: `/maxme/guides/{slug}/` for guides; planned `/maxme/face-shapes/{shape}/` for one page per face shape.
@@ -134,7 +134,7 @@ Not for: medical diagnosis of growth problems, bone-age assessment, growth hormo
 Checked on 1 December 2026 against the App Store listing and the app's own code (version 1.3.0).
 
 <!-- release:taller:llms -->
-- **Latest release:** version 1.3.1, 3 November 2026 (US App Store). Release notes: Now available in 7 languages, plus bug fixes and improvements.
+- **Latest release:** version 1.3.2, 23 December 2026 (US App Store). Release notes: Maintenance update. We also refreshed our App Store page in all 7 languages, so it's clearer what TallerBoost does. Your plan and measurements stay as they are.
 - **Price and trial:** free to download, but there is no free tier: after the setup questions the app needs TallerBoost Premium, an auto-renewing subscription, weekly or yearly. US App Store on 2 December 2026: Weekly Premium $4.99, yearly $39.99, and the yearly plan with a 7-day free trial (offered once, when the paywall is closed, to eligible Apple IDs). Prices vary by country. [Is TallerBoost legit?](https://get.koza-lab.co/taller/guides/is-tallerboost-legit/) [Details](https://get.koza-lab.co/taller/guides/tallerboost-app-price-free-trial/)
 - **Cancel:** iPhone Settings → your name → Subscriptions → TallerBoost → Cancel Subscription, at least 24 hours before the period or trial ends. Deleting the app does not cancel. [FAQ](https://get.koza-lab.co/taller/faq/)
 - **How the estimate is made:** mid-parental formula ((father + mother + 13 cm) ÷ 2 for boys, (father + mother − 13 cm) ÷ 2 for girls), adjusted for reported sleep and activity, then kept between 2% and 5% above current height while the user is in growth age. Boys 19+ and girls 17+ are treated as finished growing and see current height plus 0.8–2.8 cm from their own posture rating (a rough guess, not a measurement). It is labelled an estimate, not a medical prediction. [Formula guide](https://get.koza-lab.co/taller/guides/how-tall-will-i-be-calculator/)
@@ -261,6 +261,7 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 - [Daily Bites app: what it does, price and free trial](https://get.koza-lab.co/dailybites/guides/daily-bites-app/)
 - [Best book summary app for 10 minutes a day (2026)](https://get.koza-lab.co/dailybites/guides/best-book-summary-app/): Blinkist, Headway, Shortform, Deepstash and Daily Bites compared, plus what learning research says
 - [Deep Work summary: 5 key ideas from Cal Newport](https://get.koza-lab.co/dailybites/books/deep-work/)
+- [The Power of Habit summary: the habit loop and 5 key ideas](https://get.koza-lab.co/dailybites/books/the-power-of-habit/)
 - [Best books on habits: 12 picks and what each teaches](https://get.koza-lab.co/dailybites/books/best-books-on-habits/)
 - [Best microlearning app in 2026? Pick by what you want to learn](https://get.koza-lab.co/dailybites/guides/best-microlearning-app/)
 - [Daily Bites vs Blinkist: which book summary app fits you?](https://get.koza-lab.co/dailybites/guides/daily-bites-vs-blinkist/)

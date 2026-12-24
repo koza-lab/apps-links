@@ -39,22 +39,31 @@ look-alike page hurts.
 3. **Language slot:** the next item of the queue below; when it is empty, carry a
    page with impressions into another of its app's languages.
 
+Three is a ceiling, not a target: one page people act on beats three that only
+add text. On skin, height or body pages, say what the sources say and link them,
+call our own plan our own, and never describe the app beyond what its code does.
+
 Skip a page changed in the last 14 days (`learnings.md`): it has not had time.
 Log every change in `learnings.md`.
 
-## Queue (22 Dec 2026)
+## Queue (24 Dec 2026)
 
 | # | Page | Why | Status |
 |---|---|---|---|
 | 1 | /dailybites/books/deep-work/ (en) | Half the site's impressions; "work deep" 9, "deep work schedule" 10, "deep work" 23 | done 17 Dec: schedule and examples sections, 2 FAQ |
 | 2 | /dailybites/de/books/deep-work/ | Same book, Daily Bites language | draft 17 Dec, needs a German reader |
 | 3 | /dailybites/nl/books/deep-work/ | Daily Bites language | draft 22 Dec, needs a Dutch reader |
-| 4 | /dailybites/ar/books/deep-work/ | Daily Bites language (right to left) | next |
+| 4 | /dailybites/ar/books/deep-work/ | Daily Bites language (right to left) | draft 23 Dec, needs an Arabic reader |
 | 5 | /taller/ja/guides/how-tall-will-i-be-calculator/ | 15 impressions for 身長 予測 計算 and similar, position 70-96 | done 22 Dec: calculator, the Japanese ranges, 1 FAQ; needs a Japanese reader |
-| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | |
-| 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | the next of the 10 free books on /dailybites/guides/free-book-summaries/, in our own words |
+| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl next, then ar |
+| 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | The Power of Habit done 24 Dec; next is Thinking, Fast and Slow (list on /dailybites/guides/free-book-summaries/), in our own words |
 | 8 | /taller/ de, es, id, ko, zh versions of the height guide | The English and Japanese ones have a calculator since 22 Dec; carry it over only if those two move | wait for the 5 Jan reading |
 | 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | fix in the next TallerBoost slot |
+| 10 | /gloura/ skin type guide in fr, de, ja, ko, ru, tr, uk | The English one has a quiz since 23 Dec; carry it over only if it moves | wait for the 6 Jan reading |
+| 11 | /maxme/guides/sharper-jawline/ | 28 impressions for "sharp jawline", "sharper jawline", position 51 | done 24 Dec: title, chewing gum trial, 1 FAQ |
+| 12 | New MaxMe guide: how to glow up as a guy, a 30-day plan | A question no page answers (outside review, 23 Dec) | candidate for a Monday app slot; check Search Console first |
+| 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | candidate for a Tuesday app slot; check Search Console first |
+| 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
 
 ## Daily report (in Turkish, at most 15 lines)
 
