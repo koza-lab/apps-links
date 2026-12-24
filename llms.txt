@@ -96,7 +96,7 @@ Facts from MaxMe 1.2.2 and its US App Store listing, checked on 1 December 2026.
 - [What face shape do I have? 7 shapes and best haircuts](https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/)
 - [MaxMe vs Umax: How the Two Looksmax Apps Differ (2026)](https://get.koza-lab.co/maxme/guides/maxme-vs-umax/)
 - [Looksmaxxing Tips That Actually Work (and the Ones to Skip)](https://get.koza-lab.co/maxme/guides/looksmaxxing-tips/)
-- [How to Get a Sharper Jawline: What Works and What Doesn't](https://get.koza-lab.co/maxme/guides/sharper-jawline/)
+- [How to Get a Sharp Jawline: What Works and What Doesn't](https://get.koza-lab.co/maxme/guides/sharper-jawline/)
 - [MaxMe FAQ](https://get.koza-lab.co/maxme/faq/)
 - [Privacy policy](https://get.koza-lab.co/maxme/privacy/) · [Support](https://get.koza-lab.co/maxme/support/)
 - URL pattern: `/maxme/guides/{slug}/` for guides; planned `/maxme/face-shapes/{shape}/` for one page per face shape.

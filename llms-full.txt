@@ -324,7 +324,7 @@ Yes. MaxMe is published on the App Store by PT. Koza Lab Consulting (Koza Lab), 
 **Does MaxMe upload my face?**
 No. The face scan runs on your iPhone with Apple's Vision framework, and the scan photo stays on the device. Nothing from the scan leaves the phone except your scores, as numbers, when you use the AI Coach.
 
-### How to Get a Sharper Jawline: What Works and What Doesn't
+### How to Get a Sharp Jawline: What Works and What Doesn't
 
 https://get.koza-lab.co/maxme/guides/sharper-jawline/
 
@@ -336,6 +336,9 @@ There is no research showing it does. The American Association of Orthodontists 
 
 **Do jawline exercisers work?**
 Claims that exercises reshape the jaw are not supported by evidence. If a chewing device gives you jaw pain or clicking, stop using it and see a dentist.
+
+**Does chewing gum sharpen your jawline?**
+A 2024 randomised trial says no: 58 adults took part, and six months of chewing gum three times a day raised bite force but did not change masseter thickness or jaw shape.
 
 **Can losing weight change your jawline?**
 If you carry extra body fat, losing some usually makes the jawline more visible, because the face carries fat too. You cannot target fat loss to the face alone.
