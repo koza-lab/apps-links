@@ -261,6 +261,7 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 - [Daily Bites app: what it does, price and free trial](https://get.koza-lab.co/dailybites/guides/daily-bites-app/)
 - [Best book summary app for 10 minutes a day (2026)](https://get.koza-lab.co/dailybites/guides/best-book-summary-app/): Blinkist, Headway, Shortform, Deepstash and Daily Bites compared, plus what learning research says
 - [Deep Work summary: 5 key ideas from Cal Newport](https://get.koza-lab.co/dailybites/books/deep-work/)
+- [The Power of Habit summary: the habit loop and 5 key ideas](https://get.koza-lab.co/dailybites/books/the-power-of-habit/)
 - [Best books on habits: 12 picks and what each teaches](https://get.koza-lab.co/dailybites/books/best-books-on-habits/)
 - [Best microlearning app in 2026? Pick by what you want to learn](https://get.koza-lab.co/dailybites/guides/best-microlearning-app/)
 - [Daily Bites vs Blinkist: which book summary app fits you?](https://get.koza-lab.co/dailybites/guides/daily-bites-vs-blinkist/)
