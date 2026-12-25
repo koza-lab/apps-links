@@ -703,7 +703,7 @@ https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/
 There is no single best length. Many people with ADHD start with 10 to 15-minute blocks and 5-minute breaks, then lengthen the block once starting gets easier. On very hard days, two to five minutes is enough to break the freeze.
 
 **Is there research on Pomodoro for ADHD?**
-Not much. As of December 2026 we found no controlled trials of the Pomodoro Technique specifically in people with ADHD. The advice comes from clinicians, ADHD organisations and lived experience.
+Not directly. As of December 2026 we found no controlled trials of the Pomodoro Technique in people with ADHD. Two studies of university students (2023 and 2025) found no difference in task completion between Pomodoro and self-chosen breaks, and disagreed on how tired it leaves you.
 
 **Should breaks be shorter for ADHD?**
 Usually short breaks of about 5 minutes work better than long ones, because a long break can turn into a new start. Choose breaks that are easy to end: stretching or getting water rather than scrolling.
