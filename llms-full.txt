@@ -768,7 +768,7 @@ Atomic Habits by James Clear is the most widely read and the most practical. For
 Tiny Habits if you want an even smaller starting point, Good Habits, Bad Habits for the science, or How to Change if a specific obstacle keeps stopping you.
 
 **How long does it take to form a habit?**
-In the best-known real-world study, a median of about 66 days, with a range from 18 to an estimated 254 days from person to person. The 21-day rule is not supported.
+In the best-known real-world study, the median was about 66 days, with a range from 18 to an estimated 254 days from person to person. The 21-day rule is not supported.
 
 **Is The Power of Habit still worth reading?**
 Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like Atomic Habits or Tiny Habits.
