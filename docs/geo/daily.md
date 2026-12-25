@@ -46,7 +46,7 @@ call our own plan our own, and never describe the app beyond what its code does.
 Skip a page changed in the last 14 days (`learnings.md`): it has not had time.
 Log every change in `learnings.md`.
 
-## Queue (24 Dec 2026)
+## Queue (25 Dec 2026)
 
 | # | Page | Why | Status |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Log every change in `learnings.md`.
 | 3 | /dailybites/nl/books/deep-work/ | Daily Bites language | draft 22 Dec, needs a Dutch reader |
 | 4 | /dailybites/ar/books/deep-work/ | Daily Bites language (right to left) | draft 23 Dec, needs an Arabic reader |
 | 5 | /taller/ja/guides/how-tall-will-i-be-calculator/ | 15 impressions for 身長 予測 計算 and similar, position 70-96 | done 22 Dec: calculator, the Japanese ranges, 1 FAQ; needs a Japanese reader |
-| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl next, then ar |
+| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl draft 25 Dec, needs a Dutch reader; ar next |
 | 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | The Power of Habit done 24 Dec; next is Thinking, Fast and Slow (list on /dailybites/guides/free-book-summaries/), in our own words |
 | 8 | /taller/ de, es, id, ko, zh versions of the height guide | The English and Japanese ones have a calculator since 22 Dec; carry it over only if those two move | wait for the 5 Jan reading |
 | 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | fix in the next TallerBoost slot |
@@ -64,6 +64,8 @@ Log every change in `learnings.md`.
 | 12 | New MaxMe guide: how to glow up as a guy, a 30-day plan | A question no page answers (outside review, 23 Dec) | candidate for a Monday app slot; check Search Console first |
 | 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | candidate for a Tuesday app slot; check Search Console first |
 | 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
+| 15 | /focusbuddy/ all pages and llms.txt | The App Store description now sells an "AI Coach" with personalised support and routines you build yourself; our pages (checked on 1.2.2) say there is no AI service and the routines are fixed | Bilgehan to say which is right; until then write neither claim in new text |
+| 16 | /focusbuddy/ Pomodoro guide in da, de, fr, it, ja, ko, nl, zh | The English one has the two student trials since 25 Dec; carry them over only if it moves | wait for the 8 Jan reading |
 
 ## Daily report (in Turkish, at most 15 lines)
 
