@@ -671,13 +671,13 @@ https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/
 It depends on the format you want. On the US App Store on 25 December 2026, dubbii and Focused Space listed live group sessions, and Think Divergent listed 30-minute text-based sessions with one partner. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
 
 **Does body doubling work for ADHD?**
-It may. In a small 2025 preprint study, 12 adults with ADHD worked faster on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant effect, so treat it as a technique to try, not a proven treatment.
+It may. In a small preprint study (2025, revised in December 2026), 18 adults with ADHD worked faster on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant difference in performance, so treat it as a technique to try, not a proven treatment.
 
 **Is Focus Buddy a body doubling app?**
 No. Focus Buddy does not connect you with other people. It plays a voice-guided routine of about ten minutes based on how you feel, then runs a focus timer.
 
 **Can AI be a body double?**
-Possibly. In a small 2025 preprint study of adults with ADHD, people worked about as fast next to a character they believed was AI as next to a person, though a researcher was secretly playing the AI. Some preferred it because they felt less judged; others found it less motivating.
+Possibly. In a small preprint study of 18 adults with ADHD (2025, revised in December 2026), people worked about as fast next to a character they believed was AI as next to a person, though a researcher was secretly playing the AI. Seven of the 18 preferred it, mostly because it put less pressure on them; nine found the real person better for getting work done.
 
 ### Focus Buddy Review (2026): Who It Suits and What It Lacks
 
@@ -768,7 +768,7 @@ Atomic Habits by James Clear is the most widely read and the most practical. For
 Tiny Habits if you want an even smaller starting point, Good Habits, Bad Habits for the science, or How to Change if a specific obstacle keeps stopping you.
 
 **How long does it take to form a habit?**
-In the best-known real-world study, about 66 days on average, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
+In the best-known real-world study, a median of about 66 days, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
 
 **Is The Power of Habit still worth reading?**
 Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like Atomic Habits or Tiny Habits.
