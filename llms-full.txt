@@ -663,21 +663,21 @@ They solve different problems. Tiimo is a visual day planner with calendar sync 
 **Do these apps work on Apple Watch?**
 Time Timer and Tiimo list Apple Watch support. Forest's listing does not mention it, and Focus Buddy has no Apple Watch app as of December 2026.
 
-### Body Doubling Apps for ADHD: What Body Doubling Is and Which App Fits
+### Body Double App for ADHD: Real People, AI or Just a Timer?
 
 https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/
 
 **What is the best body doubling app?**
-It depends on the format you want. On the US App Store on 2 December 2026, dubbii offered live group sessions and Think Divergent paired you with one person for a 30-minute text-based session. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
+It depends on the format you want. On the US App Store on 25 December 2026, dubbii and Focused Space listed live group sessions, and Think Divergent listed 30-minute text-based sessions with one partner. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
 
 **Does body doubling work for ADHD?**
-Many people with ADHD say it helps them start and stay on a task, and Cleveland Clinic describes it as a form of external executive functioning. As of December 2026 we found no controlled trials, so treat it as a technique to try, not a proven treatment.
+It may. In a small 2025 preprint study, 12 adults with ADHD worked faster on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant effect, so treat it as a technique to try, not a proven treatment.
 
 **Is Focus Buddy a body doubling app?**
 No. Focus Buddy does not connect you with other people. It plays a voice-guided routine of about ten minutes based on how you feel, then runs a focus timer.
 
 **Can AI be a body double?**
-Some apps offer an AI or a virtual character as company while you work. That can help with accountability, but it is not body doubling as usually described, which relies on another person being present.
+Possibly. In the same 2025 study, people worked about as fast next to a character they believed was AI as next to a person, though a researcher was secretly playing the AI. Some preferred it because they felt less judged; others found it less motivating.
 
 ### Focus Buddy Review (2026): Who It Suits and What It Lacks
 
