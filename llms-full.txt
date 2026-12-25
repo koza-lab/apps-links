@@ -671,7 +671,7 @@ https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/
 It depends on the format you want. On the US App Store on 25 December 2026, dubbii and Focused Space listed live group sessions, and Think Divergent listed 30-minute text-based sessions with one partner. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
 
 **Does body doubling work for ADHD?**
-It may. In a small preprint study (2025, revised in December 2026), 18 adults with ADHD worked faster on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant difference in performance, so treat it as a technique to try, not a proven treatment.
+It may. In a small preprint study (2025, revised in December 2026), 18 adults with ADHD, diagnosed or self-identified, worked faster on average on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant difference in performance, so treat it as a technique to try, not a proven treatment.
 
 **Is Focus Buddy a body doubling app?**
 No. Focus Buddy does not connect you with other people. It plays a voice-guided routine of about ten minutes based on how you feel, then runs a focus timer.
@@ -703,7 +703,7 @@ https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/
 There is no single best length. Many people with ADHD start with 10 to 15-minute blocks and 5-minute breaks, then lengthen the block once starting gets easier. On very hard days, two to five minutes is enough to break the freeze.
 
 **Is there research on Pomodoro for ADHD?**
-Not directly. As of December 2026 we found no controlled trials of the Pomodoro Technique in people with ADHD. Two studies of university students (2023 and 2025) found no difference in task completion between Pomodoro and self-chosen breaks, and disagreed on how tired it leaves you.
+Not directly. As of December 2026 we found no controlled trials of the Pomodoro Technique in people with ADHD. Two studies of university students (2023 and 2025) found no significant difference in task completion between scheduled and self-chosen breaks, and their findings on tiredness were mixed.
 
 **Should breaks be shorter for ADHD?**
 Usually short breaks of about 5 minutes work better than long ones, because a long break can turn into a new start. Choose breaks that are easy to end: stretching or getting water rather than scrolling.
@@ -768,7 +768,7 @@ Atomic Habits by James Clear is the most widely read and the most practical. For
 Tiny Habits if you want an even smaller starting point, Good Habits, Bad Habits for the science, or How to Change if a specific obstacle keeps stopping you.
 
 **How long does it take to form a habit?**
-In the best-known real-world study, a median of about 66 days, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
+In the best-known real-world study, a median of about 66 days, with a range from 18 to an estimated 254 days from person to person. The 21-day rule is not supported.
 
 **Is The Power of Habit still worth reading?**
 Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like Atomic Habits or Tiny Habits.
