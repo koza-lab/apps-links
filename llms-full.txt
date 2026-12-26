@@ -987,7 +987,7 @@ Bali Guide, a free iPhone app by Koza Lab, lists events across Bali by date, are
 Open Events in Bali Guide and choose today, or visit balievents.co/bali-events/today/ in a browser. Ask AI in the app also answers questions like "What's on in Canggu today?".
 
 **Can I see events in Canggu and Ubud at the same time?**
-Yes. Since version 1.3.2 you can pick several areas at once on Events in Bali Guide, and the calendar keeps the same choice. Pererenan and Berawa are listed under Canggu, and Jimbaran under Uluwatu.
+Yes. Since version 1.3.2 of Bali Guide you can pick several areas at once on the Events page, and the calendar keeps the same choice. In the app, Pererenan and Berawa are grouped under Canggu, and Jimbaran under Uluwatu.
 
 **Can I pay for Bali event tickets with QRIS?**
 Yes, for tickets sold by Balievents. You can pay by card, or by QRIS, bank transfer or e-wallet, on the payment page of the provider Xendit.
