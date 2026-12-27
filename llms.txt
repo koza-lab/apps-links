@@ -179,7 +179,7 @@ Landing: https://get.koza-lab.co/focusbuddy/ · App Store: https://apps.apple.co
 - How Focus Buddy picks a routine from how you feel, and what data it keeps.
 - Comparisons of iPhone timer and focus apps used by people with ADHD (Focus Buddy, Time Timer, Tiimo, Forest), as listed on the App Store on the check date.
 - Practical, non-clinical advice on adapting Pomodoro sprint length for ADHD, with links to NHS, NIMH, Cleveland Clinic and Understood.org.
-- A short ADHD-friendly morning routine chosen by how you feel (five 10-minute shapes), and what body doubling is and which iPhone apps offer it, as listed on the App Store on 2 December 2026.
+- A short ADHD-friendly morning routine chosen by how you feel (five 10-minute shapes), and what body doubling is and which iPhone apps offer it, as listed on the US App Store on 25 December 2026.
 - An honest summary of who Focus Buddy suits and what it lacks (written by its maker; no ratings or reviews quoted).
 
 Not for: ADHD diagnosis, symptoms checklists for diagnosis, medication or treatment decisions (see NIMH, NHS, CDC or a clinician); crisis support (call or text 988 in the US, or see findahelpline.com); Android, iPad-specific, Apple Watch or web versions of Focus Buddy (none exist as of 1 December 2026); AI chat coaching (Focus Buddy does not send your words to an AI service).
@@ -207,7 +207,7 @@ Facts from the US App Store listing and the app, checked on 1 December 2026.
 - [Best ADHD timer apps for iPhone (checked December 2026)](https://get.koza-lab.co/focusbuddy/guides/best-adhd-timer-apps-iphone/)
 - [Does Pomodoro work for ADHD? Is 25 minutes too long?](https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/)
 - [ADHD morning routine: a 10-minute start for hard mornings](https://get.koza-lab.co/focusbuddy/guides/adhd-morning-routine-app/)
-- [Body doubling apps for ADHD: what body doubling is and which app fits](https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/)
+- [Body double app for ADHD: real people, AI or just a timer? With a 2025 study](https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/)
 - [Focus Buddy review (2026): who it suits and what it lacks](https://get.koza-lab.co/focusbuddy/guides/focus-buddy-review/)
 - [Focus Buddy FAQ](https://get.koza-lab.co/focusbuddy/faq/)
 - [Privacy policy](https://get.koza-lab.co/focusbuddy/privacy/) · [Support](https://get.koza-lab.co/focusbuddy/support/)

@@ -1,11 +1,12 @@
 # get.koza-lab.co: daily SEO/GEO
 
 Kaan, 17 Dec 2026: "seo geo günlük get koza lab traffic content her dilde". Every
-day: read the traffic, fill up to three content slots, open or update one pull
-request, write a short report. Bilgehan approved this in PR mode on 21 Dec 2026:
-the daily run pushes a `seo/daily-*` branch and opens the PR, Bilgehan merges.
-While a daily PR is open, the next day's commits go on top of it; with more than
-7 days of work waiting in it, the run only reports.
+day: read the traffic, fill up to three content slots, have ChatGPT check them,
+publish, write a short report. Since 27 Dec 2026 Bilgehan has the run publish by
+itself: the day's work goes from a `seo/daily-*` branch straight to main, only
+when the check ran on every changed page, no finding marked wrong is left open
+and `node scripts/check-site.mjs` is clean. Otherwise it stays on the branch and
+the report says why.
 
 ## Languages
 
@@ -20,8 +21,8 @@ The site carries each app in the languages its App Store listing has:
 | Focus Buddy | en, da, de, fr, it, ja, ko, nl, zh |
 | Bali Guide | en, es, id, ru, uk, zh |
 
-A new page goes only into an app's own languages. A translated page is a
-draft until a native speaker has read it; say so in the report.
+A new page goes only into an app's own languages. The ChatGPT check covers the
+language too; a native reader is welcome but not a condition (27 Dec 2026).
 
 ## Three slots a day
 
@@ -46,7 +47,7 @@ call our own plan our own, and never describe the app beyond what its code does.
 Skip a page changed in the last 14 days (`learnings.md`): it has not had time.
 Log every change in `learnings.md`.
 
-## Queue (24 Dec 2026)
+## Queue (27 Dec 2026)
 
 | # | Page | Why | Status |
 |---|---|---|---|
@@ -55,19 +56,23 @@ Log every change in `learnings.md`.
 | 3 | /dailybites/nl/books/deep-work/ | Daily Bites language | draft 22 Dec, needs a Dutch reader |
 | 4 | /dailybites/ar/books/deep-work/ | Daily Bites language (right to left) | draft 23 Dec, needs an Arabic reader |
 | 5 | /taller/ja/guides/how-tall-will-i-be-calculator/ | 15 impressions for 身長 予測 計算 and similar, position 70-96 | done 22 Dec: calculator, the Japanese ranges, 1 FAQ; needs a Japanese reader |
-| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl next, then ar |
+| 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl draft 25 Dec, needs a Dutch reader; ar draft 26 Dec, needs an Arabic reader |
 | 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | The Power of Habit done 24 Dec; next is Thinking, Fast and Slow (list on /dailybites/guides/free-book-summaries/), in our own words |
 | 8 | /taller/ de, es, id, ko, zh versions of the height guide | The English and Japanese ones have a calculator since 22 Dec; carry it over only if those two move | wait for the 5 Jan reading |
-| 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | fix in the next TallerBoost slot |
+| 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | done 27 Dec, both pages |
 | 10 | /gloura/ skin type guide in fr, de, ja, ko, ru, tr, uk | The English one has a quiz since 23 Dec; carry it over only if it moves | wait for the 6 Jan reading |
 | 11 | /maxme/guides/sharper-jawline/ | 28 impressions for "sharp jawline", "sharper jawline", position 51 | done 24 Dec: title, chewing gum trial, 1 FAQ |
 | 12 | New MaxMe guide: how to glow up as a guy, a 30-day plan | A question no page answers (outside review, 23 Dec) | candidate for a Monday app slot; check Search Console first |
-| 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | candidate for a Tuesday app slot; check Search Console first |
+| 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | the steps are a section of /taller/guides/best-app-to-grow-taller/ since 27 Dec; a page of its own only if that section brings queries (10 Jan reading) |
 | 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
+| 15 | /focusbuddy/ all pages and llms.txt | The live App Store text (1.2.2) says "AI Coach", our pages say there is no AI service | decided 27 Dec: no AI claim. Our pages are right as they stand; the 1.2.3 store draft drops the words |
+| 16 | /focusbuddy/ Pomodoro guide in da, de, fr, it, ja, ko, nl, zh | The English one has the two student trials since 25 Dec; carry them over only if it moves | wait for the 8 Jan reading |
+| 17 | /dailybites/books/the-power-of-habit/ in de, nl, ar | The one free habit book; the three habit lists link to the English summary | de draft 27 Dec, needs a German reader; next nl, then ar |
+| 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
 
 ## Daily report (in Turkish, at most 15 lines)
 
 - Search Console: yesterday and 28 days, impressions and clicks for get.koza pages; the new queries.
 - GA4: yesterday's users and sessions, sources (AI sources apart), app_store_click by app.
 - Indexing: the latest GEO brief's koza-lab.co counts.
-- What each slot changed, the PR link, the pages a native speaker should read, and what had no access.
+- What each slot changed, the live links, what the ChatGPT check found, and what had no access.

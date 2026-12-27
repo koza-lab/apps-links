@@ -451,11 +451,14 @@ You do not need a paid app: the mid-parental formula is free. Add both parents' 
 **Do height increase exercises work for adults?**
 They do not add bone length once growth plates have closed. They can improve posture and mobility, which helps you stand straighter and measure at your full height.
 
+**How do I measure my height accurately at home?**
+Stand barefoot on a hard floor with your back to a flat wall, feet together, looking straight ahead. Have someone lower a book, held at a right angle to the wall, until it touches the top of your head, mark the wall under it, and measure from the floor to the mark with a metal tape.
+
 **What age is too late to grow taller?**
 Most girls finish growing around 13 to 15 and most boys around 15 to 17, when growth plates close. Some people gain a little more in their late teens; after that, only posture changes how tall you stand.
 
 **Are grow taller apps safe for teenagers?**
-Check the age rating, avoid apps that push supplements to minors, and treat any prediction as an estimate. A teen worried about growth should talk to a doctor first. --- If you want a measurement log and a daily posture and stretching routine on your iPhone, you can download TallerBoost on the App Store. It is free to download, and it will not promise you centimetres.
+Check the age rating, avoid apps that push supplements to minors, and treat any prediction as an estimate. A teen worried about growth should talk to a doctor first.
 
 ### Can Posture Make You Taller? How Much, and Which Exercises
 
@@ -556,7 +559,7 @@ The App Store age rating is 13+, and the app does not accept a younger age. Unde
 It is an estimate built on the mid-parental height formula, which most people fall within about 8.5 cm of. It is not a medical prediction, and genetics, puberty timing and health can move the real result either way.
 
 **Who makes TallerBoost?**
-TallerBoost is published by PT. Koza Lab Consulting (Koza Lab), an app studio in Canggu, Bali. Support and account questions go to marketing@koza-lab.co. --- You can get TallerBoost on the App Store. It is free to download, and the trial and subscription terms are shown before you confirm anything.
+TallerBoost is published by PT. Koza Lab Consulting (Koza Lab), an app studio in Canggu, Bali. Support and account questions go to marketing@koza-lab.co.
 
 ### TallerBoost: Height Predictor & Posture App for iPhone
 
@@ -663,21 +666,21 @@ They solve different problems. Tiimo is a visual day planner with calendar sync 
 **Do these apps work on Apple Watch?**
 Time Timer and Tiimo list Apple Watch support. Forest's listing does not mention it, and Focus Buddy has no Apple Watch app as of December 2026.
 
-### Body Doubling Apps for ADHD: What Body Doubling Is and Which App Fits
+### Body Double App for ADHD: Real People, AI or Just a Timer?
 
 https://get.koza-lab.co/focusbuddy/guides/body-doubling-app/
 
 **What is the best body doubling app?**
-It depends on the format you want. On the US App Store on 2 December 2026, dubbii offered live group sessions and Think Divergent paired you with one person for a 30-minute text-based session. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
+It depends on the format you want. On the US App Store on 25 December 2026, dubbii and Focused Space listed live group sessions, and Think Divergent listed 30-minute text-based sessions with one partner. Apps without real people, such as Focus Friend or Focus Buddy, are not body doubling in the strict sense.
 
 **Does body doubling work for ADHD?**
-Many people with ADHD say it helps them start and stay on a task, and Cleveland Clinic describes it as a form of external executive functioning. As of December 2026 we found no controlled trials, so treat it as a technique to try, not a proven treatment.
+It may. In a small preprint study (2025, revised in December 2026), 18 adults with ADHD, diagnosed or self-identified, worked faster on average on a virtual task next to a body double than alone, and felt more focused. Earlier experiments found no significant difference in performance, so treat it as a technique to try, not a proven treatment.
 
 **Is Focus Buddy a body doubling app?**
 No. Focus Buddy does not connect you with other people. It plays a voice-guided routine of about ten minutes based on how you feel, then runs a focus timer.
 
 **Can AI be a body double?**
-Some apps offer an AI or a virtual character as company while you work. That can help with accountability, but it is not body doubling as usually described, which relies on another person being present.
+Possibly. In a small preprint study of 18 adults with ADHD (2025, revised in December 2026), people worked about as fast next to a character they believed was AI as next to a person, though a researcher was secretly playing the AI. Seven of the 18 preferred it, mostly because it put less pressure on them; nine found the real person better for getting work done.
 
 ### Focus Buddy Review (2026): Who It Suits and What It Lacks
 
@@ -703,7 +706,7 @@ https://get.koza-lab.co/focusbuddy/guides/pomodoro-for-adhd/
 There is no single best length. Many people with ADHD start with 10 to 15-minute blocks and 5-minute breaks, then lengthen the block once starting gets easier. On very hard days, two to five minutes is enough to break the freeze.
 
 **Is there research on Pomodoro for ADHD?**
-Not much. As of December 2026 we found no controlled trials of the Pomodoro Technique specifically in people with ADHD. The advice comes from clinicians, ADHD organisations and lived experience.
+Not directly. As of December 2026 we found no controlled trials of the Pomodoro Technique in people with ADHD. Two studies of university students (2023 and 2025) found no significant difference in task completion between scheduled and self-chosen breaks, and their findings on tiredness were mixed.
 
 **Should breaks be shorter for ADHD?**
 Usually short breaks of about 5 minutes work better than long ones, because a long break can turn into a new start. Choose breaks that are easy to end: stretching or getting water rather than scrolling.
@@ -768,7 +771,7 @@ Atomic Habits by James Clear is the most widely read and the most practical. For
 Tiny Habits if you want an even smaller starting point, Good Habits, Bad Habits for the science, or How to Change if a specific obstacle keeps stopping you.
 
 **How long does it take to form a habit?**
-In the best-known real-world study, about 66 days on average, with a range from 18 to an estimated 254 days depending on the person and how complex the habit was. The 21-day rule is not supported.
+In the best-known real-world study, the median was about 66 days, with a range from 18 to an estimated 254 days from person to person. The 21-day rule is not supported.
 
 **Is The Power of Habit still worth reading?**
 Yes, as an introduction to how habits work. It is more storytelling than step-by-step method, so pair it with a practical book like Atomic Habits or Tiny Habits.
@@ -985,6 +988,9 @@ Bali Guide, a free iPhone app by Koza Lab, lists events across Bali by date, are
 
 **How can I see what's on in Bali today?**
 Open Events in Bali Guide and choose today, or visit balievents.co/bali-events/today/ in a browser. Ask AI in the app also answers questions like "What's on in Canggu today?".
+
+**Can I see events in Canggu and Ubud at the same time?**
+Yes. Since version 1.3.2 of Bali Guide you can pick several areas at once on the Events page, and the calendar keeps the same choice. In the app, Pererenan and Berawa are grouped under Canggu, and Jimbaran under Uluwatu.
 
 **Can I pay for Bali event tickets with QRIS?**
 Yes, for tickets sold by Balievents. You can pay by card, or by QRIS, bank transfer or e-wallet, on the payment page of the provider Xendit.
