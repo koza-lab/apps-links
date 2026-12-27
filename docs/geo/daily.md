@@ -1,11 +1,12 @@
 # get.koza-lab.co: daily SEO/GEO
 
 Kaan, 17 Dec 2026: "seo geo günlük get koza lab traffic content her dilde". Every
-day: read the traffic, fill up to three content slots, open or update one pull
-request, write a short report. Bilgehan approved this in PR mode on 21 Dec 2026:
-the daily run pushes a `seo/daily-*` branch and opens the PR, Bilgehan merges.
-While a daily PR is open, the next day's commits go on top of it; with more than
-7 days of work waiting in it, the run only reports.
+day: read the traffic, fill up to three content slots, have ChatGPT check them,
+publish, write a short report. Since 27 Dec 2026 Bilgehan has the run publish by
+itself: the day's work goes from a `seo/daily-*` branch straight to main, only
+when the check ran on every changed page, no finding marked wrong is left open
+and `node scripts/check-site.mjs` is clean. Otherwise it stays on the branch and
+the report says why.
 
 ## Languages
 
@@ -20,8 +21,8 @@ The site carries each app in the languages its App Store listing has:
 | Focus Buddy | en, da, de, fr, it, ja, ko, nl, zh |
 | Bali Guide | en, es, id, ru, uk, zh |
 
-A new page goes only into an app's own languages. A translated page is a
-draft until a native speaker has read it; say so in the report.
+A new page goes only into an app's own languages. The ChatGPT check covers the
+language too; a native reader is welcome but not a condition (27 Dec 2026).
 
 ## Three slots a day
 
@@ -64,7 +65,7 @@ Log every change in `learnings.md`.
 | 12 | New MaxMe guide: how to glow up as a guy, a 30-day plan | A question no page answers (outside review, 23 Dec) | candidate for a Monday app slot; check Search Console first |
 | 13 | New TallerBoost guide: how to measure your height at home | Same review; it feeds the height calculator | the steps are a section of /taller/guides/best-app-to-grow-taller/ since 27 Dec; a page of its own only if that section brings queries (10 Jan reading) |
 | 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
-| 15 | /focusbuddy/ all pages and llms.txt | The App Store description now sells an "AI Coach" with personalised support and routines you build yourself; our pages (checked on 1.2.2) say there is no AI service and the routines are fixed | Bilgehan to say which is right; until then write neither claim in new text |
+| 15 | /focusbuddy/ all pages and llms.txt | The live App Store text (1.2.2) says "AI Coach", our pages say there is no AI service | decided 27 Dec: no AI claim. Our pages are right as they stand; the 1.2.3 store draft drops the words |
 | 16 | /focusbuddy/ Pomodoro guide in da, de, fr, it, ja, ko, nl, zh | The English one has the two student trials since 25 Dec; carry them over only if it moves | wait for the 8 Jan reading |
 | 17 | /dailybites/books/the-power-of-habit/ in de, nl, ar | The one free habit book; the three habit lists link to the English summary | de draft 27 Dec, needs a German reader; next nl, then ar |
 | 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
@@ -74,4 +75,4 @@ Log every change in `learnings.md`.
 - Search Console: yesterday and 28 days, impressions and clicks for get.koza pages; the new queries.
 - GA4: yesterday's users and sessions, sources (AI sources apart), app_store_click by app.
 - Indexing: the latest GEO brief's koza-lab.co counts.
-- What each slot changed, the PR link, the pages a native speaker should read, and what had no access.
+- What each slot changed, the live links, what the ChatGPT check found, and what had no access.
