@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>What Face Shape Do I Have? 7 Shapes and Best Haircuts</title>
-<meta name="description" content="Measure forehead, cheekbones, jaw and face length to find which of the 7 face shapes you have, then pick the haircut, beard and glasses that balance it.">
+<title>What Face Shape Do I Have? Quiz, 7 Shapes and Best Haircuts</title>
+<meta name="description" content="Find your face shape with a three-question quiz or four measurements, then pick the haircut, beard and glasses that balance it. All 7 shapes in one table.">
 <link rel="canonical" href="https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="What Face Shape Do I Have? 7 Shapes and Best Haircuts">
-<meta property="og:description" content="Measure forehead, cheekbones, jaw and face length to find which of the 7 face shapes you have, then pick the haircut, beard and glasses that balance it.">
+<meta property="og:title" content="What Face Shape Do I Have? Quiz, 7 Shapes and Best Haircuts">
+<meta property="og:description" content="Find your face shape with a three-question quiz or four measurements, then pick the haircut, beard and glasses that balance it. All 7 shapes in one table.">
 <meta property="og:url" content="https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/">
 <meta property="og:image" content="https://get.koza-lab.co/og/maxme.png">
 <meta property="og:image:width" content="1200">
@@ -37,6 +37,12 @@ th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;verti
 blockquote{margin:1em 0;padding:.2em 1em;border-left:3px solid var(--accent);color:var(--dim)}
 .cta{margin:2.4em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
 .cta a.btn{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}
+.calc{margin:1.6em 0;padding:18px;border:1px solid var(--line);border-radius:14px}
+.calc h2{margin-top:0}
+.calc label{display:block;margin-top:12px;font-size:15px;color:var(--dim)}
+.calc select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:17px}
+.calc .out{font-weight:600}
+.calc .note{margin-bottom:0;font-size:14px;color:var(--dim)}
 footer{margin-top:48px;font-size:14px;color:var(--dim)}
 </style>
 <script type="application/ld+json">
@@ -86,11 +92,11 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   },
   {
    "@type": "Article",
-   "headline": "What Face Shape Do I Have? 7 Shapes and Best Haircuts",
-   "description": "Measure forehead, cheekbones, jaw and face length to find which of the 7 face shapes you have, then pick the haircut, beard and glasses that balance it.",
+   "headline": "What Face Shape Do I Have? Quiz, 7 Shapes and Best Haircuts",
+   "description": "Find your face shape with a three-question quiz or four measurements, then pick the haircut, beard and glasses that balance it. All 7 shapes in one table.",
    "mainEntityOfPage": "https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/",
    "inLanguage": "en",
-   "dateModified": "2026-12-01",
+   "dateModified": "2026-12-28",
    "author": {
     "@id": "https://koza-lab.co/#organization"
    },
@@ -104,6 +110,14 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   {
    "@type": "FAQPage",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is there a quick face shape quiz?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The quiz on this page asks three questions: how long your face is compared with its width, which part is widest, and whether your jaw corners are sharp or soft. It names the closest of the 7 shapes and a second one if you may be between two."
+     }
+    },
     {
      "@type": "Question",
      "name": "What is the most common face shape for men?",
@@ -133,7 +147,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "Does a beard make your face look slimmer?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It can. A beard that is fuller at the chin and tight at the sides makes a round face look longer, and a neckline above the jawbone draws a sharper jaw. A beard that is wide at the cheeks does the opposite."
+      "text": "It can. A beard that is fuller at the chin and tight at the sides makes a round face look longer, and a clean neckline about two fingers above your Adam's apple keeps the jaw looking defined. A beard that is wide at the cheeks does the opposite."
      }
     },
     {
@@ -154,9 +168,53 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <body>
 <main>
 <nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab apps</a> / <a href="https://get.koza-lab.co/maxme/">MaxMe</a> / <a href="https://get.koza-lab.co/maxme/guides/face-shape-haircut-men/">Guides</a></nav>
-<h1>What Face Shape Do I Have? 7 Shapes and Best Haircuts</h1>
+<h1>What Face Shape Do I Have? Quiz, 7 Shapes and Best Haircuts</h1>
 <p>Barbers and stylists usually sort faces into 7 shapes: oval, round, square, rectangle (oblong), heart, diamond and triangle. You find yours by comparing four measurements, the width of your forehead, cheekbones and jaw and the length of your face, and noticing whether your jaw is angular or soft. Once you know the shape, the rule for haircuts, beards and glasses is the same: add what your face lacks (height, width or angles) and avoid repeating what it already has.</p>
 <p>Face shape is a styling convention, not a medical or scientific category. Most people are a blend of two shapes, and that is fine: pick the advice for the closer one and see how it looks.</p>
+<div class="calc" id="quiz" hidden>
+<h2>Face shape quiz: 3 questions</h2>
+<p>Pull your hair back and look straight into a mirror or a front-facing photo. Not sure about an answer? Take the four measurements below first.</p>
+<label>How long is your face compared with its width?<select id="q-l"><option value="">Choose</option><option value="e">About as long as it is wide</option><option value="s">A little longer than wide</option><option value="c">Clearly longer than wide</option></select></label>
+<label>Which part is widest?<select id="q-w"><option value="">Choose</option><option value="f">Forehead</option><option value="k">Cheekbones</option><option value="j">Jaw</option><option value="a">All three about the same</option></select></label>
+<label>What do your jaw corners look like?<select id="q-j"><option value="">Choose</option><option value="h">Clear, sharp corners</option><option value="o">Soft and curved</option></select></label>
+<p class="out" id="q-o" aria-live="polite">Answer all three to see your closest shape.</p>
+<p id="q-g" hidden>See the <a href="#haircuts">haircut, beard and glasses table</a> for your shape.</p>
+<p class="note">The quiz follows the table of 7 shapes on this page. It is a styling guide, and faces between two shapes are normal. It runs on your device and your answers are not sent anywhere.</p>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var TIP = {
+    Oval: 'Almost any cut works; a classic taper with a little texture on top is a safe start.',
+    Round: 'Go for volume on top and short sides.',
+    Square: 'Try a textured crop or a soft side part, and avoid very blunt fringes.',
+    Rectangle: 'Keep some fullness at the sides and a fringe, and avoid tall volume on top.',
+    Heart: 'Try medium length with a side-swept or forward fringe.',
+    Diamond: 'Try a textured fringe with a little fullness at the sides or crown.',
+    Triangle: 'Add volume on top and at the sides.'
+  };
+  function shapes(l, w, j) { // closest shape first, then the second one it may blend with
+    if (w === 'j') return ['Triangle'];
+    if (w === 'f') return l !== 'e' && j === 'o' ? ['Heart', 'Oval'] : ['Heart'];
+    if (w === 'k') {
+      if (j === 'h') return l === 'c' ? ['Diamond', 'Rectangle'] : ['Diamond'];
+      return l === 'e' ? ['Round'] : l === 's' ? ['Oval'] : ['Oval', 'Rectangle'];
+    }
+    if (l === 'c') return ['Rectangle'];
+    if (l === 'e') return j === 'h' ? ['Square'] : ['Round', 'Square'];
+    return j === 'h' ? ['Square', 'Rectangle'] : ['Oval', 'Rectangle'];
+  }
+  function run() {
+    var l = $('q-l').value, w = $('q-w').value, j = $('q-j').value;
+    $('q-g').hidden = !(l && w && j);
+    if (!l || !w || !j) { $('q-o').textContent = 'Answer all three to see your closest shape.'; return; }
+    var s = shapes(l, w, j);
+    $('q-o').textContent = 'Closest shape: ' + s[0].toLowerCase() + (s[1] ? ', possibly blended with ' + s[1].toLowerCase() : '') + '. ' + TIP[s[0]];
+  }
+  ['q-l', 'q-w', 'q-j'].forEach(function (id) { $(id).addEventListener('input', run); });
+  $('quiz').hidden = false;
+})();
+</script>
 <h2>How do I measure my face shape at home?</h2>
 <p>You need a mirror or a front-facing photo, a soft tape measure or a ruler, and two minutes. Pull your hair back, look straight ahead and keep a neutral expression.</p>
 <ol>
@@ -166,7 +224,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <li><strong>Face length:</strong> measure from the middle of your hairline to the tip of your chin. (If your hairline is receding, use where it used to be.)</li>
 <li><strong>Jaw corners:</strong> look at the angle below your ears. Is it a clear corner, or a soft curve?</li>
 </ol>
-<p>Write the four numbers down and find which is largest. A photo works too if you hold the camera at eye level, about an arm's length away; a low or close camera makes the jaw look wider and the forehead narrower.</p>
+<p>Measure straight across from point to point, not around the curve of your face, and use the same tool for all four. Write the four numbers down and find which is largest. A photo works too if you hold the camera at eye level, about an arm's length away; a low or close camera makes the jaw look wider and the forehead narrower.</p>
 <h2>Which of the 7 face shapes matches my measurements?</h2>
 <p>Use the widest measurement and the length to narrow it down:</p>
 <table>
@@ -216,7 +274,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 </tbody>
 </table>
 <p>If two shapes seem to fit, check the length first (long vs. balanced), then the widest point. Square and rectangle differ only in length; oval and round differ mostly in length and how much the face tapers.</p>
-<h2>What haircut suits each face shape?</h2>
+<h2 id="haircuts">What haircut suits each face shape?</h2>
 <p>The table below brings together haircut, beard and glasses advice for each shape. It is the same guidance MaxMe's plan uses after a face scan, written out here so you can use it with or without the app.</p>
 <table>
 <thead>
@@ -289,6 +347,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <p>Yes. A face-scan app compares the same proportions this guide uses: forehead, cheek and jaw widths, face length and how angular the jaw corners are. MaxMe does this on your iPhone with Apple's Vision framework, labels you with one of these seven shapes, and builds the haircut, beard and glasses suggestions above into your plan. The photo is not uploaded. As with a tape measure, light and camera angle matter, so scan facing the camera in even light.</p>
 <p>If you want your shape measured and a plan built from it, <a href="https://apps.apple.com/app/id6762292372?pt=129081430&amp;ct=web-guide-face-shape-haircut-men">MaxMe is free on the App Store</a> and your first scan is free.</p>
 <h2>FAQ</h2>
+<h3>Is there a quick face shape quiz?</h3>
+<p>Yes. The quiz on this page asks three questions: how long your face is compared with its width, which part is widest, and whether your jaw corners are sharp or soft. It names the closest of the 7 shapes and a second one if you may be between two.</p>
 <h3>What is the most common face shape for men?</h3>
 <p>There is no reliable published count, and different stylists draw the lines differently. Oval and square are the shapes most haircut guides treat as the reference, but most faces are a blend of two shapes.</p>
 <h3>Can I have two face shapes?</h3>
@@ -296,10 +356,10 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h3>What haircut suits every face shape?</h3>
 <p>A classic taper with short sides and a little texture on top works on most faces, because you can adjust the height and fringe to suit your shape. Very tall volume and very blunt fringes are the riskiest choices.</p>
 <h3>Does a beard make your face look slimmer?</h3>
-<p>It can. A beard that is fuller at the chin and tight at the sides makes a round face look longer, and a neckline above the jawbone draws a sharper jaw. A beard that is wide at the cheeks does the opposite.</p>
+<p>It can. A beard that is fuller at the chin and tight at the sides makes a round face look longer, and a clean neckline about two fingers above your Adam's apple keeps the jaw looking defined. A beard that is wide at the cheeks does the opposite.</p>
 <h3>How accurate are face shape photos?</h3>
 <p>They are fine if the camera is at eye level, an arm's length away, with your hair pulled back. A low angle or a wide-angle lens close to the face distorts the jaw and forehead widths.</p>
-<p><em>Updated December 2026.</em></p><div class="cta"><strong>MaxMe</strong> is an iPhone app by Koza Lab.<br><a class="btn" href="https://apps.apple.com/app/id6762292372?pt=129081430&ct=web-guide-face-shape-haircut-men">Get it on the App Store</a></div>
+<p><em>Updated 28 December 2026.</em></p><div class="cta"><strong>MaxMe</strong> is an iPhone app by Koza Lab.<br><a class="btn" href="https://apps.apple.com/app/id6762292372?pt=129081430&ct=web-guide-face-shape-haircut-men">Get it on the App Store</a></div>
 <footer>Published by <a href="https://koza-lab.co/">Koza Lab</a> (PT. Koza Lab Consulting), Canggu, Bali.</footer>
 </main>
 </body>
