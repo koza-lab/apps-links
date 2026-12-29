@@ -67,9 +67,10 @@ Log every change in `learnings.md`.
 | 14 | New Gloura guide: is my skin dry or dehydrated, with a short test | Same review; sits beside the skin type quiz | wait for the 6 Jan reading of the quiz |
 | 15 | /focusbuddy/ all pages and llms.txt | The live App Store text (1.2.2) says "AI Coach", our pages say there is no AI service | decided 27 Dec: no AI claim. Our pages are right as they stand; the 1.2.3 store draft drops the words |
 | 16 | /focusbuddy/ Pomodoro guide in da, de, fr, it, ja, ko, nl, zh | The English one has the two student trials since 25 Dec; carry them over only if it moves | wait for the 8 Jan reading |
-| 17 | /dailybites/books/the-power-of-habit/ in de, nl, ar | The one free habit book; the three habit lists link to the English summary | de done 27 Dec; nl done 28 Dec; next ar |
+| 17 | /dailybites/books/the-power-of-habit/ in de, nl, ar | The one free habit book; the three habit lists link to the English summary | de done 27 Dec, nl 28 Dec, ar 29 Dec |
 | 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
 | 19 | /maxme/guides/face-shape-haircut-men/ in ar, de, ja, ko, ru, tr, uk, zh | English only, with a quiz since 28 Dec; carry it over only if it moves | wait for the 11 Jan reading |
+| 20 | /taller/guides/can-you-grow-taller-after-18/ in de, es, id, ja, ko, zh | English only, with the numbers by age since 29 Dec; carry it over only if it moves | wait for the 12 Jan reading |
 
 ## Daily report (in Turkish, at most 15 lines)
 
