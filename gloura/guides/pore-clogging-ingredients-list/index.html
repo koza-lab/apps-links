@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pore-Clogging Ingredients Checker and List: 15 to Look For</title>
-<meta name="description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
+<meta name="description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as possibly pore-clogging, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
 <link rel="canonical" href="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Pore-Clogging Ingredients Checker and List: 15 to Look For">
-<meta property="og:description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
+<meta property="og:description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as possibly pore-clogging, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
 <meta property="og:url" content="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">
 <meta property="og:image" content="https://get.koza-lab.co/og/gloura.png">
 <meta property="og:image:width" content="1200">
@@ -93,7 +93,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   {
    "@type": "Article",
    "headline": "Pore-Clogging Ingredients Checker and List: 15 to Look For",
-   "description": "Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.",
+   "description": "Paste an ingredient list to check it for 15 ingredients that Gloura flags as possibly pore-clogging, from coconut oil to isopropyl myristate. What a match means, and when it matters.",
    "mainEntityOfPage": "https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/",
    "inLanguage": "en",
    "dateModified": "2026-12-30",
@@ -115,7 +115,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
      "name": "How do I check if a product has pore-clogging ingredients?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as \"May clog pores\" and shows how high on the list each one is. No match does not guarantee that a product will not clog pores."
+      "text": "Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as \"May clog pores\" and shows where in the list each one is. No match does not guarantee that a product will not clog pores."
      }
     },
     {
@@ -207,8 +207,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   function run() {
     var text = $('c-in').value;
     if (/,/.test(text)) text = text.replace(/\s*\n\s*/g, ' ');
-    // A comma between two digits belongs to a name, as in 1,2-Hexanediol.
-    var items = text.replace(/(\d),(?=\d)/g, '$1\u0001').split(/[,;\n•·]/).map(function (raw) {
+    // The comma in 1,2-Hexanediol belongs to the name; the one in Laureth-4,1,2-Hexanediol does not.
+    var items = text.replace(/(^|[\s,;•·\/])(\d),(?=\d+-)/g, '$1$2\u0001').split(/[,;\n•·]/).map(function (raw) {
       return [clean(raw)].concat(raw.split('/').map(clean));
     }).filter(function (names) { return names[0]; });
     var found = [];
@@ -237,7 +237,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 })();
 </script>
 <h2>What does "comedogenic" mean?</h2>
-<p>A comedo is a clogged hair follicle (pore): a blackhead when it is open, a whitehead when it is closed. A comedogenic ingredient is one that has been shown, in some test, to encourage those plugs to form. "Non-comedogenic" on a label means the maker believes the product does not clog pores. In the US nobody approves that claim before sale: cosmetic labels must be truthful, but they do not need FDA approval, and the FDA keeps no list of accepted claims (<a href="https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims">FDA</a>).</p>
+<p>A comedo is a clogged hair follicle (pore): a blackhead when it is open, a whitehead when it is closed. A comedogenic ingredient is one that has been shown, in some test, to encourage those plugs to form. "Non-comedogenic" on a label means the maker believes the product does not clog pores. In the US, the FDA does not approve cosmetic label claims before sale and keeps no list of accepted ones, though a claim must be truthful and not misleading (<a href="https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims">FDA</a>).</p>
 <p>Most ratings you will see online use a 0 to 5 scale. The best-known source is a 1989 paper by James Fulton Jr., "Comedogenicity and irritancy of commonly used ingredients in skin care products", in the <em>Journal of the Society of Cosmetic Chemists</em> (<a href="https://library.scconline.org/v040n06/16">vol. 40, no. 6</a>), which graded common raw ingredients for comedogenicity and irritancy. Much of that testing used the rabbit ear model, where ingredients are applied to the inside of a rabbit's ear and the follicles are examined.</p>
 <h2>Which ingredients are flagged as pore-clogging?</h2>
 <p>These 15 ingredients carry the "May clog pores" flag in Gloura's database. The "type" column is our plain-language description.</p>
@@ -339,7 +339,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h2>How do I check a product label for pore-clogging ingredients?</h2>
 <ol>
 <li><strong>Find the ingredient list (INCI).</strong> In the US, the FDA requires cosmetic ingredients to be listed in descending order of predominance, and ingredients at 1% or less may follow in any order (<a href="https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/cosmetics-labeling-guide">FDA Cosmetics Labeling Guide</a>).</li>
-<li><strong>Look at the top of the list first.</strong> A flagged ingredient among the first few usually makes up more of the product than one near the end. It is a rough guide: the label does not give amounts, and the order stops counting at 1% or less.</li>
+<li><strong>Look at the top of the list first.</strong> A flagged ingredient among the first few usually makes up more of the product than one near the end. It is a rough guide: ingredient lists generally do not give amounts, and ingredients at 1% or less can come in any order.</li>
 <li><strong>Think about how long it stays on.</strong> A cleanser that you rinse off after a minute is less of a concern than a leave-on moisturizer, foundation or sunscreen.</li>
 <li><strong>Change one product at a time.</strong> If you swap three products at once and your skin clears, you will not know which one mattered. Give each change two to four weeks.</li>
 <li><strong>Check the whole routine, not only skincare.</strong> Hair oils, conditioners and heavy body creams that touch the hairline, jaw or back can contribute too.</li>
@@ -356,7 +356,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <p>To check the products on your shelf against this list and your own skin profile, <a href="https://apps.apple.com/app/id6760882839?pt=129081430&amp;ct=web-guide-pore-clogging-ingredients-list">Gloura: AI Skin Coach</a> scans a barcode or lets you search any ingredient. Read next: <a href="https://get.koza-lab.co/gloura/guides/retinol-and-vitamin-c-together/">Can you use retinol and vitamin C together?</a> and the <a href="https://get.koza-lab.co/gloura/faq/">Gloura FAQ</a>.</p>
 <h2>FAQ</h2>
 <p><strong>How do I check if a product has pore-clogging ingredients?</strong>
-Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as "May clog pores" and shows how high on the list each one is. No match does not guarantee that a product will not clog pores.</p>
+Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as "May clog pores" and shows where in the list each one is. No match does not guarantee that a product will not clog pores.</p>
 <p><strong>Is coconut oil comedogenic?</strong>
 Coconut oil is one of the ingredients most often rated as highly comedogenic, and it carries a "May clog pores" flag in Gloura's database. It is not a problem for everyone, but if you are acne-prone, avoid it in leave-on face products.</p>
 <p><strong>Is isopropyl myristate bad for acne-prone skin?</strong>

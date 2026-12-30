@@ -117,7 +117,7 @@ Not by barcode. You can still type each ingredient into the ingredient checker o
 https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/
 
 **How do I check if a product has pore-clogging ingredients?**
-Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as "May clog pores" and shows how high on the list each one is. No match does not guarantee that a product will not clog pores.
+Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as "May clog pores" and shows where in the list each one is. No match does not guarantee that a product will not clog pores.
 
 **Is coconut oil comedogenic?**
 Coconut oil is one of the ingredients most often rated as highly comedogenic, and it carries a "May clog pores" flag in Gloura's database. It is not a problem for everyone, but if you are acne-prone, avoid it in leave-on face products.
@@ -471,10 +471,10 @@ Check the age rating, avoid apps that push supplements to minors, and treat any 
 https://get.koza-lab.co/taller/guides/can-posture-make-you-taller/
 
 **Does posture affect height?**
-Yes. Slouching can make you look shorter and lowers your measured standing height. Standing more upright can raise the reading, but it does not change the length of your bones.
+Yes. Slouching can make you look shorter and lower your measured standing height. Standing more upright can raise the reading, but it does not change the length of your bones.
 
 **Does a hunched back decrease height?**
-It can make you measure shorter. If the curve straightens when you stand upright, you measure taller while you hold it; that is common with slouching and with postural kyphosis. If the curve stays, ask a doctor to look at it.
+It can make you measure shorter. If the curve straightens when you stand upright, you may measure taller for as long as you keep that posture; this is common with slouching and with postural kyphosis. If the curve stays, ask a doctor to look at it.
 
 **Can posture make you taller?**
 It can make you stand taller, not grow. Correcting a forward head, a rounded upper back or a tilted pelvis lets you reach the height your skeleton already has; it does not lengthen bones.
