@@ -112,7 +112,7 @@ No. The Glow Score and the AI tips are general skincare guidance. For a diagnosi
 **Can Gloura check a product that is not in its catalog?**
 Not by barcode. You can still type each ingredient into the ingredient checker or share a photo of the label with Lumi.
 
-### Pore-Clogging Ingredients Checker: Paste a List, Find 15
+### Pore-Clogging Ingredients Checker and List: 15 to Look For
 
 https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/
 
@@ -471,10 +471,10 @@ Check the age rating, avoid apps that push supplements to minors, and treat any 
 https://get.koza-lab.co/taller/guides/can-posture-make-you-taller/
 
 **Does posture affect height?**
-Yes, it affects the height you measure and show, not the length of your bones. Slouching, a forward head or a rounded upper back lowers the top of your head; standing upright brings back the height your skeleton already has.
+Yes. Slouching can make you look shorter and lowers your measured standing height. Standing more upright can raise the reading, but it does not change the length of your bones.
 
-**Does a hunchback decrease height?**
-Yes, a hunched upper back makes you measure shorter. If you can straighten up when you try, the height comes back while you stand upright. If the curve stays, it may be kyphosis, and a doctor should look at it.
+**Does a hunched back decrease height?**
+It can make you measure shorter. If the curve straightens when you stand upright, you measure taller while you hold it; that is common with slouching and with postural kyphosis. If the curve stays, ask a doctor to look at it.
 
 **Can posture make you taller?**
 It can make you stand taller, not grow. Correcting a forward head, a rounded upper back or a tilted pelvis lets you reach the height your skeleton already has; it does not lengthen bones.
@@ -849,10 +849,10 @@ That the mind works in two modes. System 1 is fast, automatic and effortless; Sy
 System 1 runs by itself: reading a face, finishing a common phrase, driving on an empty road. System 2 needs attention and effort: multiplying 17 by 24, comparing two products, checking an argument. They are names for two ways of working, not two parts of the brain.
 
 **What is WYSIATI?**
-It stands for what you see is all there is. System 1 builds the best story it can from the information at hand and does not notice what is missing, so a neat story from little evidence can feel very certain.
+It stands for what you see is all there is. System 1 builds a coherent story from the information at hand and does not notice what is missing, so we can feel sure even when we have little evidence.
 
 **Is Thinking, Fast and Slow still reliable?**
-Mostly, with one clear exception. The chapter on priming leans on small studies that later failed to replicate, and Kahneman said he had trusted them too much. Prospect theory, a central part of the book, replicated well in a 19-country study in 2020.
+Parts of it are stronger than others. Several studies in the chapter on priming failed when others repeated them, and Kahneman later said he had trusted small studies too much. The main findings behind prospect theory held up in a 2020 study that repeated 17 of its original 20 questions in 19 countries.
 
 **Is Thinking, Fast and Slow hard to read?**
 It is long, about 500 pages, and dense, but it needs no background in psychology or maths. Many readers do best with one short chapter at a time, or with the key ideas first and the full chapters on the ones that matter to them.

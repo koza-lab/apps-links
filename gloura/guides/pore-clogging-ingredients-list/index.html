@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Pore-Clogging Ingredients Checker: Paste a List, Find 15</title>
-<meta name="description" content="Paste an ingredient list to see which of 15 pore-clogging ingredients are in it, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
+<title>Pore-Clogging Ingredients Checker and List: 15 to Look For</title>
+<meta name="description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
 <link rel="canonical" href="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Pore-Clogging Ingredients Checker: Paste a List, Find 15">
-<meta property="og:description" content="Paste an ingredient list to see which of 15 pore-clogging ingredients are in it, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
+<meta property="og:title" content="Pore-Clogging Ingredients Checker and List: 15 to Look For">
+<meta property="og:description" content="Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.">
 <meta property="og:url" content="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">
 <meta property="og:image" content="https://get.koza-lab.co/og/gloura.png">
 <meta property="og:image:width" content="1200">
@@ -92,8 +92,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   },
   {
    "@type": "Article",
-   "headline": "Pore-Clogging Ingredients Checker: Paste a List, Find 15",
-   "description": "Paste an ingredient list to see which of 15 pore-clogging ingredients are in it, from coconut oil to isopropyl myristate. What a match means, and when it matters.",
+   "headline": "Pore-Clogging Ingredients Checker and List: 15 to Look For",
+   "description": "Paste an ingredient list to check it for 15 ingredients that Gloura flags as may clog pores, from coconut oil to isopropyl myristate. What a match means, and when it matters.",
    "mainEntityOfPage": "https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/",
    "inLanguage": "en",
    "dateModified": "2026-12-30",
@@ -169,7 +169,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <main>
 <nav class="crumbs"><a href="https://get.koza-lab.co/">Koza Lab apps</a> / <a href="https://get.koza-lab.co/gloura/">Gloura</a> / <a href="https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/">Guides</a></nav>
 <h1>Pore-clogging ingredients checker, and the list of 15</h1>
-<p><strong>Paste a product's ingredient list below to see which of 15 pore-clogging ingredients are in it.</strong> The 15 come from Gloura: on 1 December 2026, 15 of the roughly 1,390 ingredients in Gloura's skincare ingredient database carried a "May clog pores" flag: mostly rich plant butters and oils and a family of synthetic emollient esters such as isopropyl myristate. These are the ingredients most often rated highly comedogenic in published lists, which trace back to rabbit-ear tests from the 1970s and 1980s. A flag means "check this if you break out easily", not "this product will give you acne".</p>
+<p><strong>Paste a product's ingredient list below to check it for 15 ingredients that may clog pores.</strong> The 15 come from Gloura: on 1 December 2026, 15 of the roughly 1,390 ingredients in Gloura's skincare ingredient database carried a "May clog pores" flag: mostly rich plant butters and oils and a family of synthetic emollient esters such as isopropyl myristate. These are the ingredients most often rated highly comedogenic in published lists, which trace back to rabbit-ear tests from the 1970s and 1980s. A flag means "check this if you break out easily", not "this product will give you acne".</p>
 <p>Below the checker is the full list, what each ingredient is, why the ratings are less precise than they look, and how to use them.</p>
 <p><em>This is general skincare information, not medical advice. Persistent, painful or scarring acne needs a dermatologist.</em></p>
 <div class="calc" id="checker" hidden>
@@ -177,8 +177,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <label>Paste the ingredients, separated by commas<textarea id="c-in" spellcheck="false" autocomplete="off" placeholder="Water, Glycerin, Isopropyl Myristate, Cetyl Alcohol"></textarea></label>
 <p class="out" id="c-out" aria-live="polite">Paste a list to check it.</p>
 <ul id="c-list" hidden></ul>
-<p id="c-go" hidden>Next step: <a href="https://apps.apple.com/app/id6760882839?pt=129081430&amp;ct=web-guide-pore-clogging-ingredients-list">Gloura for iPhone</a> rates the other ingredients too, by barcode or by name. Free to download; the full app needs Gloura Premium.</p>
-<p class="note">It looks for the names of these 15 ingredients and a few other names for them, so a misspelled or related ingredient is missed. A match is a reason to look closer, not proof that a product will break you out. The list you paste is checked on your device and is not sent anywhere.</p>
+<p id="c-go" hidden>Next step: <a href="https://apps.apple.com/app/id6760882839?pt=129081430&amp;ct=web-guide-pore-clogging-ingredients-list">Gloura for iPhone</a> shows ingredient ratings when you scan a product in its catalog or look up an ingredient by name. Free to download; the full app needs Gloura Premium.</p>
+<p class="note">It looks for the names of these 15 ingredients and a few other names for them, so a misspelled or related ingredient is missed. Ingredients at 1% or less can be listed in any order, so a place in the list is only a rough guide to the amount. A match is a reason to look closer, not proof that a product will break you out. The list you paste is checked in your browser; the checker does not send it anywhere.</p>
 </div>
 <script>
 (function () {
@@ -207,7 +207,8 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
   function run() {
     var text = $('c-in').value;
     if (/,/.test(text)) text = text.replace(/\s*\n\s*/g, ' ');
-    var items = text.split(/,(?!\d)|[;\n•·]/).map(function (raw) {
+    // A comma between two digits belongs to a name, as in 1,2-Hexanediol.
+    var items = text.replace(/(\d),(?=\d)/g, '$1\u0001').split(/[,;\n•·]/).map(function (raw) {
       return [clean(raw)].concat(raw.split('/').map(clean));
     }).filter(function (names) { return names[0]; });
     var found = [];
@@ -227,7 +228,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
       : 'None of the 15 found in ' + many + '. That is not a guarantee that the product will not clog pores.';
     found.forEach(function (hit) {
       var li = document.createElement('li');
-      li.textContent = hit[1] + ', number ' + hit[0] + ' of ' + items.length + (items.length > 6 ? (hit[0] <= 6 ? ': near the top, so probably a meaningful share.' : ': further down, so probably a smaller share.') : '.');
+      li.textContent = hit[1] + ', number ' + hit[0] + ' of ' + items.length + ' in the list you pasted.';
       $('c-list').appendChild(li);
     });
   }
@@ -338,7 +339,7 @@ footer{margin-top:48px;font-size:14px;color:var(--dim)}
 <h2>How do I check a product label for pore-clogging ingredients?</h2>
 <ol>
 <li><strong>Find the ingredient list (INCI).</strong> In the US, the FDA requires cosmetic ingredients to be listed in descending order of predominance, and ingredients at 1% or less may follow in any order (<a href="https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/cosmetics-labeling-guide">FDA Cosmetics Labeling Guide</a>).</li>
-<li><strong>Look at the top of the list first.</strong> A flagged ingredient in the first five or six positions makes up a meaningful share of the product. One near the end is usually present in a small amount.</li>
+<li><strong>Look at the top of the list first.</strong> A flagged ingredient among the first few usually makes up more of the product than one near the end. It is a rough guide: the label does not give amounts, and the order stops counting at 1% or less.</li>
 <li><strong>Think about how long it stays on.</strong> A cleanser that you rinse off after a minute is less of a concern than a leave-on moisturizer, foundation or sunscreen.</li>
 <li><strong>Change one product at a time.</strong> If you swap three products at once and your skin clears, you will not know which one mattered. Give each change two to four weeks.</li>
 <li><strong>Check the whole routine, not only skincare.</strong> Hair oils, conditioners and heavy body creams that touch the hairline, jaw or back can contribute too.</li>
