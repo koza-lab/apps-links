@@ -57,7 +57,7 @@ Log every change in `learnings.md`.
 | 4 | /dailybites/ar/books/deep-work/ | Daily Bites language (right to left) | draft 23 Dec, needs an Arabic reader |
 | 5 | /taller/ja/guides/how-tall-will-i-be-calculator/ | 15 impressions for 身長 予測 計算 and similar, position 70-96 | done 22 Dec: calculator, the Japanese ranges, 1 FAQ; needs a Japanese reader |
 | 6 | /dailybites/books/best-books-on-habits/ in de, nl, ar | Second book page, no translations | de draft 24 Dec, needs a German reader; nl draft 25 Dec, needs a Dutch reader; ar draft 26 Dec, needs an Arabic reader |
-| 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | The Power of Habit done 24 Dec; next is Thinking, Fast and Slow (list on /dailybites/guides/free-book-summaries/), in our own words |
+| 7 | New English book summaries for Daily Bites' free books | Deep Work shows book-summary queries reach the site | The Power of Habit done 24 Dec, Thinking, Fast and Slow 30 Dec; next is The Psychology of Money (list on /dailybites/guides/free-book-summaries/), in our own words |
 | 8 | /taller/ de, es, id, ko, zh versions of the height guide | The English and Japanese ones have a calculator since 22 Dec; carry it over only if those two move | wait for the 5 Jan reading |
 | 9 | /taller/guides/best-app-to-grow-taller/ and /taller/guides/tallerboost-app-price-free-trial/ | The last FAQ answer in their JSON-LD carries the download line from below the FAQ, so it differs from the visible FAQ | done 27 Dec, both pages |
 | 10 | /gloura/ skin type guide in fr, de, ja, ko, ru, tr, uk | The English one has a quiz since 23 Dec; carry it over only if it moves | wait for the 6 Jan reading |
@@ -71,6 +71,8 @@ Log every change in `learnings.md`.
 | 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
 | 19 | /maxme/guides/face-shape-haircut-men/ in ar, de, ja, ko, ru, tr, uk, zh | English only, with a quiz since 28 Dec; carry it over only if it moves | wait for the 11 Jan reading |
 | 20 | /taller/guides/can-you-grow-taller-after-18/ in de, es, id, ja, ko, zh | English only, with the numbers by age since 29 Dec; carry it over only if it moves | wait for the 12 Jan reading |
+| 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | next in line, de first |
+| 22 | /gloura/guides/pore-clogging-ingredients-list/ in de, fr, ja, ko, ru, tr, uk | English only, with a checker since 30 Dec; carry it over only if it moves | wait for the 13 Jan reading |
 
 ## Daily report (in Turkish, at most 15 lines)
 
