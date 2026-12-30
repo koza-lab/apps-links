@@ -112,9 +112,12 @@ No. The Glow Score and the AI tips are general skincare guidance. For a diagnosi
 **Can Gloura check a product that is not in its catalog?**
 Not by barcode. You can still type each ingredient into the ingredient checker or share a photo of the label with Lumi.
 
-### Which ingredients clog pores? 15 to check
+### Pore-Clogging Ingredients Checker: Paste a List, Find 15
 
 https://get.koza-lab.co/gloura/guides/pore-clogging-ingredients-list/
+
+**How do I check if a product has pore-clogging ingredients?**
+Copy the ingredient list from the product page and paste it into the checker on this page. It looks for 15 ingredients that Gloura flags as "May clog pores" and shows how high on the list each one is. No match does not guarantee that a product will not clog pores.
 
 **Is coconut oil comedogenic?**
 Coconut oil is one of the ingredients most often rated as highly comedogenic, and it carries a "May clog pores" flag in Gloura's database. It is not a problem for everyone, but if you are acne-prone, avoid it in leave-on face products.
