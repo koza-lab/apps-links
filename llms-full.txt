@@ -312,7 +312,7 @@ Sleep at least 7 hours (8 to 10 if you are 13 to 17), wash your face and wear su
 Grooming, skin care, sleep and exercise are safe. Bonesmashing, steroids, extreme dieting and DIY procedures are not, and doctors warn against them. If appearance worries take over your day, talk to a doctor.
 
 **How long does a glow-up take?**
-A haircut and grooming change things the same day. Skin routines, sleep and training take weeks to months, and results vary from person to person. Track your own changes rather than comparing with others.
+A haircut and grooming change things the same day. Skin routines and training take weeks to months, and results vary from person to person. Track your own changes rather than comparing with others.
 
 ### MaxMe vs Umax: How the Two Looksmax Apps Differ (2026)
 
@@ -858,7 +858,7 @@ It stands for what you see is all there is. System 1 builds a coherent story fro
 Parts of it are stronger than others. Several studies in the chapter on priming failed when others repeated them, and Kahneman later said he had trusted small studies too much. The main findings behind prospect theory held up in a 2020 study that repeated 17 of its original 20 questions in 19 countries.
 
 **Is Thinking, Fast and Slow hard to read?**
-It is long, about 500 pages, and dense, but it needs no background in psychology or maths. Many readers do best with one short chapter at a time, or with the key ideas first and the full chapters on the ones that matter to them.
+It is long, about 500 pages, and dense, but it needs no background in psychology or maths. You can read one short chapter at a time, or start with the key ideas and then pick the chapters that interest you most.
 
 **Can I read the Thinking, Fast and Slow summary free?**
 Yes. Thinking, Fast and Slow is one of the 10 free books in Daily Bites for iPhone: 15 short ideas in English, with no subscription and no account.
@@ -936,7 +936,7 @@ https://get.koza-lab.co/dailybites/guides/best-microlearning-app/
 It depends on the subject. For languages, Duolingo; for maths and coding, Brilliant; for school subjects, Khan Academy; for general knowledge, Imprint or Nibble; for book summaries with audio, Headway; for short text ideas from nonfiction books with quizzes, Daily Bites.
 
 **Is microlearning effective?**
-For knowledge, often yes. In a 2020 review of health self-care studies, most of those that measured knowledge found significant gains, but only 4 of the 11 that measured behaviour found a significant improvement. Spreading sessions over days and recalling what you learned can help you remember it for longer.
+For knowledge, often yes. In a 2020 review of health self-care studies, most of those that measured knowledge or similar outcomes found significant gains, but only 4 of the 11 that measured behaviour found a significant improvement. Spreading sessions over days and recalling what you learned can help you remember it for longer.
 
 **What is the best free microlearning app?**
 Khan Academy is free throughout and run by a nonprofit, and Duolingo says every course is free, with a paid plan that removes ads. Daily Bites gives 10 complete books free, one per topic. Headway gives one summary a day free, and Brilliant a set amount of learning a day.
