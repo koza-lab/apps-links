@@ -71,8 +71,9 @@ Log every change in `learnings.md`.
 | 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
 | 19 | /maxme/guides/face-shape-haircut-men/ in ar, de, ja, ko, ru, tr, uk, zh | English only, with a quiz since 28 Dec; carry it over only if it moves | wait for the 11 Jan reading |
 | 20 | /taller/guides/can-you-grow-taller-after-18/ in de, es, id, ja, ko, zh | English only, with the numbers by age since 29 Dec; carry it over only if it moves | wait for the 12 Jan reading |
-| 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | next in line, de first |
+| 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | de done 31 Dec; next in line: nl, then ar |
 | 22 | /gloura/guides/pore-clogging-ingredients-list/ in de, fr, ja, ko, ru, tr, uk | English only, with a checker since 30 Dec; carry it over only if it moves | wait for the 13 Jan reading |
+| 23 | /maxme/guides/looksmaxxing-tips/ in ar, de, ja, ko, ru, tr, uk, zh | The English one has the timing table and first-week plan since 31 Dec; carry them over only if it moves | wait for the 14 Jan reading |
 
 ## Daily report (in Turkish, at most 15 lines)
 
