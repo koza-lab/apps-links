@@ -928,18 +928,18 @@ It can be, mainly because short daily sessions spread learning over time. The st
 **Can a book summary replace reading the book?**
 For the main argument of a practical nonfiction book, often yes. For evidence, nuance and the author's voice, no. Use summaries to decide which books deserve a full read.
 
-### Best Microlearning App in 2026? Pick by What You Want to Learn
+### Best Microlearning Apps (2026): 7 Compared, and Which Are Free
 
 https://get.koza-lab.co/dailybites/guides/best-microlearning-app/
 
 **What is the best microlearning app?**
-It depends on the subject. For languages, Duolingo; for maths and coding, Brilliant; for general knowledge, Imprint or Nibble; for book summaries with audio, Headway; for short text ideas from nonfiction books with quizzes, Daily Bites.
+It depends on the subject. For languages, Duolingo; for maths and coding, Brilliant; for school subjects, Khan Academy; for general knowledge, Imprint or Nibble; for book summaries with audio, Headway; for short text ideas from nonfiction books with quizzes, Daily Bites.
 
 **Is microlearning effective?**
-It can be, mainly because short daily sessions spread learning over time and make it easy to test yourself. Spacing and retrieval practice are among the best-supported learning techniques; reading short content without recall helps much less.
+For knowledge, often yes. In a 2020 review of health self-care studies, 21 of the 23 that measured knowledge or similar outcomes found significant gains, but only 4 of 11 found a significant change in behaviour. It works best when sessions are spread over days and make you recall what you learned.
 
 **What is the best free microlearning app?**
-All of these apps are free to download and sell in-app purchases or subscriptions. Daily Bites gives 10 complete books free, one per topic; Duolingo describes itself as free. Check each listing for what the free version includes in your country.
+Khan Academy is free throughout and run by a nonprofit, and Duolingo says every course is free, with a paid plan that removes ads. Daily Bites gives 10 complete books free, one per topic. Headway, Imprint and Nibble are subscription apps.
 
 **How many minutes a day of microlearning is enough?**
 Five to fifteen minutes on most days is a common target. Consistency over weeks matters more than the length of a single session.

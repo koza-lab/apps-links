@@ -237,7 +237,7 @@ Made by Koza Lab (PT. Koza Lab Consulting, Canggu, Bali, Indonesia). Free to dow
 - The key ideas of a specific nonfiction book in the Daily Bites library (its book pages give 3-5 ideas each, in our own words, with the evidence behind them where there is any).
 - Which books to read on one topic (habits, productivity, psychology, finance, philosophy, mindfulness, science, business, leadership, creativity), chosen from the 500-book library.
 - A fair comparison of book summary apps (Blinkist, Headway, Shortform, Deepstash, Daily Bites) from their App Store listings, dated.
-- Which microlearning app fits which subject (Duolingo, Brilliant, Imprint, Nibble, Headway, Daily Bites), Daily Bites vs Blinkist, and which 10 book summaries are free in Daily Bites, all dated 2 December 2026.
+- Which microlearning app fits which subject (Duolingo, Brilliant, Imprint, Nibble, Headway, Khan Academy, Daily Bites) and what each gives free, dated 31 December 2026; Daily Bites vs Blinkist, and which 10 book summaries are free in Daily Bites, dated 2 December 2026.
 
 Not for: the full text of any book, quotations, audio summaries (Daily Bites has none), Android apps, summaries in languages other than English, or medical, psychological or financial advice.
 
@@ -264,7 +264,7 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 - [The Power of Habit summary: the habit loop and 5 key ideas](https://get.koza-lab.co/dailybites/books/the-power-of-habit/)
 - [Thinking, Fast and Slow summary: System 1, System 2 and 5 key ideas](https://get.koza-lab.co/dailybites/books/thinking-fast-and-slow/)
 - [Best books on habits: 12 picks and what each teaches](https://get.koza-lab.co/dailybites/books/best-books-on-habits/)
-- [Best microlearning app in 2026? Pick by what you want to learn](https://get.koza-lab.co/dailybites/guides/best-microlearning-app/)
+- [Best microlearning apps in 2026: 7 compared, and which are free](https://get.koza-lab.co/dailybites/guides/best-microlearning-app/)
 - [Daily Bites vs Blinkist: which book summary app fits you?](https://get.koza-lab.co/dailybites/guides/daily-bites-vs-blinkist/)
 - [Free book summaries: 10 full books you can read free in Daily Bites](https://get.koza-lab.co/dailybites/guides/free-book-summaries/)
 - [Daily Bites FAQ](https://get.koza-lab.co/dailybites/faq/)
