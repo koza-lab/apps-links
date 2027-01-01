@@ -668,12 +668,15 @@ Focus Buddy for iPhone asks how you feel each morning and plays a voice-guided r
 **Does a morning routine treat ADHD?**
 No. A routine is a self-help habit. Diagnosis and treatment come from a qualified healthcare professional.
 
-### Best ADHD Timer Apps for iPhone (Checked December 2026)
+### Best ADHD Timer Apps for iPhone (2027): Free and Paid
 
 https://get.koza-lab.co/focusbuddy/guides/best-adhd-timer-apps-iphone/
 
 **What is the best free ADHD timer app for iPhone?**
-Of the four apps here, Time Timer, Tiimo and Forest all have a free tier as of 1 December 2026. Time Timer's free version is the simplest pure visual timer. Focus Buddy has no free tier.
+Time Timer, if you want to see time shrink: its free version gives you up to three timers. Tiimo and Forest can also be used free, and the Clock app already on your iPhone runs several named timers at no cost. Focus Buddy has no free tier.
+
+**Do visual timers help with ADHD?**
+They may, but the evidence is limited. In one small trial, children with ADHD improved with time-skill training and time-assistive devices together, which does not show what a timer does alone. A timer is a self-help tool, not a treatment.
 
 **Which ADHD app has a visual timer like the red disk?**
 Time Timer is the app version of the classic shrinking red disk. Focus Buddy and Tiimo also show progress visually, but the disk is Time Timer's core feature.
@@ -682,7 +685,7 @@ Time Timer is the app version of the classic shrinking red disk. Focus Buddy and
 They solve different problems. Tiimo is a visual day planner with calendar sync and AI planning; Focus Buddy is built for getting started, with feeling-matched voice routines and a focus timer. If you need a planner, Tiimo is the stronger choice.
 
 **Do these apps work on Apple Watch?**
-Time Timer and Tiimo list Apple Watch support. Forest's listing does not mention it, and Focus Buddy has no Apple Watch app as of December 2026.
+Time Timer and Tiimo list Apple Watch support. Forest's listing does not mention it, and Focus Buddy has no Apple Watch app as of January 2027.
 
 ### Body Double App for ADHD: Real People, AI or Just a Timer?
 
