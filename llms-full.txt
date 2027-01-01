@@ -920,7 +920,7 @@ The app's menus are in English, Arabic, Dutch and German. The book ideas themsel
 https://get.koza-lab.co/dailybites/guides/best-book-summary-app/
 
 **What is the best book summary app?**
-It depends on how you learn. Shortform claims the biggest library of the five we compared and goes deepest into each book, Blinkist has short audio and text summaries, Headway lists the most languages and has flashcards, Deepstash has the largest free feed, and Daily Bites gives one short idea at a time with quizzes.
+It depends on how you learn. Shortform has long, chapter-by-chapter guides, Blinkist has short audio and text summaries, Headway lists the most languages and has flashcards, Deepstash has the largest free feed, and Daily Bites gives one short idea at a time with quizzes.
 
 **What is the best free book summary app?**
 Deepstash for variety: 200,000+ short ideas, with ads. Blinkist or Headway if you are happy with one summary a day picked for you. Daily Bites if you want to choose: the full summaries of 10 books are free, with no account.

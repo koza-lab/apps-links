@@ -74,6 +74,7 @@ Log every change in `learnings.md`.
 | 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | de done 31 Dec, nl 1 Jan; next in line: ar |
 | 22 | /gloura/guides/pore-clogging-ingredients-list/ in de, fr, ja, ko, ru, tr, uk | English only, with a checker since 30 Dec; carry it over only if it moves | wait for the 13 Jan reading |
 | 23 | /maxme/guides/looksmaxxing-tips/ in ar, de, ja, ko, ru, tr, uk, zh | The English one has the timing table and first-week plan since 31 Dec; carry them over only if it moves | wait for the 14 Jan reading |
+| 24 | /dailybites/guides/daily-bites-app/ and the "10 complete books" wording sitewide | The English page still says quizzes come at the end of a section (the app shows them after some ideas, 23 Dec), and "whole books" can read as full texts, not summaries | fix on the next Daily Bites day |
 
 ## Daily report (in Turkish, at most 15 lines)
 
