@@ -673,7 +673,7 @@ No. A routine is a self-help habit. Diagnosis and treatment come from a qualifie
 https://get.koza-lab.co/focusbuddy/guides/best-adhd-timer-apps-iphone/
 
 **What is the best free ADHD timer app for iPhone?**
-Time Timer, if you want to see time shrink: its free version gives you up to three timers. Tiimo and Forest can also be used free, and the Clock app already on your iPhone runs several named timers at no cost. Focus Buddy has no free tier.
+Time Timer, if you want to see time shrink: its free version gives you up to three timers. Tiimo and Forest can also be used free, and the Clock app already on your iPhone has a free timer, with several at once on iOS 17 or later. Focus Buddy has no free tier.
 
 **Do visual timers help with ADHD?**
 They may, but the evidence is limited. In one small trial, children with ADHD improved with time-skill training and time-assistive devices together, which does not show what a timer does alone. A timer is a self-help tool, not a treatment.
@@ -920,10 +920,10 @@ The app's menus are in English, Arabic, Dutch and German. The book ideas themsel
 https://get.koza-lab.co/dailybites/guides/best-book-summary-app/
 
 **What is the best book summary app?**
-It depends on how you learn. Blinkist has the biggest library of the five we compared, Headway lists the most languages and has flashcards, Shortform goes deepest into each book, Deepstash has the largest free feed, and Daily Bites gives one short idea at a time with quizzes.
+It depends on how you learn. Shortform claims the biggest library of the five we compared and goes deepest into each book, Blinkist has short audio and text summaries, Headway lists the most languages and has flashcards, Deepstash has the largest free feed, and Daily Bites gives one short idea at a time with quizzes.
 
 **What is the best free book summary app?**
-Deepstash for variety: 200,000+ short ideas, with ads. Blinkist if you are happy with one summary a day picked by its editors. Daily Bites if you want whole books: 10 are complete and free, with no account.
+Deepstash for variety: 200,000+ short ideas, with ads. Blinkist or Headway if you are happy with one summary a day picked for you. Daily Bites if you want to choose: the full summaries of 10 books are free, with no account.
 
 **Which book summary app has audio?**
 Blinkist, Headway and Shortform include audio; Deepstash has audio in its Pro plan. Daily Bites does not have audio.
