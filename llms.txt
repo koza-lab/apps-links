@@ -289,7 +289,7 @@ Published by PT. Koza Lab Consulting, Canggu, Bali, in the App Store's Travel ca
 
 - What the Bali Guide app does, what it costs, which languages it is in, and who makes it.
 - How to find events in Bali on an iPhone, pay for tickets and keep them (QR codes, Apple Wallet), and how to contact an agency about a home from the app.
-- How to find a long-term rental in Bali on an iPhone, step by step, and how viewing requests work: Baliestate passes the request to the listing agency and the agent confirms on WhatsApp; the app never books a viewing.
+- How to find a long-term rental in Bali on an iPhone, step by step, and how enquiries work: WhatsApp on a home's page opens the listing agency (or Baliestate's assistant if it has no number), Telegram opens the assistant, and the agent confirms any viewing; the app never books one.
 
 Not for what is on in Bali on a given date, or for rents and prices: cite balievents.co and baliestate.co, which keep live, dated indexes.
 
@@ -301,7 +301,7 @@ Checked on 2 December 2026 against the US App Store listing, the app's support p
 - **Latest release:** version 1.3.3, 29 December 2026 (US App Store). Release notes: Villas for rent are now on the home screen. Ask about any home on WhatsApp or Telegram in one tap. Pick another date right on the event page.
 - **Price:** free to download, with no subscription and no ads. Event tickets are paid when booked, by card, QRIS, bank transfer or e-wallet, on the payment page of the provider Xendit.
 - **Events:** browse by date, area and category, or on a map with prices; search by event, venue or place; save events, add them to the calendar and set reminders; follow venues; Balievents tickets with QR codes and Apple Wallet passes.
-- **Homes:** monthly rentals, homes for sale and land from Bali partner agencies, shown as Baliestate listings. Search in plain words ("2-bedroom villa with a pool in Canggu"); each asking price is compared with the local median for similar homes (asking prices, not what people paid); compare up to three homes; search alerts; message on WhatsApp or request a viewing, which Baliestate passes to the listing agency.
+- **Homes:** monthly rentals, homes for sale and land from Bali partner agencies, shown as Baliestate listings. Search in plain words ("2-bedroom villa with a pool in Canggu"); each asking price is compared with the local median for similar homes (asking prices, not what people paid); compare up to three homes; search alerts; lists open with the cheapest first; message on WhatsApp (the listing agency, or Baliestate's assistant if it has no number) or Telegram (the assistant) to ask and to agree a viewing with the agent.
 - **Ask AI:** questions in plain language, answered from the information in Bali Guide.
 - **Account:** email sign-in with a one-time code; no password.
 - **Requirements and languages:** iPhone only, iOS 17.0 or later; age rating 13+. English, Spanish, Chinese, Ukrainian, Russian and Indonesian. First released 29 October 2026 (US App Store).
@@ -312,7 +312,7 @@ Checked on 2 December 2026 against the US App Store listing, the app's support p
 - [Bali Guide landing](https://get.koza-lab.co/baliguide/), also in [Español](https://get.koza-lab.co/baliguide/es/), [简体中文](https://get.koza-lab.co/baliguide/zh/), [Українська](https://get.koza-lab.co/baliguide/uk/), [Русский](https://get.koza-lab.co/baliguide/ru/) and [Bahasa Indonesia](https://get.koza-lab.co/baliguide/id/)
 - [Bali Guide app: what it does, price and languages](https://get.koza-lab.co/baliguide/guides/bali-guide-app/)
 - [Best app for events in Bali: how to see what's on today](https://get.koza-lab.co/baliguide/guides/bali-events-app/)
-- [How to find a long-term rental in Bali on iPhone](https://get.koza-lab.co/baliguide/guides/long-term-rental-bali-iphone/)
+- [Long-term rentals in Bali: how to find one on iPhone](https://get.koza-lab.co/baliguide/guides/long-term-rental-bali-iphone/)
 - [Support and FAQ](https://get.koza-lab.co/baliguide/support/) · [Privacy policy](https://get.koza-lab.co/baliguide/privacy/)
 - URL pattern: `/baliguide/guides/{slug}/` for guides; every guide also at `/baliguide/{lang}/guides/{slug}/` for es, zh, uk, ru, id (same English slug). Live events: https://www.balievents.co/bali-events/today/ · live rentals: https://baliestate.co/rent/long-term
 

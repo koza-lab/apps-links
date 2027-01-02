@@ -1066,21 +1066,24 @@ No. It is an iPhone app (iOS 17.0 or later). On Android, use balievents.co for e
 **Who makes Bali Guide?**
 PT. Koza Lab Consulting (Koza Lab), a company in Canggu, Bali, which also runs balievents.co and baliestate.co.
 
-### How to Find a Long-Term Rental in Bali on iPhone
+### Long-Term Rentals in Bali: How to Find One on iPhone
 
 https://get.koza-lab.co/baliguide/guides/long-term-rental-bali-iphone/
 
 **How do I find a long-term rental in Bali?**
-On iPhone, use the free Bali Guide app: choose Rent, an area and a monthly budget, check each home's terms and its price against the local median, then message on WhatsApp or request a viewing, which Baliestate passes to the listing agency. On the web, the same listings are at baliestate.co/rent/long-term.
+On iPhone, use the free Bali Guide app: open Villas, choose Rent, an area and a monthly budget, check each home's terms and its price against the local median, then ask about it on WhatsApp or Telegram. On the web, search at baliestate.co/rent/long-term.
 
 **Can I book a villa viewing in Bali through the app?**
-You can request one. Bali Guide sends your preferred day and time to Baliestate, which passes it to the agency that listed the home; the agent then messages you on WhatsApp to confirm or suggest another time. The app does not book viewings itself.
+Not directly. Message the agency from the home's page and agree a day and time in the chat. The agent confirms it; the app does not book viewings itself.
+
+**Is it cheaper to rent in Bali by the month or by the year?**
+By the year, as a rule: the same villa normally costs less per month when the year is paid in advance. A monthly rent costs more but commits less money. Ask for both prices on the same home.
 
 **Are the rents in Bali Guide final prices?**
 No. They are the agencies' asking prices. The comparison with the local median also uses asking prices, not what people actually paid.
 
 **Do I pay a fee to enquire through Bali Guide?**
-No. The app is free and there is no fee to enquire or request a viewing.
+No. The app is free and there is no fee to enquire about a home.
 
 ### Bali Guide: Events & Villas app for iPhone | Koza Lab
 
