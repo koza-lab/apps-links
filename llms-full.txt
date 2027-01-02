@@ -950,12 +950,12 @@ Khan Academy is free throughout and run by a nonprofit, and Duolingo says every 
 **How many minutes a day of microlearning is enough?**
 Five to fifteen minutes on most days is a common target. Consistency over weeks matters more than the length of a single session.
 
-### Daily Bites App: What It Does, Price and Free Trial
+### Daily Bites App: Book Ideas in Minutes, Price and Free Trial
 
 https://get.koza-lab.co/dailybites/guides/daily-bites-app/
 
 **Is Daily Bites free?**
-Yes, it is free to download, and 10 complete books (one per topic) plus a daily reading allowance in the Today feed are free. The other 490 books need a weekly or yearly Premium subscription.
+Partly. The download, the complete summaries of 10 books (one per topic) and up to 10 minutes a day in the Today feed are free. The other 490 books need a weekly or yearly Premium subscription.
 
 **Does Daily Bites have a free trial?**
 The App Store lists a yearly plan with a 7-day free trial. It is offered to Apple IDs eligible for an introductory offer; cancel at least 24 hours before it ends to avoid being charged.
@@ -965,6 +965,9 @@ No. Daily Bites is iPhone-only (iOS 17 or later). It also runs on Apple silicon 
 
 **Does Daily Bites have audio summaries?**
 No. Ideas are read as short text screens with illustrations. There is no narration.
+
+**Is there more than one app called Daily Bites?**
+Yes. Several apps have that name or one close to it, and most are about recipes, restaurants or tracking meals. The one with book ideas is listed as Daily Bites: Microlearning, by PT. Koza Lab Consulting, in the Education category.
 
 **Who owns Daily Bites?**
 Koza Lab, the trading name of PT. Koza Lab Consulting, based in Canggu, Bali, Indonesia.

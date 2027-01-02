@@ -248,17 +248,17 @@ Checked on 1 December 2026 against the app's catalog (version 1.4.3) and its US 
 <!-- release:dailybites:llms -->
 - **Latest release:** version 1.4.3, 3 November 2026 (US App Store). Release notes: Now available in 4 languages, plus bug fixes and improvements.
 - **Library:** 500 books, 7,158 ideas, 10 topics of exactly 50 books. Each book has 12 to 16 ideas in three sections; a typical idea is about 200 words (a minute or two).
-- **Free:** the app is free to download; 10 complete books are free, one per topic: Deep Work, The Power of Habit, Thinking, Fast and Slow, The Psychology of Money, Meditations, The Power of Now, Sapiens, Zero to One, Dare to Lead, Big Magic. Free users also get a daily reading allowance in the Today feed and 2 shelves.
-- **Premium:** weekly or yearly auto-renewing subscription; unlocks all 500 books. The US App Store listed Weekly Premium $2.99 and Yearly Premium $14.99 on 1 December 2026; prices vary by country.
+- **Free:** the app is free to download; the complete summaries of 10 books are free, one per topic: Deep Work, The Power of Habit, Thinking, Fast and Slow, The Psychology of Money, Meditations, The Power of Now, Sapiens, Zero to One, Dare to Lead, Big Magic. Free users also get a daily reading allowance in the Today feed and 2 shelves.
+- **Premium:** weekly or yearly auto-renewing subscription; unlocks all 500 books. The US App Store listed Weekly Premium $2.99 and Yearly Premium $14.99 on 2 January 2027; prices vary by country.
 - **Free trial:** the App Store lists a yearly plan with a 7-day free trial, for Apple IDs eligible for an introductory offer.
-- **Format:** each idea is a hook, 4-5 short beats around one real story or study, a one-line takeaway on a card headed "THIS IS WHAT TO REMEMBER", a "Try this" action on about a third of ideas, and scenario quizzes per section. Daily goal 5, 10 or 15 minutes; streaks; optional daily reminder; highlights, bookmarks and shelves; share cards.
+- **Format:** each idea is a hook, 4-5 short beats around one real story or study, a one-line takeaway on a card headed "THIS IS WHAT TO REMEMBER", a "Try this" action on about a third of ideas, and scenario quizzes right after some of the ideas. Daily goal 5, 10 or 15 minutes; streaks; optional daily reminder; highlights, bookmarks and shelves; share cards.
 - **Languages:** app menus in English, Arabic, Dutch, German; book ideas in English only.
 - **Account:** none needed; anonymous sign-in. Privacy policy: https://get.koza-lab.co/dailybites/privacy/
 - **Ratings:** the App Store shows no rating yet (not enough ratings).
 
 ### Pages
 
-- [Daily Bites app: what it does, price and free trial](https://get.koza-lab.co/dailybites/guides/daily-bites-app/)
+- [Daily Bites app: book ideas in minutes, price and free trial](https://get.koza-lab.co/dailybites/guides/daily-bites-app/)
 - [Best book summary apps in 2027: five compared, free and paid](https://get.koza-lab.co/dailybites/guides/best-book-summary-app/): Blinkist, Headway, Shortform, Deepstash and Daily Bites compared on 1 January 2027, what each gives free, and a five-day test
 - [Deep Work summary: 5 key ideas from Cal Newport](https://get.koza-lab.co/dailybites/books/deep-work/)
 - [The Power of Habit summary: the habit loop and 5 key ideas](https://get.koza-lab.co/dailybites/books/the-power-of-habit/)
