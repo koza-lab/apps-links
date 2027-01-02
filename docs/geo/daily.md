@@ -71,10 +71,12 @@ Log every change in `learnings.md`.
 | 18 | /baliguide/ events guide in es, zh, uk, ru, id | The English one has the area table since 26 Dec; the translations have only the corrected facts | wait for the 9 Jan reading |
 | 19 | /maxme/guides/face-shape-haircut-men/ in ar, de, ja, ko, ru, tr, uk, zh | English only, with a quiz since 28 Dec; carry it over only if it moves | wait for the 11 Jan reading |
 | 20 | /taller/guides/can-you-grow-taller-after-18/ in de, es, id, ja, ko, zh | English only, with the numbers by age since 29 Dec; carry it over only if it moves | wait for the 12 Jan reading |
-| 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | de done 31 Dec, nl 1 Jan; next in line: ar |
+| 21 | /dailybites/books/thinking-fast-and-slow/ in de, nl, ar | Same path as The Power of Habit | de done 31 Dec, nl 1 Jan, ar 2 Jan |
 | 22 | /gloura/guides/pore-clogging-ingredients-list/ in de, fr, ja, ko, ru, tr, uk | English only, with a checker since 30 Dec; carry it over only if it moves | wait for the 13 Jan reading |
 | 23 | /maxme/guides/looksmaxxing-tips/ in ar, de, ja, ko, ru, tr, uk, zh | The English one has the timing table and first-week plan since 31 Dec; carry them over only if it moves | wait for the 14 Jan reading |
-| 24 | /dailybites/guides/daily-bites-app/ and the "10 complete books" wording sitewide | The English page still says quizzes come at the end of a section (the app shows them after some ideas, 23 Dec), and "whole books" can read as full texts, not summaries | fix on the next Daily Bites day |
+| 24 | "10 complete books" and "10 full books" on the other Daily Bites pages (landing, FAQ, free-book-summaries, best-microlearning-app, daily-bites-vs-blinkist, the ar, nl, de versions) | They can read as full texts, not summaries; the English app page says "complete summaries of 10 books" since 2 Jan, and daily-bites-vs-blinkist still has quizzes "for each section" | fix on the next Daily Bites day |
+| 25 | /baliguide/ rental guide in es, zh, uk, ru, id, and the landing, app guide and support page | They still describe the viewing form and "Ask about this home". Both leave the app with the version after 1.3.3 (30 Dec decision) | when that version is on the App Store |
+| 26 | /dailybites/books/the-psychology-of-money/ (en) | Next free book in the list of row 7 | next in line for the language slot while no translation waits |
 
 ## Daily report (in Turkish, at most 15 lines)
 
